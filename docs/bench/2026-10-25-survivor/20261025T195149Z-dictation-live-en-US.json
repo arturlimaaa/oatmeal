@@ -1,0 +1,3662 @@
+{
+  "chip" : "Apple M3",
+  "clips" : [
+    {
+      "firstAudioMs" : 106,
+      "firstPartialMs" : 599,
+      "hypothesis" : "Romanticism had a large element of cultural determinism, drawn from writers such as Goethe, Fitched, and Schlegel.",
+      "id" : "1660",
+      "onsetMs" : 1420,
+      "pill" : {
+        "rewrites" : 1,
+        "updates" : 11
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 2019,
+          "text" : "Rom"
+        },
+        {
+          "ms" : 3018,
+          "text" : "Romantic"
+        },
+        {
+          "ms" : 3018,
+          "text" : "Romanticism"
+        },
+        {
+          "ms" : 3018,
+          "text" : "Romanticism had"
+        },
+        {
+          "ms" : 3018,
+          "text" : "Romanticism had a"
+        },
+        {
+          "ms" : 4015,
+          "text" : "Romanticism had a large"
+        },
+        {
+          "ms" : 4015,
+          "text" : "Romanticism had a large ele"
+        },
+        {
+          "ms" : 4015,
+          "text" : "Romanticism had a large element"
+        },
+        {
+          "ms" : 4015,
+          "text" : "Romanticism had a large element of"
+        },
+        {
+          "ms" : 4015,
+          "text" : "Romanticism had a large element of cult"
+        },
+        {
+          "ms" : 4923,
+          "text" : "Romanticism had a large element of cultural"
+        },
+        {
+          "ms" : 4923,
+          "text" : "Romanticism had a large element of cultural det"
+        },
+        {
+          "ms" : 4923,
+          "text" : "Romanticism had a large element of cultural deter"
+        },
+        {
+          "ms" : 4924,
+          "text" : "Romanticism had a large element of cultural determin"
+        },
+        {
+          "ms" : 5915,
+          "text" : "Romanticism had a large element of cultural determinism d"
+        },
+        {
+          "ms" : 5915,
+          "text" : "Romanticism had a large element of cultural determinism dra"
+        },
+        {
+          "ms" : 5915,
+          "text" : "Romanticism had a large element of cultural determinism drawn"
+        },
+        {
+          "ms" : 5915,
+          "text" : "Romanticism had a large element of cultural determinism drawn from"
+        },
+        {
+          "ms" : 6822,
+          "text" : "Romanticism had a large element of cultural determinism drawn from w"
+        },
+        {
+          "ms" : 6823,
+          "text" : "Romanticism had a large element of cultural determinism drawn from wri"
+        },
+        {
+          "ms" : 6823,
+          "text" : "Romanticism had a large element of cultural determinism drawn from writers"
+        },
+        {
+          "ms" : 6823,
+          "text" : "Romanticism had a large element of cultural determinism drawn from writers such"
+        },
+        {
+          "ms" : 6823,
+          "text" : "Romanticism had a large element of cultural determinism drawn from writers such as"
+        },
+        {
+          "ms" : 6823,
+          "text" : "Romanticism had a large element of cultural determinism drawn from writers such as Go"
+        },
+        {
+          "ms" : 7817,
+          "text" : "Romanticism had a large element of cultural determinism drawn from writers such as Goet"
+        },
+        {
+          "ms" : 7817,
+          "text" : "Romanticism had a large element of cultural determinism drawn from writers such as Goethe"
+        },
+        {
+          "ms" : 7817,
+          "text" : "Romanticism had a large element of cultural determinism drawn from writers such as Goethe, F"
+        },
+        {
+          "ms" : 7817,
+          "text" : "Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fitc"
+        },
+        {
+          "ms" : 8830,
+          "text" : "Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fitc,"
+        },
+        {
+          "ms" : 8831,
+          "text" : "Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fitc, and"
+        },
+        {
+          "ms" : 9722,
+          "text" : "Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fitc, and Sch"
+        },
+        {
+          "ms" : 9722,
+          "text" : "Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fitc, and Schle"
+        },
+        {
+          "ms" : 9722,
+          "text" : "Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fitc, and Schleg"
+        },
+        {
+          "ms" : 10719,
+          "text" : "Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fitc, and Schlegel."
+        },
+        {
+          "ms" : 10853,
+          "text" : "Romanticism had a large element of cultural determinism drawn from writers such as Goethe, Fitched, and Schlegel."
+        }
+      ],
+      "reference" : "Romanticism had a large element of cultural determinism, drawn from writers such as Goethe, Fichte, and Schlegel.",
+      "releaseToFinalMs" : 193,
+      "score" : {
+        "edits" : 1,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 1,
+        "terms" : 3,
+        "wer" : 0.0588,
+        "words" : 17
+      },
+      "seconds" : 11.52,
+      "set" : "fleurs",
+      "startMs" : 8
+    },
+    {
+      "firstAudioMs" : 102,
+      "firstPartialMs" : 596,
+      "hypothesis" : "He did not set a figure for the cuts, saying they will be made based on China's economic output.",
+      "id" : "1661",
+      "onsetMs" : 820,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 6
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1416,
+          "text" : "He"
+        },
+        {
+          "ms" : 2314,
+          "text" : "He did"
+        },
+        {
+          "ms" : 2314,
+          "text" : "He did not"
+        },
+        {
+          "ms" : 2314,
+          "text" : "He did not set"
+        },
+        {
+          "ms" : 2314,
+          "text" : "He did not set a"
+        },
+        {
+          "ms" : 2314,
+          "text" : "He did not set a figure"
+        },
+        {
+          "ms" : 2315,
+          "text" : "He did not set a figure for"
+        },
+        {
+          "ms" : 2315,
+          "text" : "He did not set a figure for the"
+        },
+        {
+          "ms" : 3320,
+          "text" : "He did not set a figure for the cut"
+        },
+        {
+          "ms" : 3320,
+          "text" : "He did not set a figure for the cuts"
+        },
+        {
+          "ms" : 3321,
+          "text" : "He did not set a figure for the cuts saying"
+        },
+        {
+          "ms" : 3321,
+          "text" : "He did not set a figure for the cuts saying they"
+        },
+        {
+          "ms" : 3322,
+          "text" : "He did not set a figure for the cuts saying they will"
+        },
+        {
+          "ms" : 3322,
+          "text" : "He did not set a figure for the cuts saying they will be"
+        },
+        {
+          "ms" : 4212,
+          "text" : "He did not set a figure for the cuts saying they will be made"
+        },
+        {
+          "ms" : 4212,
+          "text" : "He did not set a figure for the cuts saying they will be made based"
+        },
+        {
+          "ms" : 4212,
+          "text" : "He did not set a figure for the cuts saying they will be made based on"
+        },
+        {
+          "ms" : 4212,
+          "text" : "He did not set a figure for the cuts saying they will be made based on China"
+        },
+        {
+          "ms" : 5212,
+          "text" : "He did not set a figure for the cuts saying they will be made based on China'"
+        },
+        {
+          "ms" : 5212,
+          "text" : "He did not set a figure for the cuts saying they will be made based on China's"
+        },
+        {
+          "ms" : 5212,
+          "text" : "He did not set a figure for the cuts saying they will be made based on China's econ"
+        },
+        {
+          "ms" : 5212,
+          "text" : "He did not set a figure for the cuts saying they will be made based on China's econom"
+        },
+        {
+          "ms" : 5212,
+          "text" : "He did not set a figure for the cuts saying they will be made based on China's economic"
+        },
+        {
+          "ms" : 6209,
+          "text" : "He did not set a figure for the cuts saying they will be made based on China's economic out"
+        },
+        {
+          "ms" : 6209,
+          "text" : "He did not set a figure for the cuts saying they will be made based on China's economic output"
+        }
+      ],
+      "reference" : "He did not set a figure for the cuts, saying they will be made based on China's economic output.",
+      "releaseToFinalMs" : 112,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 1,
+        "wer" : 0,
+        "words" : 19
+      },
+      "seconds" : 6.36,
+      "set" : "fleurs",
+      "startMs" : 8
+    },
+    {
+      "firstAudioMs" : 110,
+      "firstPartialMs" : 684,
+      "hypothesis" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South America, with a variety of granite big walls and crags.",
+      "id" : "1663",
+      "onsetMs" : 1040,
+      "pill" : {
+        "rewrites" : 1,
+        "updates" : 12
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1724,
+          "text" : "Ch"
+        },
+        {
+          "ms" : 1724,
+          "text" : "Choc"
+        },
+        {
+          "ms" : 2719,
+          "text" : "Chocam"
+        },
+        {
+          "ms" : 2719,
+          "text" : "Chocamo"
+        },
+        {
+          "ms" : 2719,
+          "text" : "Chocamo Valley"
+        },
+        {
+          "ms" : 3607,
+          "text" : "Chocamo Valley,"
+        },
+        {
+          "ms" : 3607,
+          "text" : "Chocamo Valley, Ch"
+        },
+        {
+          "ms" : 3607,
+          "text" : "Chocamo Valley, Chile"
+        },
+        {
+          "ms" : 3607,
+          "text" : "Chocamo Valley, Chile'"
+        },
+        {
+          "ms" : 3607,
+          "text" : "Chocamo Valley, Chile's pre"
+        },
+        {
+          "ms" : 3607,
+          "text" : "Chocamo Valley, Chile's prem"
+        },
+        {
+          "ms" : 4608,
+          "text" : "Chocamo Valley, Chile's premie"
+        },
+        {
+          "ms" : 4608,
+          "text" : "Chocamo Valley, Chile's premiere"
+        },
+        {
+          "ms" : 4608,
+          "text" : "Chocamo Valley, Chile's premiere cl"
+        },
+        {
+          "ms" : 4608,
+          "text" : "Chocamo Valley, Chile's premiere clim"
+        },
+        {
+          "ms" : 4608,
+          "text" : "Chocamo Valley, Chile's premiere climb"
+        },
+        {
+          "ms" : 4608,
+          "text" : "Chocamo Valley, Chile's premiere climbing dest"
+        },
+        {
+          "ms" : 5513,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination"
+        },
+        {
+          "ms" : 5513,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination,"
+        },
+        {
+          "ms" : 5513,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known"
+        },
+        {
+          "ms" : 5513,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as"
+        },
+        {
+          "ms" : 6521,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the"
+        },
+        {
+          "ms" : 6521,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Y"
+        },
+        {
+          "ms" : 6521,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yos"
+        },
+        {
+          "ms" : 6521,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite"
+        },
+        {
+          "ms" : 6521,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of"
+        },
+        {
+          "ms" : 7518,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South"
+        },
+        {
+          "ms" : 7518,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South America"
+        },
+        {
+          "ms" : 8417,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South America with"
+        },
+        {
+          "ms" : 8418,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South America with a"
+        },
+        {
+          "ms" : 8418,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South America with a vari"
+        },
+        {
+          "ms" : 8419,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South America with a variety"
+        },
+        {
+          "ms" : 8419,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South America with a variety of"
+        },
+        {
+          "ms" : 9424,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South America with a variety of gr"
+        },
+        {
+          "ms" : 9424,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South America with a variety of gran"
+        },
+        {
+          "ms" : 9425,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South America with a variety of granite big"
+        },
+        {
+          "ms" : 10313,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South America with a variety of granite big wall"
+        },
+        {
+          "ms" : 10314,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South America with a variety of granite big walls"
+        },
+        {
+          "ms" : 10314,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South America with a variety of granite big walls and"
+        },
+        {
+          "ms" : 10314,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South America with a variety of granite big walls and cr"
+        },
+        {
+          "ms" : 10314,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South America with a variety of granite big walls and crag"
+        },
+        {
+          "ms" : 10314,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South America with a variety of granite big walls and crags"
+        },
+        {
+          "ms" : 11317,
+          "text" : "Chocamo Valley, Chile's premiere climbing destination, known as the Yosemite of South America with a variety of granite big walls and crags."
+        },
+        {
+          "ms" : 11515,
+          "text" : "Chocamo Valley, Chili's premiere climbing destination, known as the Yosemite of South America, with a variety of granite big walls and crags."
+        }
+      ],
+      "reference" : "Cochamó Valley - Chile's premier climbing destination, known as the Yosemite of South America, with a variety of granite big walls and crags.",
+      "releaseToFinalMs" : 39,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 5,
+        "wer" : 0.0909,
+        "words" : 22
+      },
+      "seconds" : 12.12,
+      "set" : "fleurs",
+      "startMs" : 23
+    },
+    {
+      "firstAudioMs" : 104,
+      "firstPartialMs" : 680,
+      "hypothesis" : "Swirl the 2 dry powders together and then with clean wet hands, squeeze them into a ball.",
+      "id" : "1664",
+      "onsetMs" : 440,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 5
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1120,
+          "text" : "So"
+        },
+        {
+          "ms" : 1120,
+          "text" : "So are"
+        },
+        {
+          "ms" : 2019,
+          "text" : "So are the"
+        },
+        {
+          "ms" : 2019,
+          "text" : "So are the 2"
+        },
+        {
+          "ms" : 2019,
+          "text" : "So are the 2 dry"
+        },
+        {
+          "ms" : 2019,
+          "text" : "So are the 2 dry p"
+        },
+        {
+          "ms" : 2019,
+          "text" : "So are the 2 dry pow"
+        },
+        {
+          "ms" : 3013,
+          "text" : "So are the 2 dry powd"
+        },
+        {
+          "ms" : 3013,
+          "text" : "So are the 2 dry powders"
+        },
+        {
+          "ms" : 3013,
+          "text" : "So are the 2 dry powders together"
+        },
+        {
+          "ms" : 3013,
+          "text" : "So are the 2 dry powders together and"
+        },
+        {
+          "ms" : 3013,
+          "text" : "So are the 2 dry powders together and then"
+        },
+        {
+          "ms" : 4029,
+          "text" : "So are the 2 dry powders together and then with"
+        },
+        {
+          "ms" : 4029,
+          "text" : "So are the 2 dry powders together and then with clean"
+        },
+        {
+          "ms" : 4029,
+          "text" : "So are the 2 dry powders together and then with clean w"
+        },
+        {
+          "ms" : 4029,
+          "text" : "So are the 2 dry powders together and then with clean wet"
+        },
+        {
+          "ms" : 4914,
+          "text" : "So are the 2 dry powders together and then with clean wet hands"
+        },
+        {
+          "ms" : 4914,
+          "text" : "So are the 2 dry powders together and then with clean wet hands squ"
+        },
+        {
+          "ms" : 4914,
+          "text" : "So are the 2 dry powders together and then with clean wet hands squee"
+        },
+        {
+          "ms" : 4914,
+          "text" : "So are the 2 dry powders together and then with clean wet hands squeeze"
+        },
+        {
+          "ms" : 4914,
+          "text" : "So are the 2 dry powders together and then with clean wet hands squeeze them"
+        },
+        {
+          "ms" : 4914,
+          "text" : "So are the 2 dry powders together and then with clean wet hands squeeze them into"
+        },
+        {
+          "ms" : 4914,
+          "text" : "So are the 2 dry powders together and then with clean wet hands squeeze them into a"
+        }
+      ],
+      "reference" : "Swirl the two dry powders together and then, with clean wet hands, squeeze them into a ball.",
+      "releaseToFinalMs" : 120,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0,
+        "words" : 17
+      },
+      "seconds" : 5.4,
+      "set" : "fleurs",
+      "startMs" : 24
+    },
+    {
+      "firstAudioMs" : 105,
+      "firstPartialMs" : 809,
+      "hypothesis" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on the borders before the 1967 Mid-East war.",
+      "id" : "1665",
+      "onsetMs" : 300,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 9
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1109,
+          "text" : "The"
+        },
+        {
+          "ms" : 1109,
+          "text" : "The document"
+        },
+        {
+          "ms" : 2019,
+          "text" : "The document,"
+        },
+        {
+          "ms" : 2019,
+          "text" : "The document, acc"
+        },
+        {
+          "ms" : 2019,
+          "text" : "The document, according"
+        },
+        {
+          "ms" : 2019,
+          "text" : "The document, according to"
+        },
+        {
+          "ms" : 2019,
+          "text" : "The document, according to the"
+        },
+        {
+          "ms" : 2019,
+          "text" : "The document, according to the l"
+        },
+        {
+          "ms" : 2019,
+          "text" : "The document, according to the leak"
+        },
+        {
+          "ms" : 3018,
+          "text" : "The document, according to the leak,"
+        },
+        {
+          "ms" : 3018,
+          "text" : "The document, according to the leak, will"
+        },
+        {
+          "ms" : 3018,
+          "text" : "The document, according to the leak, will ref"
+        },
+        {
+          "ms" : 3019,
+          "text" : "The document, according to the leak, will refer"
+        },
+        {
+          "ms" : 3019,
+          "text" : "The document, according to the leak, will refer to"
+        },
+        {
+          "ms" : 3019,
+          "text" : "The document, according to the leak, will refer to the"
+        },
+        {
+          "ms" : 3020,
+          "text" : "The document, according to the leak, will refer to the b"
+        },
+        {
+          "ms" : 3020,
+          "text" : "The document, according to the leak, will refer to the bord"
+        },
+        {
+          "ms" : 4020,
+          "text" : "The document, according to the leak, will refer to the borders"
+        },
+        {
+          "ms" : 4020,
+          "text" : "The document, according to the leak, will refer to the borders dis"
+        },
+        {
+          "ms" : 4020,
+          "text" : "The document, according to the leak, will refer to the borders disp"
+        },
+        {
+          "ms" : 4020,
+          "text" : "The document, according to the leak, will refer to the borders dispute"
+        },
+        {
+          "ms" : 4927,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which"
+        },
+        {
+          "ms" : 4927,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Pal"
+        },
+        {
+          "ms" : 4927,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palest"
+        },
+        {
+          "ms" : 4927,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palestine"
+        },
+        {
+          "ms" : 4928,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants"
+        },
+        {
+          "ms" : 5920,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based"
+        },
+        {
+          "ms" : 5921,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on"
+        },
+        {
+          "ms" : 5921,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on the"
+        },
+        {
+          "ms" : 5922,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on the b"
+        },
+        {
+          "ms" : 5922,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on the bord"
+        },
+        {
+          "ms" : 5923,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on the borders"
+        },
+        {
+          "ms" : 5923,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on the borders before"
+        },
+        {
+          "ms" : 6809,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on the borders before the"
+        },
+        {
+          "ms" : 6809,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on the borders before the 19"
+        },
+        {
+          "ms" : 6810,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on the borders before the 196"
+        },
+        {
+          "ms" : 7814,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on the borders before the 1967 M"
+        },
+        {
+          "ms" : 7815,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on the borders before the 1967 Mid"
+        },
+        {
+          "ms" : 7815,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on the borders before the 1967 MidE"
+        },
+        {
+          "ms" : 7815,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on the borders before the 1967 MidEast"
+        },
+        {
+          "ms" : 7815,
+          "text" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on the borders before the 1967 MidEast War"
+        }
+      ],
+      "reference" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on the borders before the 1967 Mideast War.",
+      "releaseToFinalMs" : 224,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 1,
+        "terms" : 3,
+        "wer" : 0.0833,
+        "words" : 24
+      },
+      "seconds" : 8.28,
+      "set" : "fleurs",
+      "startMs" : 24
+    },
+    {
+      "firstAudioMs" : 110,
+      "firstPartialMs" : 559,
+      "hypothesis" : "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens.",
+      "id" : "1666",
+      "onsetMs" : 860,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 8
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1419,
+          "text" : "You"
+        },
+        {
+          "ms" : 1419,
+          "text" : "You may"
+        },
+        {
+          "ms" : 2325,
+          "text" : "You may also"
+        },
+        {
+          "ms" : 2325,
+          "text" : "You may also wish"
+        },
+        {
+          "ms" : 2325,
+          "text" : "You may also wish to"
+        },
+        {
+          "ms" : 2325,
+          "text" : "You may also wish to cons"
+        },
+        {
+          "ms" : 3315,
+          "text" : "You may also wish to consult"
+        },
+        {
+          "ms" : 3315,
+          "text" : "You may also wish to consult the"
+        },
+        {
+          "ms" : 3315,
+          "text" : "You may also wish to consult the adv"
+        },
+        {
+          "ms" : 3315,
+          "text" : "You may also wish to consult the advice"
+        },
+        {
+          "ms" : 3315,
+          "text" : "You may also wish to consult the advice of"
+        },
+        {
+          "ms" : 4216,
+          "text" : "You may also wish to consult the advice of govern"
+        },
+        {
+          "ms" : 4216,
+          "text" : "You may also wish to consult the advice of governments"
+        },
+        {
+          "ms" : 4216,
+          "text" : "You may also wish to consult the advice of governments other"
+        },
+        {
+          "ms" : 4216,
+          "text" : "You may also wish to consult the advice of governments other than"
+        },
+        {
+          "ms" : 4216,
+          "text" : "You may also wish to consult the advice of governments other than your"
+        },
+        {
+          "ms" : 4216,
+          "text" : "You may also wish to consult the advice of governments other than your own"
+        },
+        {
+          "ms" : 5213,
+          "text" : "You may also wish to consult the advice of governments other than your own,"
+        },
+        {
+          "ms" : 5213,
+          "text" : "You may also wish to consult the advice of governments other than your own, but"
+        },
+        {
+          "ms" : 5213,
+          "text" : "You may also wish to consult the advice of governments other than your own, but their"
+        },
+        {
+          "ms" : 5214,
+          "text" : "You may also wish to consult the advice of governments other than your own, but their adv"
+        },
+        {
+          "ms" : 5214,
+          "text" : "You may also wish to consult the advice of governments other than your own, but their advice"
+        },
+        {
+          "ms" : 6216,
+          "text" : "You may also wish to consult the advice of governments other than your own, but their advice is"
+        },
+        {
+          "ms" : 6216,
+          "text" : "You may also wish to consult the advice of governments other than your own, but their advice is design"
+        },
+        {
+          "ms" : 6217,
+          "text" : "You may also wish to consult the advice of governments other than your own, but their advice is designed"
+        },
+        {
+          "ms" : 6217,
+          "text" : "You may also wish to consult the advice of governments other than your own, but their advice is designed for"
+        },
+        {
+          "ms" : 6217,
+          "text" : "You may also wish to consult the advice of governments other than your own, but their advice is designed for their"
+        },
+        {
+          "ms" : 6217,
+          "text" : "You may also wish to consult the advice of governments other than your own, but their advice is designed for their c"
+        },
+        {
+          "ms" : 6218,
+          "text" : "You may also wish to consult the advice of governments other than your own, but their advice is designed for their cit"
+        },
+        {
+          "ms" : 7120,
+          "text" : "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citiz"
+        },
+        {
+          "ms" : 7121,
+          "text" : "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens"
+        },
+        {
+          "ms" : 8117,
+          "text" : "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens."
+        },
+        {
+          "ms" : 8236,
+          "text" : "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens."
+        }
+      ],
+      "reference" : "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens.",
+      "releaseToFinalMs" : 21,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0,
+        "words" : 22
+      },
+      "seconds" : 8.34,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "firstAudioMs" : 109,
+      "firstPartialMs" : 645,
+      "hypothesis" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys, or gals.",
+      "id" : "1667",
+      "onsetMs" : 780,
+      "pill" : {
+        "rewrites" : 1,
+        "updates" : 14
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1425,
+          "text" : "G"
+        },
+        {
+          "ms" : 2318,
+          "text" : "Gally"
+        },
+        {
+          "ms" : 2318,
+          "text" : "Gally speaking"
+        },
+        {
+          "ms" : 3318,
+          "text" : "Gally speaking,"
+        },
+        {
+          "ms" : 3318,
+          "text" : "Gally speaking, 2"
+        },
+        {
+          "ms" : 3318,
+          "text" : "Gally speaking, 2 beh"
+        },
+        {
+          "ms" : 3318,
+          "text" : "Gally speaking, 2 behavi"
+        },
+        {
+          "ms" : 4211,
+          "text" : "Gally speaking, 2 behaviors"
+        },
+        {
+          "ms" : 4211,
+          "text" : "Gally speaking, 2 behaviors can"
+        },
+        {
+          "ms" : 4211,
+          "text" : "Gally speaking, 2 behaviors can e"
+        },
+        {
+          "ms" : 4211,
+          "text" : "Gally speaking, 2 behaviors can emer"
+        },
+        {
+          "ms" : 4211,
+          "text" : "Gally speaking, 2 behaviors can emerge"
+        },
+        {
+          "ms" : 5214,
+          "text" : "Gally speaking, 2 behaviors can emerge as"
+        },
+        {
+          "ms" : 5214,
+          "text" : "Gally speaking, 2 behaviors can emerge as man"
+        },
+        {
+          "ms" : 5214,
+          "text" : "Gally speaking, 2 behaviors can emerge as manag"
+        },
+        {
+          "ms" : 5214,
+          "text" : "Gally speaking, 2 behaviors can emerge as managers"
+        },
+        {
+          "ms" : 6224,
+          "text" : "Gally speaking, 2 behaviors can emerge as managers be"
+        },
+        {
+          "ms" : 6224,
+          "text" : "Gally speaking, 2 behaviors can emerge as managers begin"
+        },
+        {
+          "ms" : 6225,
+          "text" : "Gally speaking, 2 behaviors can emerge as managers begin to"
+        },
+        {
+          "ms" : 6225,
+          "text" : "Gally speaking, 2 behaviors can emerge as managers begin to lead"
+        },
+        {
+          "ms" : 6226,
+          "text" : "Gally speaking, 2 behaviors can emerge as managers begin to lead their"
+        },
+        {
+          "ms" : 7110,
+          "text" : "Gally speaking, 2 behaviors can emerge as managers begin to lead their for"
+        },
+        {
+          "ms" : 7110,
+          "text" : "Gally speaking, 2 behaviors can emerge as managers begin to lead their former"
+        },
+        {
+          "ms" : 7110,
+          "text" : "Gally speaking, 2 behaviors can emerge as managers begin to lead their former pe"
+        },
+        {
+          "ms" : 7110,
+          "text" : "Gally speaking, 2 behaviors can emerge as managers begin to lead their former peers"
+        },
+        {
+          "ms" : 8116,
+          "text" : "Gally speaking, 2 behaviors can emerge as managers begin to lead their former peers."
+        },
+        {
+          "ms" : 8202,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers."
+        },
+        {
+          "ms" : 8202,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One"
+        },
+        {
+          "ms" : 8202,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One end"
+        },
+        {
+          "ms" : 8202,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One end of"
+        },
+        {
+          "ms" : 9029,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One end of the"
+        },
+        {
+          "ms" : 9029,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One end of the spect"
+        },
+        {
+          "ms" : 9029,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One end of the spectrum"
+        },
+        {
+          "ms" : 9029,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is"
+        },
+        {
+          "ms" : 10017,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying"
+        },
+        {
+          "ms" : 10017,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to"
+        },
+        {
+          "ms" : 10017,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to rem"
+        },
+        {
+          "ms" : 10018,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain"
+        },
+        {
+          "ms" : 11021,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one"
+        },
+        {
+          "ms" : 11021,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of"
+        },
+        {
+          "ms" : 11022,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the"
+        },
+        {
+          "ms" : 11022,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys"
+        },
+        {
+          "ms" : 11919,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or"
+        },
+        {
+          "ms" : 12915,
+          "text" : "Generally speaking, 2 behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys orals"
+        }
+      ],
+      "reference" : "Generally speaking, two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain “one of the guys” (or gals).",
+      "releaseToFinalMs" : 105,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0,
+        "words" : 29
+      },
+      "seconds" : 14.22,
+      "set" : "fleurs",
+      "startMs" : 24
+    },
+    {
+      "firstAudioMs" : 106,
+      "firstPartialMs" : 624,
+      "hypothesis" : "It may also be beneficial for one to buy a wild card, which provides injury to either selections of parks in South Africa or all of the South African national parks.",
+      "id" : "1668",
+      "onsetMs" : 800,
+      "pill" : {
+        "rewrites" : 1,
+        "updates" : 11
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1424,
+          "text" : "It"
+        },
+        {
+          "ms" : 1424,
+          "text" : "It may"
+        },
+        {
+          "ms" : 2317,
+          "text" : "It may also"
+        },
+        {
+          "ms" : 2317,
+          "text" : "It may also be"
+        },
+        {
+          "ms" : 2318,
+          "text" : "It may also be benef"
+        },
+        {
+          "ms" : 2318,
+          "text" : "It may also be benefic"
+        },
+        {
+          "ms" : 2318,
+          "text" : "It may also be beneficial for"
+        },
+        {
+          "ms" : 3321,
+          "text" : "It may also be beneficial for one"
+        },
+        {
+          "ms" : 3321,
+          "text" : "It may also be beneficial for one to"
+        },
+        {
+          "ms" : 3321,
+          "text" : "It may also be beneficial for one to buy"
+        },
+        {
+          "ms" : 3322,
+          "text" : "It may also be beneficial for one to buy a"
+        },
+        {
+          "ms" : 3322,
+          "text" : "It may also be beneficial for one to buy a wild"
+        },
+        {
+          "ms" : 4217,
+          "text" : "It may also be beneficial for one to buy a wild card"
+        },
+        {
+          "ms" : 4218,
+          "text" : "It may also be beneficial for one to buy a wild card which"
+        },
+        {
+          "ms" : 4218,
+          "text" : "It may also be beneficial for one to buy a wild card which prov"
+        },
+        {
+          "ms" : 4219,
+          "text" : "It may also be beneficial for one to buy a wild card which provides"
+        },
+        {
+          "ms" : 5215,
+          "text" : "It may also be beneficial for one to buy a wild card which provides ent"
+        },
+        {
+          "ms" : 5216,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries"
+        },
+        {
+          "ms" : 5216,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to"
+        },
+        {
+          "ms" : 5216,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either"
+        },
+        {
+          "ms" : 5216,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either se"
+        },
+        {
+          "ms" : 6227,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either sele"
+        },
+        {
+          "ms" : 6227,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections"
+        },
+        {
+          "ms" : 6228,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of"
+        },
+        {
+          "ms" : 6228,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of park"
+        },
+        {
+          "ms" : 6229,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of parks"
+        },
+        {
+          "ms" : 6230,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of parks in"
+        },
+        {
+          "ms" : 7116,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of parks in South"
+        },
+        {
+          "ms" : 7116,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of parks in South Africa"
+        },
+        {
+          "ms" : 7116,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of parks in South Africa or"
+        },
+        {
+          "ms" : 8125,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of parks in South Africa or all"
+        },
+        {
+          "ms" : 8126,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of parks in South Africa or all of"
+        },
+        {
+          "ms" : 8126,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of parks in South Africa or all of the"
+        },
+        {
+          "ms" : 8126,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of parks in South Africa or all of the South"
+        },
+        {
+          "ms" : 9026,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of parks in South Africa or all of the South Afric"
+        },
+        {
+          "ms" : 9027,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of parks in South Africa or all of the South African"
+        },
+        {
+          "ms" : 9027,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of parks in South Africa or all of the South African National"
+        },
+        {
+          "ms" : 9028,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of parks in South Africa or all of the South African National park"
+        },
+        {
+          "ms" : 9029,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of parks in South Africa or all of the South African National parks"
+        },
+        {
+          "ms" : 10019,
+          "text" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of parks in South Africa or all of the South African National parks."
+        },
+        {
+          "ms" : 10180,
+          "text" : "It may also be beneficial for one to buy a wild card, which provides entries to either selections of parks in South Africa or all of the South African National Parks."
+        }
+      ],
+      "reference" : "It may also be beneficial for one to buy a Wild Card, which provides entry to either selections of parks in South Africa or all of the South African National Parks.",
+      "releaseToFinalMs" : 170,
+      "score" : {
+        "edits" : 1,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 8,
+        "wer" : 0.0323,
+        "words" : 31
+      },
+      "seconds" : 10.44,
+      "set" : "fleurs",
+      "startMs" : 24
+    },
+    {
+      "firstAudioMs" : 109,
+      "firstPartialMs" : 1184,
+      "hypothesis" : "Police superintendent genres, Shankar Solansky, said he accused the peer in court with covered faces.",
+      "id" : "1669",
+      "onsetMs" : 240,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 9
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1424,
+          "text" : "Pol"
+        },
+        {
+          "ms" : 1424,
+          "text" : "Police"
+        },
+        {
+          "ms" : 2315,
+          "text" : "Police s"
+        },
+        {
+          "ms" : 2315,
+          "text" : "Police sup"
+        },
+        {
+          "ms" : 2315,
+          "text" : "Police superi"
+        },
+        {
+          "ms" : 2315,
+          "text" : "Police superint"
+        },
+        {
+          "ms" : 2315,
+          "text" : "Police superintend"
+        },
+        {
+          "ms" : 2315,
+          "text" : "Police superintendent"
+        },
+        {
+          "ms" : 3315,
+          "text" : "Police superintendent gen"
+        },
+        {
+          "ms" : 3315,
+          "text" : "Police superintendent genres"
+        },
+        {
+          "ms" : 3315,
+          "text" : "Police superintendent genres Sh"
+        },
+        {
+          "ms" : 3315,
+          "text" : "Police superintendent genres Shan"
+        },
+        {
+          "ms" : 3316,
+          "text" : "Police superintendent genres Shangh"
+        },
+        {
+          "ms" : 4218,
+          "text" : "Police superintendent genres Shanghhar"
+        },
+        {
+          "ms" : 4218,
+          "text" : "Police superintendent genres Shanghhar Sol"
+        },
+        {
+          "ms" : 4218,
+          "text" : "Police superintendent genres Shanghhar Solol"
+        },
+        {
+          "ms" : 4218,
+          "text" : "Police superintendent genres Shanghhar Sololenski"
+        },
+        {
+          "ms" : 5220,
+          "text" : "Police superintendent genres Shanghhar Sololenski said"
+        },
+        {
+          "ms" : 6224,
+          "text" : "Police superintendent genres Shanghhar Sololenski said he"
+        },
+        {
+          "ms" : 6224,
+          "text" : "Police superintendent genres Shanghhar Sololenski said he acc"
+        },
+        {
+          "ms" : 6224,
+          "text" : "Police superintendent genres Shanghhar Sololenski said he accQ"
+        },
+        {
+          "ms" : 6224,
+          "text" : "Police superintendent genres Shanghhar Sololenski said he accQs"
+        },
+        {
+          "ms" : 6224,
+          "text" : "Police superintendent genres Shanghhar Sololenski said he accQs app"
+        },
+        {
+          "ms" : 6224,
+          "text" : "Police superintendent genres Shanghhar Sololenski said he accQs appear"
+        },
+        {
+          "ms" : 7114,
+          "text" : "Police superintendent genres Shanghhar Sololenski said he accQs appear in"
+        },
+        {
+          "ms" : 7114,
+          "text" : "Police superintendent genres Shanghhar Sololenski said he accQs appear in court"
+        },
+        {
+          "ms" : 7114,
+          "text" : "Police superintendent genres Shanghhar Sololenski said he accQs appear in court with"
+        },
+        {
+          "ms" : 7114,
+          "text" : "Police superintendent genres Shanghhar Sololenski said he accQs appear in court with co"
+        },
+        {
+          "ms" : 7115,
+          "text" : "Police superintendent genres Shanghhar Sololenski said he accQs appear in court with cove"
+        },
+        {
+          "ms" : 8113,
+          "text" : "Police superintendent genres Shanghhar Sololenski said he accQs appear in court with covered"
+        },
+        {
+          "ms" : 8113,
+          "text" : "Police superintendent genres Shanghhar Sololenski said he accQs appear in court with covered f"
+        },
+        {
+          "ms" : 8113,
+          "text" : "Police superintendent genres Shanghhar Sololenski said he accQs appear in court with covered faces"
+        },
+        {
+          "ms" : 9017,
+          "text" : "Police superintendent genres Shanghhar Sololenski said he accQs appear in court with covered faces."
+        }
+      ],
+      "reference" : "Police superintendent Chandra Shekhar Solanki said the accused appeared in court with covered faces.",
+      "releaseToFinalMs" : 152,
+      "score" : {
+        "edits" : 6,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 3,
+        "terms" : 3,
+        "wer" : 0.4286,
+        "words" : 14
+      },
+      "seconds" : 9.14,
+      "set" : "fleurs",
+      "startMs" : 6
+    },
+    {
+      "firstAudioMs" : 108,
+      "firstPartialMs" : 580,
+      "hypothesis" : "Congress began funding the obscenity initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography.",
+      "id" : "1671",
+      "onsetMs" : 540,
+      "pill" : {
+        "rewrites" : 1,
+        "updates" : 11
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1120,
+          "text" : "C"
+        },
+        {
+          "ms" : 1121,
+          "text" : "Cong"
+        },
+        {
+          "ms" : 2021,
+          "text" : "Congress"
+        },
+        {
+          "ms" : 2021,
+          "text" : "Congress began"
+        },
+        {
+          "ms" : 2022,
+          "text" : "Congress began fund"
+        },
+        {
+          "ms" : 2022,
+          "text" : "Congress began funding"
+        },
+        {
+          "ms" : 3017,
+          "text" : "Congress began funding the"
+        },
+        {
+          "ms" : 3017,
+          "text" : "Congress began funding the obs"
+        },
+        {
+          "ms" : 3017,
+          "text" : "Congress began funding the obsc"
+        },
+        {
+          "ms" : 3017,
+          "text" : "Congress began funding the obscen"
+        },
+        {
+          "ms" : 3017,
+          "text" : "Congress began funding the obscenity"
+        },
+        {
+          "ms" : 4016,
+          "text" : "Congress began funding the obscenity in"
+        },
+        {
+          "ms" : 4016,
+          "text" : "Congress began funding the obscenity initi"
+        },
+        {
+          "ms" : 4016,
+          "text" : "Congress began funding the obscenity initiative"
+        },
+        {
+          "ms" : 4017,
+          "text" : "Congress began funding the obscenity initiative and"
+        },
+        {
+          "ms" : 4918,
+          "text" : "Congress began funding the obscenity initiative and f"
+        },
+        {
+          "ms" : 4918,
+          "text" : "Congress began funding the obscenity initiative and fisc"
+        },
+        {
+          "ms" : 4919,
+          "text" : "Congress began funding the obscenity initiative and fiscal"
+        },
+        {
+          "ms" : 4919,
+          "text" : "Congress began funding the obscenity initiative and fiscal 200"
+        },
+        {
+          "ms" : 4919,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005"
+        },
+        {
+          "ms" : 5915,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and"
+        },
+        {
+          "ms" : 5915,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and spec"
+        },
+        {
+          "ms" : 5915,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified"
+        },
+        {
+          "ms" : 5915,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that"
+        },
+        {
+          "ms" : 6821,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that the"
+        },
+        {
+          "ms" : 6821,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that the F"
+        },
+        {
+          "ms" : 6821,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that the FB"
+        },
+        {
+          "ms" : 6821,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that the FBI"
+        },
+        {
+          "ms" : 6821,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that the FBI must"
+        },
+        {
+          "ms" : 6821,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that the FBI must dev"
+        },
+        {
+          "ms" : 7815,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that the FBI must devote"
+        },
+        {
+          "ms" : 7816,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that the FBI must devote 10"
+        },
+        {
+          "ms" : 7816,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that the FBI must devote 10 ag"
+        },
+        {
+          "ms" : 7816,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that the FBI must devote 10 agents"
+        },
+        {
+          "ms" : 7816,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that the FBI must devote 10 agents to"
+        },
+        {
+          "ms" : 8835,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that the FBI must devote 10 agents to ad"
+        },
+        {
+          "ms" : 8836,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that the FBI must devote 10 agents to adult"
+        },
+        {
+          "ms" : 8837,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that the FBI must devote 10 agents to adult porn"
+        },
+        {
+          "ms" : 8837,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that the FBI must devote 10 agents to adult pornograp"
+        },
+        {
+          "ms" : 8838,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography"
+        },
+        {
+          "ms" : 9721,
+          "text" : "Congress began funding the obscenity initiative and fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography."
+        },
+        {
+          "ms" : 9894,
+          "text" : "Congress began funding the obscenity initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography."
+        }
+      ],
+      "reference" : "Congress began funding the obscenity initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography.",
+      "releaseToFinalMs" : 164,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 2,
+        "termErrors" : 0,
+        "terms" : 1,
+        "wer" : 0,
+        "words" : 21
+      },
+      "seconds" : 10.02,
+      "set" : "fleurs",
+      "startMs" : 26
+    },
+    {
+      "firstAudioMs" : 107,
+      "firstPartialMs" : 455,
+      "hypothesis" : "All right, be careful not to allow fabric to become too hot, which can cause shrinkage or in extreme cases, scorch.",
+      "id" : "1672",
+      "onsetMs" : 260,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 10
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 715,
+          "text" : "Oh"
+        },
+        {
+          "ms" : 1719,
+          "text" : "Oh,"
+        },
+        {
+          "ms" : 1719,
+          "text" : "Oh, Be"
+        },
+        {
+          "ms" : 2719,
+          "text" : "Oh, Be care"
+        },
+        {
+          "ms" : 2719,
+          "text" : "Oh, Be careful"
+        },
+        {
+          "ms" : 2719,
+          "text" : "Oh, Be careful not"
+        },
+        {
+          "ms" : 2719,
+          "text" : "Oh, Be careful not to"
+        },
+        {
+          "ms" : 3617,
+          "text" : "Oh, Be careful not to allow"
+        },
+        {
+          "ms" : 3618,
+          "text" : "Oh, Be careful not to allow f"
+        },
+        {
+          "ms" : 3618,
+          "text" : "Oh, Be careful not to allow fab"
+        },
+        {
+          "ms" : 4626,
+          "text" : "Oh, Be careful not to allow fabric to"
+        },
+        {
+          "ms" : 4626,
+          "text" : "Oh, Be careful not to allow fabric to become"
+        },
+        {
+          "ms" : 4626,
+          "text" : "Oh, Be careful not to allow fabric to become too"
+        },
+        {
+          "ms" : 5518,
+          "text" : "Oh, Be careful not to allow fabric to become too hot"
+        },
+        {
+          "ms" : 5518,
+          "text" : "Oh, Be careful not to allow fabric to become too hot,"
+        },
+        {
+          "ms" : 5518,
+          "text" : "Oh, Be careful not to allow fabric to become too hot, which"
+        },
+        {
+          "ms" : 5519,
+          "text" : "Oh, Be careful not to allow fabric to become too hot, which can"
+        },
+        {
+          "ms" : 6523,
+          "text" : "Oh, Be careful not to allow fabric to become too hot, which can cause"
+        },
+        {
+          "ms" : 6524,
+          "text" : "Oh, Be careful not to allow fabric to become too hot, which can cause sh"
+        },
+        {
+          "ms" : 6524,
+          "text" : "Oh, Be careful not to allow fabric to become too hot, which can cause shrin"
+        },
+        {
+          "ms" : 6524,
+          "text" : "Oh, Be careful not to allow fabric to become too hot, which can cause shrink"
+        },
+        {
+          "ms" : 6525,
+          "text" : "Oh, Be careful not to allow fabric to become too hot, which can cause shrinkage"
+        },
+        {
+          "ms" : 7522,
+          "text" : "Oh, Be careful not to allow fabric to become too hot, which can cause shrinkage or"
+        },
+        {
+          "ms" : 8421,
+          "text" : "Oh, Be careful not to allow fabric to become too hot, which can cause shrinkage or in"
+        },
+        {
+          "ms" : 8422,
+          "text" : "Oh, Be careful not to allow fabric to become too hot, which can cause shrinkage or in ext"
+        },
+        {
+          "ms" : 8422,
+          "text" : "Oh, Be careful not to allow fabric to become too hot, which can cause shrinkage or in extreme"
+        },
+        {
+          "ms" : 8423,
+          "text" : "Oh, Be careful not to allow fabric to become too hot, which can cause shrinkage or in extreme cases"
+        },
+        {
+          "ms" : 9421,
+          "text" : "Oh, Be careful not to allow fabric to become too hot, which can cause shrinkage or in extreme cases sc"
+        },
+        {
+          "ms" : 9422,
+          "text" : "Oh, Be careful not to allow fabric to become too hot, which can cause shrinkage or in extreme cases scorch"
+        }
+      ],
+      "reference" : "Be careful not to allow fabric to become too hot (which can cause shrinkage, or in extreme cases, scorch).",
+      "releaseToFinalMs" : 164,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0.1053,
+        "words" : 19
+      },
+      "seconds" : 10.16,
+      "set" : "fleurs",
+      "startMs" : 23
+    },
+    {
+      "firstAudioMs" : 108,
+      "firstPartialMs" : 444,
+      "hypothesis" : "During the Revolutionary War, the 13 states 1st formed a weak central government, with the Congress being its only component under the Articles of Confederation.",
+      "id" : "1673",
+      "onsetMs" : 680,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 10
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1124,
+          "text" : "D"
+        },
+        {
+          "ms" : 1124,
+          "text" : "During"
+        },
+        {
+          "ms" : 2016,
+          "text" : "During the"
+        },
+        {
+          "ms" : 2016,
+          "text" : "During the Re"
+        },
+        {
+          "ms" : 2016,
+          "text" : "During the Rev"
+        },
+        {
+          "ms" : 2016,
+          "text" : "During the Revolution"
+        },
+        {
+          "ms" : 2016,
+          "text" : "During the Revolutionary"
+        },
+        {
+          "ms" : 3016,
+          "text" : "During the Revolutionary War"
+        },
+        {
+          "ms" : 3016,
+          "text" : "During the Revolutionary War,"
+        },
+        {
+          "ms" : 3016,
+          "text" : "During the Revolutionary War, the"
+        },
+        {
+          "ms" : 3016,
+          "text" : "During the Revolutionary War, the 13"
+        },
+        {
+          "ms" : 4020,
+          "text" : "During the Revolutionary War, the 13 states"
+        },
+        {
+          "ms" : 4020,
+          "text" : "During the Revolutionary War, the 13 states first"
+        },
+        {
+          "ms" : 4020,
+          "text" : "During the Revolutionary War, the 13 states first for"
+        },
+        {
+          "ms" : 4020,
+          "text" : "During the Revolutionary War, the 13 states first formed"
+        },
+        {
+          "ms" : 4916,
+          "text" : "During the Revolutionary War, the 13 states first formed a"
+        },
+        {
+          "ms" : 4916,
+          "text" : "During the Revolutionary War, the 13 states first formed a we"
+        },
+        {
+          "ms" : 4916,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak"
+        },
+        {
+          "ms" : 4916,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak cent"
+        },
+        {
+          "ms" : 4916,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central"
+        },
+        {
+          "ms" : 5914,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government"
+        },
+        {
+          "ms" : 5915,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with"
+        },
+        {
+          "ms" : 5916,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the"
+        },
+        {
+          "ms" : 6822,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the C"
+        },
+        {
+          "ms" : 6822,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the Cong"
+        },
+        {
+          "ms" : 6822,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the Congress being"
+        },
+        {
+          "ms" : 6823,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the Congress being its"
+        },
+        {
+          "ms" : 6824,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the Congress being its only"
+        },
+        {
+          "ms" : 7813,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the Congress being its only comp"
+        },
+        {
+          "ms" : 7813,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the Congress being its only compon"
+        },
+        {
+          "ms" : 7813,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the Congress being its only component under"
+        },
+        {
+          "ms" : 7813,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the Congress being its only component under the"
+        },
+        {
+          "ms" : 7814,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the Congress being its only component under the art"
+        },
+        {
+          "ms" : 7814,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the Congress being its only component under the artic"
+        },
+        {
+          "ms" : 8817,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the Congress being its only component under the articles"
+        },
+        {
+          "ms" : 8817,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the Congress being its only component under the articles of"
+        },
+        {
+          "ms" : 8817,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the Congress being its only component under the articles of Con"
+        },
+        {
+          "ms" : 8817,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the Congress being its only component under the articles of Conf"
+        },
+        {
+          "ms" : 8818,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the Congress being its only component under the articles of Confed"
+        },
+        {
+          "ms" : 8818,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the Congress being its only component under the articles of Confeder"
+        },
+        {
+          "ms" : 9714,
+          "text" : "During the Revolutionary War, the 13 states first formed a weak central government with the Congress being its only component under the articles of Confederation"
+        }
+      ],
+      "reference" : "During the Revolutionary War, the thirteen states first formed a weak central government—with the Congress being its only component—under the Articles of Confederation.",
+      "releaseToFinalMs" : 225,
+      "score" : {
+        "edits" : 1,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 5,
+        "wer" : 0.04,
+        "words" : 25
+      },
+      "seconds" : 10.08,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "firstAudioMs" : 108,
+      "firstPartialMs" : 1596,
+      "hypothesis" : "Apia is the capital of Samoa. The town is on the island of Upolute, and has a population of just under 40,000.",
+      "id" : "1684",
+      "onsetMs" : 120,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 9
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1716,
+          "text" : "App"
+        },
+        {
+          "ms" : 1716,
+          "text" : "Appia"
+        },
+        {
+          "ms" : 2707,
+          "text" : "Appia is"
+        },
+        {
+          "ms" : 2707,
+          "text" : "Appia is the"
+        },
+        {
+          "ms" : 2707,
+          "text" : "Appia is the capital"
+        },
+        {
+          "ms" : 2707,
+          "text" : "Appia is the capital of"
+        },
+        {
+          "ms" : 3622,
+          "text" : "Appia is the capital of Sam"
+        },
+        {
+          "ms" : 3622,
+          "text" : "Appia is the capital of Samo"
+        },
+        {
+          "ms" : 3622,
+          "text" : "Appia is the capital of Samoa"
+        },
+        {
+          "ms" : 3622,
+          "text" : "Appia is the capital of Samoa."
+        },
+        {
+          "ms" : 3623,
+          "text" : "Appia is the capital of Samoa,"
+        },
+        {
+          "ms" : 4622,
+          "text" : "Appia is the capital of Samoa, The"
+        },
+        {
+          "ms" : 4622,
+          "text" : "Appia is the capital of Samoa, The town"
+        },
+        {
+          "ms" : 4622,
+          "text" : "Appia is the capital of Samoa, The town is"
+        },
+        {
+          "ms" : 4623,
+          "text" : "Appia is the capital of Samoa, The town is on"
+        },
+        {
+          "ms" : 5514,
+          "text" : "Appia is the capital of Samoa, The town is on the"
+        },
+        {
+          "ms" : 5514,
+          "text" : "Appia is the capital of Samoa, The town is on the island"
+        },
+        {
+          "ms" : 5514,
+          "text" : "Appia is the capital of Samoa, The town is on the island of"
+        },
+        {
+          "ms" : 6517,
+          "text" : "Appia is the capital of Samoa, The town is on the island of U"
+        },
+        {
+          "ms" : 6517,
+          "text" : "Appia is the capital of Samoa, The town is on the island of Uol"
+        },
+        {
+          "ms" : 8417,
+          "text" : "Appia is the capital of Samoa, The town is on the island of Uolut and"
+        },
+        {
+          "ms" : 8417,
+          "text" : "Appia is the capital of Samoa, The town is on the island of Uolut and has"
+        },
+        {
+          "ms" : 8417,
+          "text" : "Appia is the capital of Samoa, The town is on the island of Uolut and has a"
+        },
+        {
+          "ms" : 8417,
+          "text" : "Appia is the capital of Samoa, The town is on the island of Uolut and has a population"
+        },
+        {
+          "ms" : 9417,
+          "text" : "Appia is the capital of Samoa, The town is on the island of Uolut and has a population of"
+        },
+        {
+          "ms" : 9417,
+          "text" : "Appia is the capital of Samoa, The town is on the island of Uolut and has a population of just"
+        },
+        {
+          "ms" : 9417,
+          "text" : "Appia is the capital of Samoa, The town is on the island of Uolut and has a population of just under"
+        },
+        {
+          "ms" : 10318,
+          "text" : "Appia is the capital of Samoa, The town is on the island of Uolut and has a population of just under 40"
+        },
+        {
+          "ms" : 10318,
+          "text" : "Appia is the capital of Samoa, The town is on the island of Uolut and has a population of just under 40,000."
+        }
+      ],
+      "reference" : "Apia is the capital of Samoa. The town is on the island of Upolu and has a population of just under 40,000.",
+      "releaseToFinalMs" : 165,
+      "score" : {
+        "edits" : 1,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 1,
+        "terms" : 2,
+        "wer" : 0.0455,
+        "words" : 22
+      },
+      "seconds" : 10.96,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "firstAudioMs" : 108,
+      "firstPartialMs" : 697,
+      "hypothesis" : "For example, the most common still image photography format in the world is 35 millimeter, which was the dominant film size at the close of the analog film era.",
+      "id" : "1685",
+      "onsetMs" : 1620,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 11
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 2317,
+          "text" : "For"
+        },
+        {
+          "ms" : 3319,
+          "text" : "For example"
+        },
+        {
+          "ms" : 3319,
+          "text" : "For example,"
+        },
+        {
+          "ms" : 3319,
+          "text" : "For example, the"
+        },
+        {
+          "ms" : 4217,
+          "text" : "For example, the most"
+        },
+        {
+          "ms" : 4217,
+          "text" : "For example, the most common"
+        },
+        {
+          "ms" : 4217,
+          "text" : "For example, the most common still"
+        },
+        {
+          "ms" : 5219,
+          "text" : "For example, the most common still image"
+        },
+        {
+          "ms" : 5220,
+          "text" : "For example, the most common still image phot"
+        },
+        {
+          "ms" : 5220,
+          "text" : "For example, the most common still image photograp"
+        },
+        {
+          "ms" : 5220,
+          "text" : "For example, the most common still image photography"
+        },
+        {
+          "ms" : 6214,
+          "text" : "For example, the most common still image photography form"
+        },
+        {
+          "ms" : 6214,
+          "text" : "For example, the most common still image photography format"
+        },
+        {
+          "ms" : 6214,
+          "text" : "For example, the most common still image photography format in"
+        },
+        {
+          "ms" : 6215,
+          "text" : "For example, the most common still image photography format in the"
+        },
+        {
+          "ms" : 6215,
+          "text" : "For example, the most common still image photography format in the world"
+        },
+        {
+          "ms" : 7112,
+          "text" : "For example, the most common still image photography format in the world is"
+        },
+        {
+          "ms" : 7112,
+          "text" : "For example, the most common still image photography format in the world is 35"
+        },
+        {
+          "ms" : 8114,
+          "text" : "For example, the most common still image photography format in the world is 35 mill"
+        },
+        {
+          "ms" : 8114,
+          "text" : "For example, the most common still image photography format in the world is 35 millime"
+        },
+        {
+          "ms" : 8114,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter"
+        },
+        {
+          "ms" : 8115,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter,"
+        },
+        {
+          "ms" : 9022,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter, which"
+        },
+        {
+          "ms" : 9024,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter, which was"
+        },
+        {
+          "ms" : 9024,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter, which was the"
+        },
+        {
+          "ms" : 9024,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter, which was the do"
+        },
+        {
+          "ms" : 9024,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter, which was the domin"
+        },
+        {
+          "ms" : 9025,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter, which was the dominant"
+        },
+        {
+          "ms" : 10021,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter, which was the dominant film"
+        },
+        {
+          "ms" : 10021,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter, which was the dominant film size"
+        },
+        {
+          "ms" : 10021,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter, which was the dominant film size at"
+        },
+        {
+          "ms" : 11021,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter, which was the dominant film size at the"
+        },
+        {
+          "ms" : 11023,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter, which was the dominant film size at the close"
+        },
+        {
+          "ms" : 11026,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter, which was the dominant film size at the close of"
+        },
+        {
+          "ms" : 11026,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter, which was the dominant film size at the close of the"
+        },
+        {
+          "ms" : 11914,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter, which was the dominant film size at the close of the an"
+        },
+        {
+          "ms" : 11914,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter, which was the dominant film size at the close of the anal"
+        },
+        {
+          "ms" : 11915,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter, which was the dominant film size at the close of the analog"
+        },
+        {
+          "ms" : 11916,
+          "text" : "For example, the most common still image photography format in the world is 35 millimeter, which was the dominant film size at the close of the analog film"
+        }
+      ],
+      "reference" : "For example, the most common still image photography format in the world is 35mm, which was the dominant film size at the close of the analog film era.",
+      "releaseToFinalMs" : 219,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 1,
+        "numbers" : 1,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0.0714,
+        "words" : 28
+      },
+      "seconds" : 13.92,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "firstAudioMs" : 108,
+      "firstPartialMs" : 423,
+      "hypothesis" : "But after losing the captain's wicket, India only made 36 runs, losing 7 wickens to end the innings.",
+      "id" : "1693",
+      "onsetMs" : 300,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 7
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 723,
+          "text" : "But"
+        },
+        {
+          "ms" : 1721,
+          "text" : "But after"
+        },
+        {
+          "ms" : 1722,
+          "text" : "But after los"
+        },
+        {
+          "ms" : 1722,
+          "text" : "But after losing"
+        },
+        {
+          "ms" : 1722,
+          "text" : "But after losing the"
+        },
+        {
+          "ms" : 1722,
+          "text" : "But after losing the capt"
+        },
+        {
+          "ms" : 1722,
+          "text" : "But after losing the captain"
+        },
+        {
+          "ms" : 2725,
+          "text" : "But after losing the captain'"
+        },
+        {
+          "ms" : 2725,
+          "text" : "But after losing the captain's"
+        },
+        {
+          "ms" : 2725,
+          "text" : "But after losing the captain's w"
+        },
+        {
+          "ms" : 2725,
+          "text" : "But after losing the captain's wick"
+        },
+        {
+          "ms" : 2725,
+          "text" : "But after losing the captain's wicket"
+        },
+        {
+          "ms" : 2725,
+          "text" : "But after losing the captain's wicket India"
+        },
+        {
+          "ms" : 3619,
+          "text" : "But after losing the captain's wicket India only"
+        },
+        {
+          "ms" : 3619,
+          "text" : "But after losing the captain's wicket India only made"
+        },
+        {
+          "ms" : 3619,
+          "text" : "But after losing the captain's wicket India only made 36"
+        },
+        {
+          "ms" : 4625,
+          "text" : "But after losing the captain's wicket India only made 36 run"
+        },
+        {
+          "ms" : 4625,
+          "text" : "But after losing the captain's wicket India only made 36 runs"
+        },
+        {
+          "ms" : 4625,
+          "text" : "But after losing the captain's wicket India only made 36 runs,"
+        },
+        {
+          "ms" : 5522,
+          "text" : "But after losing the captain's wicket India only made 36 runs, los"
+        },
+        {
+          "ms" : 5522,
+          "text" : "But after losing the captain's wicket India only made 36 runs, losing"
+        },
+        {
+          "ms" : 5522,
+          "text" : "But after losing the captain's wicket India only made 36 runs, losing 7"
+        },
+        {
+          "ms" : 5523,
+          "text" : "But after losing the captain's wicket India only made 36 runs, losing 7 W"
+        },
+        {
+          "ms" : 5523,
+          "text" : "But after losing the captain's wicket India only made 36 runs, losing 7 Wick"
+        },
+        {
+          "ms" : 5523,
+          "text" : "But after losing the captain's wicket India only made 36 runs, losing 7 Wickans"
+        },
+        {
+          "ms" : 6516,
+          "text" : "But after losing the captain's wicket India only made 36 runs, losing 7 Wickans to"
+        },
+        {
+          "ms" : 6516,
+          "text" : "But after losing the captain's wicket India only made 36 runs, losing 7 Wickans to end"
+        },
+        {
+          "ms" : 6516,
+          "text" : "But after losing the captain's wicket India only made 36 runs, losing 7 Wickans to end the"
+        },
+        {
+          "ms" : 6516,
+          "text" : "But after losing the captain's wicket India only made 36 runs, losing 7 Wickans to end the in"
+        }
+      ],
+      "reference" : "But, after losing the captain's wicket India only made 36 runs loosing 7 wickets to end the innings.",
+      "releaseToFinalMs" : 153,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 0,
+        "numbers" : 2,
+        "termErrors" : 0,
+        "terms" : 1,
+        "wer" : 0.1111,
+        "words" : 18
+      },
+      "seconds" : 6.66,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "firstAudioMs" : 107,
+      "firstPartialMs" : 677,
+      "hypothesis" : "Goats seem to have been 1st domesticated roughly 10,000 years ago in the Zagros Mountains of Iran.",
+      "id" : "1701",
+      "onsetMs" : 440,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 7
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1117,
+          "text" : "Go"
+        },
+        {
+          "ms" : 2019,
+          "text" : "Goats"
+        },
+        {
+          "ms" : 2019,
+          "text" : "Goats seem"
+        },
+        {
+          "ms" : 2019,
+          "text" : "Goats seem to"
+        },
+        {
+          "ms" : 2019,
+          "text" : "Goats seem to have"
+        },
+        {
+          "ms" : 2019,
+          "text" : "Goats seem to have been"
+        },
+        {
+          "ms" : 3023,
+          "text" : "Goats seem to have been 1"
+        },
+        {
+          "ms" : 3023,
+          "text" : "Goats seem to have been 1st"
+        },
+        {
+          "ms" : 3023,
+          "text" : "Goats seem to have been 1st do"
+        },
+        {
+          "ms" : 3023,
+          "text" : "Goats seem to have been 1st dom"
+        },
+        {
+          "ms" : 3024,
+          "text" : "Goats seem to have been 1st domest"
+        },
+        {
+          "ms" : 3024,
+          "text" : "Goats seem to have been 1st domesticated"
+        },
+        {
+          "ms" : 4017,
+          "text" : "Goats seem to have been 1st domesticated r"
+        },
+        {
+          "ms" : 4017,
+          "text" : "Goats seem to have been 1st domesticated rough"
+        },
+        {
+          "ms" : 4017,
+          "text" : "Goats seem to have been 1st domesticated roughly"
+        },
+        {
+          "ms" : 4018,
+          "text" : "Goats seem to have been 1st domesticated roughly 10"
+        },
+        {
+          "ms" : 4018,
+          "text" : "Goats seem to have been 1st domesticated roughly 10,000"
+        },
+        {
+          "ms" : 4910,
+          "text" : "Goats seem to have been 1st domesticated roughly 10,000 years"
+        },
+        {
+          "ms" : 4910,
+          "text" : "Goats seem to have been 1st domesticated roughly 10,000 years ago"
+        },
+        {
+          "ms" : 4910,
+          "text" : "Goats seem to have been 1st domesticated roughly 10,000 years ago in"
+        },
+        {
+          "ms" : 5919,
+          "text" : "Goats seem to have been 1st domesticated roughly 10,000 years ago in the"
+        },
+        {
+          "ms" : 5919,
+          "text" : "Goats seem to have been 1st domesticated roughly 10,000 years ago in the Z"
+        },
+        {
+          "ms" : 5919,
+          "text" : "Goats seem to have been 1st domesticated roughly 10,000 years ago in the Zag"
+        },
+        {
+          "ms" : 5919,
+          "text" : "Goats seem to have been 1st domesticated roughly 10,000 years ago in the Zagros"
+        },
+        {
+          "ms" : 5919,
+          "text" : "Goats seem to have been 1st domesticated roughly 10,000 years ago in the Zagros Mount"
+        },
+        {
+          "ms" : 5919,
+          "text" : "Goats seem to have been 1st domesticated roughly 10,000 years ago in the Zagros Mountains"
+        },
+        {
+          "ms" : 6807,
+          "text" : "Goats seem to have been 1st domesticated roughly 10,000 years ago in the Zagros Mountains of"
+        },
+        {
+          "ms" : 6807,
+          "text" : "Goats seem to have been 1st domesticated roughly 10,000 years ago in the Zagros Mountains of I"
+        },
+        {
+          "ms" : 6807,
+          "text" : "Goats seem to have been 1st domesticated roughly 10,000 years ago in the Zagros Mountains of Iran"
+        }
+      ],
+      "reference" : "Goats seem to have been first domesticated roughly 10,000 years ago in the Zagros Mountains of Iran.",
+      "releaseToFinalMs" : 140,
+      "score" : {
+        "edits" : 1,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 0,
+        "terms" : 3,
+        "wer" : 0.0588,
+        "words" : 17
+      },
+      "seconds" : 6.9,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "firstAudioMs" : 109,
+      "firstPartialMs" : 1414,
+      "hypothesis" : "In 1990, it was added to the list of world heritage sites and danger due to the threat of desert sands.",
+      "id" : "1704",
+      "onsetMs" : 300,
+      "pill" : {
+        "rewrites" : 1,
+        "updates" : 11
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1714,
+          "text" : "In"
+        },
+        {
+          "ms" : 2717,
+          "text" : "In 19"
+        },
+        {
+          "ms" : 2717,
+          "text" : "In 1990"
+        },
+        {
+          "ms" : 2717,
+          "text" : "In 1990 it"
+        },
+        {
+          "ms" : 3618,
+          "text" : "In 1990 it was"
+        },
+        {
+          "ms" : 3618,
+          "text" : "In 1990 it was added"
+        },
+        {
+          "ms" : 3618,
+          "text" : "In 1990 it was added to"
+        },
+        {
+          "ms" : 3618,
+          "text" : "In 1990 it was added to the"
+        },
+        {
+          "ms" : 3618,
+          "text" : "In 1990 it was added to the list"
+        },
+        {
+          "ms" : 4613,
+          "text" : "In 1990 it was added to the list of"
+        },
+        {
+          "ms" : 4613,
+          "text" : "In 1990 it was added to the list of world"
+        },
+        {
+          "ms" : 4614,
+          "text" : "In 1990 it was added to the list of world he"
+        },
+        {
+          "ms" : 4614,
+          "text" : "In 1990 it was added to the list of world herit"
+        },
+        {
+          "ms" : 4614,
+          "text" : "In 1990 it was added to the list of world heritage"
+        },
+        {
+          "ms" : 5515,
+          "text" : "In 1990 it was added to the list of world heritage sit"
+        },
+        {
+          "ms" : 5515,
+          "text" : "In 1990 it was added to the list of world heritage sites"
+        },
+        {
+          "ms" : 5515,
+          "text" : "In 1990 it was added to the list of world heritage sites and"
+        },
+        {
+          "ms" : 5516,
+          "text" : "In 1990 it was added to the list of world heritage sites and danger"
+        },
+        {
+          "ms" : 6520,
+          "text" : "In 1990 it was added to the list of world heritage sites and danger due"
+        },
+        {
+          "ms" : 6520,
+          "text" : "In 1990 it was added to the list of world heritage sites and danger due to"
+        },
+        {
+          "ms" : 6520,
+          "text" : "In 1990 it was added to the list of world heritage sites and danger due to the"
+        },
+        {
+          "ms" : 6521,
+          "text" : "In 1990 it was added to the list of world heritage sites and danger due to the th"
+        },
+        {
+          "ms" : 7514,
+          "text" : "In 1990 it was added to the list of world heritage sites and danger due to the threat"
+        },
+        {
+          "ms" : 7515,
+          "text" : "In 1990 it was added to the list of world heritage sites and danger due to the threat of"
+        },
+        {
+          "ms" : 7515,
+          "text" : "In 1990 it was added to the list of world heritage sites and danger due to the threat of des"
+        },
+        {
+          "ms" : 7515,
+          "text" : "In 1990 it was added to the list of world heritage sites and danger due to the threat of desert"
+        },
+        {
+          "ms" : 8422,
+          "text" : "In 1990 it was added to the list of world heritage sites and danger due to the threat of desert s"
+        },
+        {
+          "ms" : 8423,
+          "text" : "In 1990 it was added to the list of world heritage sites and danger due to the threat of desert sands"
+        },
+        {
+          "ms" : 9420,
+          "text" : "In 1990 it was added to the list of world heritage sites and danger due to the threat of desert sands."
+        },
+        {
+          "ms" : 9535,
+          "text" : "In 1990, it was added to the list of world heritage sites and danger due to the threat of desert sands."
+        }
+      ],
+      "reference" : "In 1990, it was added to the list of world heritage sites in danger, due to the threat of desert sands.",
+      "releaseToFinalMs" : 144,
+      "score" : {
+        "edits" : 1,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0.0476,
+        "words" : 21
+      },
+      "seconds" : 10.26,
+      "set" : "fleurs",
+      "startMs" : 23
+    },
+    {
+      "firstAudioMs" : 106,
+      "firstPartialMs" : 518,
+      "hypothesis" : "On August 15, 1940, the Allies invaded Southern France, and the invasion was called Operation Dragoon.",
+      "id" : "1705",
+      "onsetMs" : 1200,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 8
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1718,
+          "text" : "On"
+        },
+        {
+          "ms" : 2724,
+          "text" : "On August"
+        },
+        {
+          "ms" : 4618,
+          "text" : "On August 15"
+        },
+        {
+          "ms" : 4618,
+          "text" : "On August 15,"
+        },
+        {
+          "ms" : 4618,
+          "text" : "On August 15, 19"
+        },
+        {
+          "ms" : 5516,
+          "text" : "On August 15, 1940"
+        },
+        {
+          "ms" : 5516,
+          "text" : "On August 15, 1940,"
+        },
+        {
+          "ms" : 5516,
+          "text" : "On August 15, 1940, the"
+        },
+        {
+          "ms" : 5516,
+          "text" : "On August 15, 1940, the All"
+        },
+        {
+          "ms" : 5516,
+          "text" : "On August 15, 1940, the Allies"
+        },
+        {
+          "ms" : 5516,
+          "text" : "On August 15, 1940, the Allies inv"
+        },
+        {
+          "ms" : 5516,
+          "text" : "On August 15, 1940, the Allies invad"
+        },
+        {
+          "ms" : 6516,
+          "text" : "On August 15, 1940, the Allies invaded"
+        },
+        {
+          "ms" : 6516,
+          "text" : "On August 15, 1940, the Allies invaded s"
+        },
+        {
+          "ms" : 6516,
+          "text" : "On August 15, 1940, the Allies invaded sout"
+        },
+        {
+          "ms" : 6516,
+          "text" : "On August 15, 1940, the Allies invaded southern"
+        },
+        {
+          "ms" : 6516,
+          "text" : "On August 15, 1940, the Allies invaded southern France"
+        },
+        {
+          "ms" : 7519,
+          "text" : "On August 15, 1940, the Allies invaded southern France and"
+        },
+        {
+          "ms" : 8415,
+          "text" : "On August 15, 1940, the Allies invaded southern France and the"
+        },
+        {
+          "ms" : 8415,
+          "text" : "On August 15, 1940, the Allies invaded southern France and the inv"
+        },
+        {
+          "ms" : 8416,
+          "text" : "On August 15, 1940, the Allies invaded southern France and the invas"
+        },
+        {
+          "ms" : 8416,
+          "text" : "On August 15, 1940, the Allies invaded southern France and the invasion was"
+        },
+        {
+          "ms" : 8416,
+          "text" : "On August 15, 1940, the Allies invaded southern France and the invasion was called"
+        },
+        {
+          "ms" : 9416,
+          "text" : "On August 15, 1940, the Allies invaded southern France and the invasion was called O"
+        },
+        {
+          "ms" : 9416,
+          "text" : "On August 15, 1940, the Allies invaded southern France and the invasion was called Oper"
+        },
+        {
+          "ms" : 9416,
+          "text" : "On August 15, 1940, the Allies invaded southern France and the invasion was called Operation Dr"
+        },
+        {
+          "ms" : 9416,
+          "text" : "On August 15, 1940, the Allies invaded southern France and the invasion was called Operation Drago"
+        }
+      ],
+      "reference" : "On 15 August 1940, the Allies invaded southern France, the invasion was called \"Operation Dragoon\".",
+      "releaseToFinalMs" : 145,
+      "score" : {
+        "edits" : 3,
+        "numberErrors" : 0,
+        "numbers" : 2,
+        "termErrors" : 0,
+        "terms" : 5,
+        "wer" : 0.2,
+        "words" : 15
+      },
+      "seconds" : 10.12,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "firstAudioMs" : 110,
+      "firstPartialMs" : 180,
+      "hypothesis" : "Last week, Medi announced that Apple had informed it of 34 additional overheating incidents, which the company called non-serious.",
+      "id" : "1710",
+      "onsetMs" : 540,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 8
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 720,
+          "text" : "Last"
+        },
+        {
+          "ms" : 1719,
+          "text" : "Last week"
+        },
+        {
+          "ms" : 1719,
+          "text" : "Last week,"
+        },
+        {
+          "ms" : 1719,
+          "text" : "Last week, Mad"
+        },
+        {
+          "ms" : 1720,
+          "text" : "Last week, Maddie"
+        },
+        {
+          "ms" : 1720,
+          "text" : "Last week, Maddie ann"
+        },
+        {
+          "ms" : 1720,
+          "text" : "Last week, Maddie announ"
+        },
+        {
+          "ms" : 2722,
+          "text" : "Last week, Maddie announced that"
+        },
+        {
+          "ms" : 2723,
+          "text" : "Last week, Maddie announced that Apple"
+        },
+        {
+          "ms" : 2723,
+          "text" : "Last week, Maddie announced that Apple had"
+        },
+        {
+          "ms" : 2723,
+          "text" : "Last week, Maddie announced that Apple had in"
+        },
+        {
+          "ms" : 2723,
+          "text" : "Last week, Maddie announced that Apple had infor"
+        },
+        {
+          "ms" : 2723,
+          "text" : "Last week, Maddie announced that Apple had informed"
+        },
+        {
+          "ms" : 3616,
+          "text" : "Last week, Maddie announced that Apple had informed it"
+        },
+        {
+          "ms" : 3616,
+          "text" : "Last week, Maddie announced that Apple had informed it of"
+        },
+        {
+          "ms" : 3616,
+          "text" : "Last week, Maddie announced that Apple had informed it of 34"
+        },
+        {
+          "ms" : 4617,
+          "text" : "Last week, Maddie announced that Apple had informed it of 34 add"
+        },
+        {
+          "ms" : 4617,
+          "text" : "Last week, Maddie announced that Apple had informed it of 34 additional"
+        },
+        {
+          "ms" : 5518,
+          "text" : "Last week, Maddie announced that Apple had informed it of 34 additional over"
+        },
+        {
+          "ms" : 5518,
+          "text" : "Last week, Maddie announced that Apple had informed it of 34 additional overhe"
+        },
+        {
+          "ms" : 5518,
+          "text" : "Last week, Maddie announced that Apple had informed it of 34 additional overheating"
+        },
+        {
+          "ms" : 5518,
+          "text" : "Last week, Maddie announced that Apple had informed it of 34 additional overheating inc"
+        },
+        {
+          "ms" : 5518,
+          "text" : "Last week, Maddie announced that Apple had informed it of 34 additional overheating incid"
+        },
+        {
+          "ms" : 5519,
+          "text" : "Last week, Maddie announced that Apple had informed it of 34 additional overheating incidents"
+        },
+        {
+          "ms" : 6515,
+          "text" : "Last week, Maddie announced that Apple had informed it of 34 additional overheating incidents which"
+        },
+        {
+          "ms" : 6516,
+          "text" : "Last week, Maddie announced that Apple had informed it of 34 additional overheating incidents which the"
+        },
+        {
+          "ms" : 6517,
+          "text" : "Last week, Maddie announced that Apple had informed it of 34 additional overheating incidents which the company"
+        },
+        {
+          "ms" : 7509,
+          "text" : "Last week, Maddie announced that Apple had informed it of 34 additional overheating incidents which the company called"
+        },
+        {
+          "ms" : 7509,
+          "text" : "Last week, Maddie announced that Apple had informed it of 34 additional overheating incidents which the company called non"
+        },
+        {
+          "ms" : 7509,
+          "text" : "Last week, Maddie announced that Apple had informed it of 34 additional overheating incidents which the company called non-"
+        }
+      ],
+      "reference" : "Last week, METI announced that Apple had informed it of 34 additional overheating incidents, which the company called \"non-serious.\"",
+      "releaseToFinalMs" : 156,
+      "score" : {
+        "edits" : 1,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 1,
+        "terms" : 2,
+        "wer" : 0.05,
+        "words" : 20
+      },
+      "seconds" : 7.92,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "firstAudioMs" : 108,
+      "firstPartialMs" : 1258,
+      "hypothesis" : "Since 1966, the sun Darbuns have been a wildlife sanctuary, and is estimated there are now 400 royal Bengal tigers, and about 30,000 spotted deer in the area.",
+      "id" : "1712",
+      "onsetMs" : 160,
+      "pill" : {
+        "rewrites" : 1,
+        "updates" : 18
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1418,
+          "text" : "Si"
+        },
+        {
+          "ms" : 1418,
+          "text" : "Since"
+        },
+        {
+          "ms" : 2324,
+          "text" : "Since 19"
+        },
+        {
+          "ms" : 2324,
+          "text" : "Since 1966"
+        },
+        {
+          "ms" : 3316,
+          "text" : "Since 1966,"
+        },
+        {
+          "ms" : 3316,
+          "text" : "Since 1966, the"
+        },
+        {
+          "ms" : 4224,
+          "text" : "Since 1966, the son"
+        },
+        {
+          "ms" : 4224,
+          "text" : "Since 1966, the son Dar"
+        },
+        {
+          "ms" : 5215,
+          "text" : "Since 1966, the son Darb"
+        },
+        {
+          "ms" : 5215,
+          "text" : "Since 1966, the son Darbans"
+        },
+        {
+          "ms" : 5215,
+          "text" : "Since 1966, the son Darbanss"
+        },
+        {
+          "ms" : 6218,
+          "text" : "Since 1966, the son Darbanss have"
+        },
+        {
+          "ms" : 6218,
+          "text" : "Since 1966, the son Darbanss have been"
+        },
+        {
+          "ms" : 6218,
+          "text" : "Since 1966, the son Darbanss have been a"
+        },
+        {
+          "ms" : 6220,
+          "text" : "Since 1966, the son Darbanss have been a wild"
+        },
+        {
+          "ms" : 7117,
+          "text" : "Since 1966, the son Darbanss have been a wildl"
+        },
+        {
+          "ms" : 7118,
+          "text" : "Since 1966, the son Darbanss have been a wildlife"
+        },
+        {
+          "ms" : 7118,
+          "text" : "Since 1966, the son Darbanss have been a wildlife s"
+        },
+        {
+          "ms" : 7118,
+          "text" : "Since 1966, the son Darbanss have been a wildlife san"
+        },
+        {
+          "ms" : 7118,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanct"
+        },
+        {
+          "ms" : 8118,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and"
+        },
+        {
+          "ms" : 9018,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is"
+        },
+        {
+          "ms" : 9018,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is est"
+        },
+        {
+          "ms" : 9018,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estim"
+        },
+        {
+          "ms" : 9019,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated"
+        },
+        {
+          "ms" : 10013,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there"
+        },
+        {
+          "ms" : 10013,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are"
+        },
+        {
+          "ms" : 10013,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now"
+        },
+        {
+          "ms" : 10013,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 4"
+        },
+        {
+          "ms" : 11020,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400"
+        },
+        {
+          "ms" : 11021,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 r"
+        },
+        {
+          "ms" : 11021,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 roy"
+        },
+        {
+          "ms" : 11021,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 royal Ben"
+        },
+        {
+          "ms" : 11022,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 royal Beng"
+        },
+        {
+          "ms" : 11921,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 royal Bengal"
+        },
+        {
+          "ms" : 11922,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 royal Bengal ti"
+        },
+        {
+          "ms" : 11922,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 royal Bengal tigers"
+        },
+        {
+          "ms" : 12916,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 royal Bengal tigers and"
+        },
+        {
+          "ms" : 12916,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 royal Bengal tigers and about"
+        },
+        {
+          "ms" : 14823,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 royal Bengal tigers and about 30"
+        },
+        {
+          "ms" : 14824,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 royal Bengal tigers and about 30,000"
+        },
+        {
+          "ms" : 14824,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 royal Bengal tigers and about 30,000 sp"
+        },
+        {
+          "ms" : 14825,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 royal Bengal tigers and about 30,000 spott"
+        },
+        {
+          "ms" : 15818,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 royal Bengal tigers and about 30,000 spotted de"
+        },
+        {
+          "ms" : 15818,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 royal Bengal tigers and about 30,000 spotted deer"
+        },
+        {
+          "ms" : 16720,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 royal Bengal tigers and about 30,000 spotted deer in"
+        },
+        {
+          "ms" : 16721,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 royal Bengal tigers and about 30,000 spotted deer in the"
+        },
+        {
+          "ms" : 16721,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 royal Bengal tigers and about 30,000 spotted deer in the area"
+        },
+        {
+          "ms" : 16721,
+          "text" : "Since 1966, the son Darbanss have been a wildlife sanctuary and is estimated there are now 400 royal Bengal tigers and about 30,000 spotted deer in the area."
+        },
+        {
+          "ms" : 16958,
+          "text" : "Since 1966, the son Darbans have been a wildlife sanctuary, and is estimated there are now 400 royal Bengal tigers, and about 30,000 spotted deer in the area."
+        }
+      ],
+      "reference" : "Since 1966 the Sundarbans have been a wildlife sanctuary, and it is estimated that there are now 400 Royal Bengal tigers and about 30,000 spotted deer in the area.",
+      "releaseToFinalMs" : 320,
+      "score" : {
+        "edits" : 4,
+        "numberErrors" : 0,
+        "numbers" : 3,
+        "termErrors" : 1,
+        "terms" : 3,
+        "wer" : 0.1379,
+        "words" : 29
+      },
+      "seconds" : 17.46,
+      "set" : "fleurs",
+      "startMs" : 23
+    },
+    {
+      "firstAudioMs" : 109,
+      "firstPartialMs" : 398,
+      "hypothesis" : "Good morning. This is Priya Ramon. We shipped version 3 of the Kubernites operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the post-GerSQL index. Please send the invoice for $1200 to Marcus before Friday.",
+      "id" : "en-US",
+      "onsetMs" : 20,
+      "pill" : {
+        "rewrites" : 3,
+        "updates" : 20
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 418,
+          "text" : "Good"
+        },
+        {
+          "ms" : 1417,
+          "text" : "Good morning"
+        },
+        {
+          "ms" : 1417,
+          "text" : "Good morning."
+        },
+        {
+          "ms" : 1429,
+          "text" : "Good morning."
+        },
+        {
+          "ms" : 1429,
+          "text" : "Good morning. This"
+        },
+        {
+          "ms" : 2312,
+          "text" : "Good morning. This is"
+        },
+        {
+          "ms" : 2312,
+          "text" : "Good morning. This is Pri"
+        },
+        {
+          "ms" : 2312,
+          "text" : "Good morning. This is Priya"
+        },
+        {
+          "ms" : 2312,
+          "text" : "Good morning. This is Priya Ram"
+        },
+        {
+          "ms" : 2312,
+          "text" : "Good morning. This is Priya Raman"
+        },
+        {
+          "ms" : 3315,
+          "text" : "Good morning. This is Priya Raman."
+        },
+        {
+          "ms" : 3333,
+          "text" : "Good morning. This is Priya Raman."
+        },
+        {
+          "ms" : 3333,
+          "text" : "Good morning. This is Priya Raman. We"
+        },
+        {
+          "ms" : 3333,
+          "text" : "Good morning. This is Priya Raman. We sh"
+        },
+        {
+          "ms" : 3333,
+          "text" : "Good morning. This is Priya Raman. We shipp"
+        },
+        {
+          "ms" : 3333,
+          "text" : "Good morning. This is Priya Raman. We shipped"
+        },
+        {
+          "ms" : 3333,
+          "text" : "Good morning. This is Priya Raman. We shipped version"
+        },
+        {
+          "ms" : 4214,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3"
+        },
+        {
+          "ms" : 4214,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of"
+        },
+        {
+          "ms" : 4214,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the"
+        },
+        {
+          "ms" : 4214,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the C"
+        },
+        {
+          "ms" : 4214,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cub"
+        },
+        {
+          "ms" : 4214,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubern"
+        },
+        {
+          "ms" : 5222,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernates"
+        },
+        {
+          "ms" : 5223,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernates oper"
+        },
+        {
+          "ms" : 5223,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernates operator"
+        },
+        {
+          "ms" : 5223,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernates operator on"
+        },
+        {
+          "ms" : 5223,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernates operator on Tuesday"
+        },
+        {
+          "ms" : 6215,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernates operator on Tuesday."
+        },
+        {
+          "ms" : 6270,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday."
+        },
+        {
+          "ms" : 6270,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The"
+        },
+        {
+          "ms" : 7117,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The lat"
+        },
+        {
+          "ms" : 7117,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency"
+        },
+        {
+          "ms" : 7118,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped"
+        },
+        {
+          "ms" : 7118,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to"
+        },
+        {
+          "ms" : 8119,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45"
+        },
+        {
+          "ms" : 8119,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 mill"
+        },
+        {
+          "ms" : 8119,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 millise"
+        },
+        {
+          "ms" : 8119,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 millisec"
+        },
+        {
+          "ms" : 9023,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 millisecond"
+        },
+        {
+          "ms" : 9023,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after"
+        },
+        {
+          "ms" : 9023,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we"
+        },
+        {
+          "ms" : 9023,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we t"
+        },
+        {
+          "ms" : 9023,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tun"
+        },
+        {
+          "ms" : 9023,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned"
+        },
+        {
+          "ms" : 10017,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the"
+        },
+        {
+          "ms" : 10017,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the post"
+        },
+        {
+          "ms" : 10018,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the postgr"
+        },
+        {
+          "ms" : 11019,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the postgrSQ"
+        },
+        {
+          "ms" : 11019,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the postgrSQL"
+        },
+        {
+          "ms" : 11019,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the postgrSQL ind"
+        },
+        {
+          "ms" : 11019,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the postgrSQL index"
+        },
+        {
+          "ms" : 11913,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the postgrSQL index."
+        },
+        {
+          "ms" : 11993,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the post-girl SQL index."
+        },
+        {
+          "ms" : 11993,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the post-girl SQL index. Please"
+        },
+        {
+          "ms" : 11993,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the post-girl SQL index. Please send"
+        },
+        {
+          "ms" : 11993,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the post-girl SQL index. Please send the"
+        },
+        {
+          "ms" : 12916,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the post-girl SQL index. Please send the inv"
+        },
+        {
+          "ms" : 12916,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the post-girl SQL index. Please send the invoice"
+        },
+        {
+          "ms" : 12916,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the post-girl SQL index. Please send the invoice for"
+        },
+        {
+          "ms" : 13821,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the post-girl SQL index. Please send the invoice for $1"
+        },
+        {
+          "ms" : 14814,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the post-girl SQL index. Please send the invoice for,200 to"
+        },
+        {
+          "ms" : 14814,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the post-girl SQL index. Please send the invoice for,200 to Marc"
+        },
+        {
+          "ms" : 14814,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the post-girl SQL index. Please send the invoice for,200 to Marcus"
+        },
+        {
+          "ms" : 14814,
+          "text" : "Good morning. This is Priya Raman. We shipped version 3 of the Cubernet operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the post-girl SQL index. Please send the invoice for,200 to Marcus before"
+        }
+      ],
+      "reference" : "Good morning, this is Priya Raman. We shipped version 3 of the Kubernetes operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the PostgreSQL index. Please send the invoice for 1200 dollars to Marcus before Friday.",
+      "releaseToFinalMs" : 88,
+      "score" : {
+        "edits" : 4,
+        "numberErrors" : 0,
+        "numbers" : 3,
+        "termErrors" : 3,
+        "terms" : 7,
+        "wer" : 0.1026,
+        "words" : 39
+      },
+      "seconds" : 15.1546875,
+      "set" : "say",
+      "startMs" : 24
+    }
+  ],
+  "coldStartMs" : 46,
+  "date" : "2026-10-25T19:51:49Z",
+  "engine" : "appleSpeech",
+  "firstAudioMs" : {
+    "p50" : 108,
+    "p95" : 110
+  },
+  "firstPartialMs" : {
+    "p50" : 624,
+    "p95" : 1414
+  },
+  "gitDescribe" : "v0.2.0-66-ga0bfbe036313c8230615a7d45c0c900c13da6f6a",
+  "loadAverage" : [
+    7.3,
+    3.5
+  ],
+  "locale" : "en-US",
+  "macModel" : "Mac15,12",
+  "macOS" : "26.6.2 (25G83)",
+  "mode" : "streaming",
+  "model" : "SpeechTranscriber: inserted text from a finals-only stream; pill from 3 [.volatileResults, .fastResults] streams led by 0, 1/3 and 2/3 s of silence",
+  "pill" : {
+    "rewrites" : 10,
+    "updates" : 215
+  },
+  "releaseToFinalMs" : {
+    "p50" : 153,
+    "p95" : 225
+  },
+  "row" : "dictation-live",
+  "sets" : {
+    "fleurs" : {
+      "edits" : 30,
+      "numberErrors" : 1,
+      "numbers" : 15,
+      "termErrors" : 8,
+      "terms" : 45,
+      "wer" : 0.0698,
+      "words" : 430
+    },
+    "say" : {
+      "edits" : 4,
+      "numberErrors" : 0,
+      "numbers" : 3,
+      "termErrors" : 3,
+      "terms" : 7,
+      "wer" : 0.1026,
+      "words" : 39
+    }
+  },
+  "startMs" : {
+    "p50" : 8,
+    "p95" : 24
+  }
+}

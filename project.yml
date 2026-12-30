@@ -1,0 +1,83 @@
+# Copyright 2026 Google LLC
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     https://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+# Modified by Artur Lima for Oatmeal, 2026.
+
+# xcodegen project definition — regenerate the project with `xcodegen generate`.
+# The .xcodeproj is NOT checked in; this file is the source of truth.
+name: Oatmeal
+options:
+  createIntermediateGroups: true
+  deploymentTarget:
+    macOS: "26.0"
+
+packages:
+  OatmealCore:
+    path: OatmealCore
+
+targets:
+  Oatmeal:
+    type: application
+    platform: macOS
+    settings:
+      base:
+        PRODUCT_NAME: Oatmeal
+        PRODUCT_BUNDLE_IDENTIFIER: com.arturlimaaa.oatmeal
+        # The owner's Apple Development team. TCC keys Microphone and
+        # Accessibility grants to the signature, and an ad-hoc signature changes
+        # every build, so Debug signs with this identity too.
+        DEVELOPMENT_TEAM: S9X82W384G
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: Apple Development
+        CODE_SIGN_ENTITLEMENTS: App/Oatmeal.entitlements
+        ENABLE_HARDENED_RUNTIME: NO # enabled for notarized release builds (M8)
+        SWIFT_VERSION: "5.10"
+        MARKETING_VERSION: "0.2.0"
+        CURRENT_PROJECT_VERSION: "3"
+        MACOSX_DEPLOYMENT_TARGET: "26.0"
+    sources:
+      - path: App/Sources
+      - path: App/Resources/Oatmeal.icns
+      - path: App/Resources/Assets.xcassets
+      # The About pane opens this copy (PRD 05 R8).
+      - path: THIRD_PARTY_NOTICES.md
+        buildPhase: resources
+      # Folder reference (blue folder) so the bundle keeps Contents/Resources/Sounds/.
+      - path: App/Resources/Sounds
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - package: OatmealCore
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Oatmeal
+        CFBundleIconFile: Oatmeal
+        # Without these the generated plist keeps xcodegen's default 1.0, so the
+        # About panel and the DMG filename disagree about the version.
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.productivity
+        LSUIElement: true # menu bar app: no Dock icon
+        NSMicrophoneUsageDescription: Oatmeal records audio while you hold the dictation key, so it can transcribe what you say.
+        NSCalendarsFullAccessUsageDescription: Oatmeal reads your calendar to name a meeting after its event and to offer to start one when an event begins.
+        # In the plist itself: the INFOPLIST_KEY_ build setting drops this key, and capture then reads silence.
+        NSAudioCaptureUsageDescription: Oatmeal records your Mac's audio during a meeting you start, so it can transcribe what the other side says. The audio stays on this Mac.
+        NSHumanReadableCopyright: "Copyright 2026 Artur Lima. Portions Copyright 2026 Google LLC. Apache License 2.0."
+        LSMinimumSystemVersion: "26.0"
+        CFBundleURLTypes:
+          - CFBundleURLName: com.arturlimaaa.oatmeal.url
+            CFBundleURLSchemes: [oatmeal]
+    scheme:
+      testTargets: []
+      gatherCoverageData: false

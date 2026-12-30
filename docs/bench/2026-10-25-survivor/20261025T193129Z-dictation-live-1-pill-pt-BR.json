@@ -1,0 +1,3838 @@
+{
+  "chip" : "Apple M3",
+  "clips" : [
+    {
+      "firstAudioMs" : 110,
+      "firstPartialMs" : 1408,
+      "hypothesis" : "O romantismo tinha um grande elemento de determinismo cultural extraído de escritores como Got, Fisht e Sellagel.",
+      "id" : "1660",
+      "onsetMs" : 1620,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 11
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 3028,
+          "text" : "O"
+        },
+        {
+          "ms" : 3028,
+          "text" : "O rom"
+        },
+        {
+          "ms" : 3028,
+          "text" : "O romant"
+        },
+        {
+          "ms" : 3028,
+          "text" : "O romantismo"
+        },
+        {
+          "ms" : 4008,
+          "text" : "O romantismo tinha"
+        },
+        {
+          "ms" : 4009,
+          "text" : "O romantismo tinha um"
+        },
+        {
+          "ms" : 4011,
+          "text" : "O romantismo tinha um grande"
+        },
+        {
+          "ms" : 4915,
+          "text" : "O romantismo tinha um grande el"
+        },
+        {
+          "ms" : 4916,
+          "text" : "O romantismo tinha um grande elem"
+        },
+        {
+          "ms" : 4918,
+          "text" : "O romantismo tinha um grande elemento de"
+        },
+        {
+          "ms" : 4919,
+          "text" : "O romantismo tinha um grande elemento de determin"
+        },
+        {
+          "ms" : 5916,
+          "text" : "O romantismo tinha um grande elemento de determinismo"
+        },
+        {
+          "ms" : 5917,
+          "text" : "O romantismo tinha um grande elemento de determinismo cultura"
+        },
+        {
+          "ms" : 5918,
+          "text" : "O romantismo tinha um grande elemento de determinismo cultural"
+        },
+        {
+          "ms" : 6817,
+          "text" : "O romantismo tinha um grande elemento de determinismo cultural, extra"
+        },
+        {
+          "ms" : 7817,
+          "text" : "O romantismo tinha um grande elemento de determinismo cultural, extraído"
+        },
+        {
+          "ms" : 7820,
+          "text" : "O romantismo tinha um grande elemento de determinismo cultural, extraído de"
+        },
+        {
+          "ms" : 7824,
+          "text" : "O romantismo tinha um grande elemento de determinismo cultural, extraído de esc"
+        },
+        {
+          "ms" : 7826,
+          "text" : "O romantismo tinha um grande elemento de determinismo cultural, extraído de escrit"
+        },
+        {
+          "ms" : 8828,
+          "text" : "O romantismo tinha um grande elemento de determinismo cultural, extraído de escritores como"
+        },
+        {
+          "ms" : 8831,
+          "text" : "O romantismo tinha um grande elemento de determinismo cultural, extraído de escritores como Go"
+        },
+        {
+          "ms" : 8832,
+          "text" : "O romantismo tinha um grande elemento de determinismo cultural, extraído de escritores como Got"
+        },
+        {
+          "ms" : 9728,
+          "text" : "O romantismo tinha um grande elemento de determinismo cultural, extraído de escritores como Got,"
+        },
+        {
+          "ms" : 9732,
+          "text" : "O romantismo tinha um grande elemento de determinismo cultural, extraído de escritores como Got, F"
+        },
+        {
+          "ms" : 9736,
+          "text" : "O romantismo tinha um grande elemento de determinismo cultural, extraído de escritores como Got, Fis"
+        },
+        {
+          "ms" : 10732,
+          "text" : "O romantismo tinha um grande elemento de determinismo cultural, extraído de escritores como Got, Fist"
+        },
+        {
+          "ms" : 11633,
+          "text" : "O romantismo tinha um grande elemento de determinismo cultural, extraído de escritores como Got, Fis S"
+        },
+        {
+          "ms" : 11634,
+          "text" : "O romantismo tinha um grande elemento de determinismo cultural, extraído de escritores como Got, Fis Sel"
+        },
+        {
+          "ms" : 11634,
+          "text" : "O romantismo tinha um grande elemento de determinismo cultural, extraído de escritores como Got, Fis Sella"
+        }
+      ],
+      "reference" : "O romantismo tinha um grande elemento de determinismo cultural, extraído de escritores como Goethe, Fichte e Schlegel.",
+      "releaseToFinalMs" : 171,
+      "score" : {
+        "edits" : 3,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 3,
+        "terms" : 3,
+        "wer" : 0.1765,
+        "words" : 17
+      },
+      "seconds" : 12.48,
+      "set" : "fleurs",
+      "startMs" : 10
+    },
+    {
+      "firstAudioMs" : 108,
+      "firstPartialMs" : 1315,
+      "hypothesis" : "Ele não definiu um valor para os cortes falando que eles serão feitos de acordo com a produção econômica da China.",
+      "id" : "1661",
+      "onsetMs" : 700,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 9
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 2015,
+          "text" : "Ele"
+        },
+        {
+          "ms" : 2016,
+          "text" : "Ele não"
+        },
+        {
+          "ms" : 2019,
+          "text" : "Ele não defin"
+        },
+        {
+          "ms" : 2020,
+          "text" : "Ele não definiu"
+        },
+        {
+          "ms" : 3031,
+          "text" : "Ele não definiu um"
+        },
+        {
+          "ms" : 3035,
+          "text" : "Ele não definiu um valor"
+        },
+        {
+          "ms" : 3039,
+          "text" : "Ele não definiu um valor para"
+        },
+        {
+          "ms" : 3039,
+          "text" : "Ele não definiu um valor para os"
+        },
+        {
+          "ms" : 3041,
+          "text" : "Ele não definiu um valor para os cor"
+        },
+        {
+          "ms" : 4009,
+          "text" : "Ele não definiu um valor para os cortes"
+        },
+        {
+          "ms" : 4010,
+          "text" : "Ele não definiu um valor para os cortes,"
+        },
+        {
+          "ms" : 4914,
+          "text" : "Ele não definiu um valor para os cortes, falando"
+        },
+        {
+          "ms" : 4915,
+          "text" : "Ele não definiu um valor para os cortes, falando que"
+        },
+        {
+          "ms" : 4916,
+          "text" : "Ele não definiu um valor para os cortes, falando que eles"
+        },
+        {
+          "ms" : 5914,
+          "text" : "Ele não definiu um valor para os cortes, falando que eles serão"
+        },
+        {
+          "ms" : 5915,
+          "text" : "Ele não definiu um valor para os cortes, falando que eles serão fe"
+        },
+        {
+          "ms" : 5916,
+          "text" : "Ele não definiu um valor para os cortes, falando que eles serão feitos"
+        },
+        {
+          "ms" : 5917,
+          "text" : "Ele não definiu um valor para os cortes, falando que eles serão feitos de"
+        },
+        {
+          "ms" : 6829,
+          "text" : "Ele não definiu um valor para os cortes, falando que eles serão feitos de acordo"
+        },
+        {
+          "ms" : 6832,
+          "text" : "Ele não definiu um valor para os cortes, falando que eles serão feitos de acordo com"
+        },
+        {
+          "ms" : 6833,
+          "text" : "Ele não definiu um valor para os cortes, falando que eles serão feitos de acordo com a"
+        },
+        {
+          "ms" : 7814,
+          "text" : "Ele não definiu um valor para os cortes, falando que eles serão feitos de acordo com a produção"
+        },
+        {
+          "ms" : 7816,
+          "text" : "Ele não definiu um valor para os cortes, falando que eles serão feitos de acordo com a produção econômica"
+        },
+        {
+          "ms" : 7818,
+          "text" : "Ele não definiu um valor para os cortes, falando que eles serão feitos de acordo com a produção econômica da"
+        },
+        {
+          "ms" : 8818,
+          "text" : "Ele não definiu um valor para os cortes, falando que eles serão feitos de acordo com a produção econômica da China"
+        }
+      ],
+      "reference" : "Ele não definiu um valor para os cortes, falando que eles serão feitos de acordo com a produção econômica da China.",
+      "releaseToFinalMs" : 65,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 1,
+        "wer" : 0,
+        "words" : 21
+      },
+      "seconds" : 9.24,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "firstAudioMs" : 108,
+      "firstPartialMs" : 576,
+      "hypothesis" : "Sendo o principal destino de escalada do Chile, o Vale do Coxamó é conhecido como o Yosemite da América do Sul, com a variedade de grandes paredões e penhascos de granito.",
+      "id" : "1663",
+      "onsetMs" : 1440,
+      "pill" : {
+        "rewrites" : 2,
+        "updates" : 19
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 2016,
+          "text" : "S"
+        },
+        {
+          "ms" : 3017,
+          "text" : "Sendo"
+        },
+        {
+          "ms" : 3018,
+          "text" : "Sendo o"
+        },
+        {
+          "ms" : 3018,
+          "text" : "Sendo o principal"
+        },
+        {
+          "ms" : 4015,
+          "text" : "Sendo o principal destino"
+        },
+        {
+          "ms" : 4017,
+          "text" : "Sendo o principal destino de"
+        },
+        {
+          "ms" : 4914,
+          "text" : "Sendo o principal destino de escal"
+        },
+        {
+          "ms" : 4914,
+          "text" : "Sendo o principal destino de escalada"
+        },
+        {
+          "ms" : 4915,
+          "text" : "Sendo o principal destino de escalada do"
+        },
+        {
+          "ms" : 4916,
+          "text" : "Sendo o principal destino de escalada do Ch"
+        },
+        {
+          "ms" : 4917,
+          "text" : "Sendo o principal destino de escalada do Chile"
+        },
+        {
+          "ms" : 5929,
+          "text" : "Sendo o principal destino de escalada do Chile, o"
+        },
+        {
+          "ms" : 5932,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale"
+        },
+        {
+          "ms" : 6814,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do"
+        },
+        {
+          "ms" : 6815,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do K"
+        },
+        {
+          "ms" : 6817,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kham"
+        },
+        {
+          "ms" : 6818,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó"
+        },
+        {
+          "ms" : 7823,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Coxamó é"
+        },
+        {
+          "ms" : 8813,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Coxamó é conhecido"
+        },
+        {
+          "ms" : 8814,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Coxamó é conhecido como"
+        },
+        {
+          "ms" : 9719,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Coxamó é conhecido como o"
+        },
+        {
+          "ms" : 9721,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Coxamó é conhecido como o Y"
+        },
+        {
+          "ms" : 9721,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Coxamó é conhecido como o Yos"
+        },
+        {
+          "ms" : 10724,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Coxamó é conhecido como o Yosemite"
+        },
+        {
+          "ms" : 10726,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da"
+        },
+        {
+          "ms" : 10727,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América"
+        },
+        {
+          "ms" : 10728,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do"
+        },
+        {
+          "ms" : 10730,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul"
+        },
+        {
+          "ms" : 11624,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul,"
+        },
+        {
+          "ms" : 11626,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul, com"
+        },
+        {
+          "ms" : 12621,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul, com a"
+        },
+        {
+          "ms" : 12624,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul, com a v"
+        },
+        {
+          "ms" : 12628,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul, com a vari"
+        },
+        {
+          "ms" : 12630,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul, com a variedade"
+        },
+        {
+          "ms" : 12630,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul, com a variedade de"
+        },
+        {
+          "ms" : 12631,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul, com a variedade de grandes"
+        },
+        {
+          "ms" : 13616,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul, com a variedade de grandes par"
+        },
+        {
+          "ms" : 13619,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul, com a variedade de grandes pared"
+        },
+        {
+          "ms" : 13620,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul, com a variedade de grandes paredões"
+        },
+        {
+          "ms" : 14518,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul, com a variedade de grandes paredões e"
+        },
+        {
+          "ms" : 14520,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul, com a variedade de grandes paredões e pen"
+        },
+        {
+          "ms" : 14522,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul, com a variedade de grandes paredões e penhas"
+        },
+        {
+          "ms" : 14523,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul, com a variedade de grandes paredões e penhascos"
+        },
+        {
+          "ms" : 14524,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul, com a variedade de grandes paredões e penhascos de"
+        },
+        {
+          "ms" : 14525,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul, com a variedade de grandes paredões e penhascos de gran"
+        },
+        {
+          "ms" : 15512,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Kamó é conhecido como o Yosemite da América do Sul, com a variedade de grandes paredões e penhascos de granito"
+        },
+        {
+          "ms" : 15543,
+          "text" : "Sendo o principal destino de escalada do Chile, o Vale do Coxamó é conhecido como o Yosemite da América do Sul, com a variedade de grandes paredões e penhascos de granito"
+        }
+      ],
+      "reference" : "Sendo o principal destino de escalada do Chile, o Vale do Cochamó é conhecido como o Yosemite da América do Sul, com uma variedade de grandes paredões e penhascos de granito.",
+      "releaseToFinalMs" : 79,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 1,
+        "terms" : 6,
+        "wer" : 0.0645,
+        "words" : 31
+      },
+      "seconds" : 15.72,
+      "set" : "fleurs",
+      "startMs" : 8
+    },
+    {
+      "firstAudioMs" : 108,
+      "firstPartialMs" : 955,
+      "hypothesis" : "Misture os dois pó e com as mãos limpas molde-os no formato de uma bola.",
+      "id" : "1664",
+      "onsetMs" : 1060,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 6
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 2015,
+          "text" : "M"
+        },
+        {
+          "ms" : 2016,
+          "text" : "Mist"
+        },
+        {
+          "ms" : 2019,
+          "text" : "Misture"
+        },
+        {
+          "ms" : 3013,
+          "text" : "Misture os"
+        },
+        {
+          "ms" : 3013,
+          "text" : "Misture os dois"
+        },
+        {
+          "ms" : 3015,
+          "text" : "Misture os dois p"
+        },
+        {
+          "ms" : 4013,
+          "text" : "Misture os dois pó e"
+        },
+        {
+          "ms" : 4013,
+          "text" : "Misture os dois pó e com"
+        },
+        {
+          "ms" : 4014,
+          "text" : "Misture os dois pó e com as"
+        },
+        {
+          "ms" : 4015,
+          "text" : "Misture os dois pó e com as mãos"
+        },
+        {
+          "ms" : 4913,
+          "text" : "Misture os dois pó e com as mãos lim"
+        },
+        {
+          "ms" : 4915,
+          "text" : "Misture os dois pó e com as mãos limpas"
+        },
+        {
+          "ms" : 4916,
+          "text" : "Misture os dois pó e com as mãos limpas,"
+        },
+        {
+          "ms" : 5926,
+          "text" : "Misture os dois pó e com as mãos limpas, mol"
+        },
+        {
+          "ms" : 5929,
+          "text" : "Misture os dois pó e com as mãos limpas, molde"
+        },
+        {
+          "ms" : 5932,
+          "text" : "Misture os dois pó e com as mãos limpas, molde-"
+        },
+        {
+          "ms" : 5936,
+          "text" : "Misture os dois pó e com as mãos limpas, molde-os"
+        },
+        {
+          "ms" : 5937,
+          "text" : "Misture os dois pó e com as mãos limpas, molde-os no"
+        },
+        {
+          "ms" : 6814,
+          "text" : "Misture os dois pó e com as mãos limpas, molde-os no form"
+        },
+        {
+          "ms" : 6815,
+          "text" : "Misture os dois pó e com as mãos limpas, molde-os no formato"
+        },
+        {
+          "ms" : 6816,
+          "text" : "Misture os dois pó e com as mãos limpas, molde-os no formato de"
+        },
+        {
+          "ms" : 6817,
+          "text" : "Misture os dois pó e com as mãos limpas, molde-os no formato de uma"
+        },
+        {
+          "ms" : 6818,
+          "text" : "Misture os dois pó e com as mãos limpas, molde-os no formato de uma bola"
+        }
+      ],
+      "reference" : "Misture os dois pós e, com as mãos limpas, molde-os no formato de uma bola.",
+      "releaseToFinalMs" : 60,
+      "score" : {
+        "edits" : 1,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0.0625,
+        "words" : 16
+      },
+      "seconds" : 8.16,
+      "set" : "fleurs",
+      "startMs" : 11
+    },
+    {
+      "firstAudioMs" : 110,
+      "firstPartialMs" : 660,
+      "hypothesis" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base nas fronteiras antes da Guerra dos Seis Dias em 1967.",
+      "id" : "1665",
+      "onsetMs" : 2360,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 17
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 3020,
+          "text" : "O"
+        },
+        {
+          "ms" : 4016,
+          "text" : "O documento"
+        },
+        {
+          "ms" : 4916,
+          "text" : "O documento de"
+        },
+        {
+          "ms" : 4919,
+          "text" : "O documento de acordo"
+        },
+        {
+          "ms" : 4920,
+          "text" : "O documento de acordo com"
+        },
+        {
+          "ms" : 4921,
+          "text" : "O documento de acordo com o"
+        },
+        {
+          "ms" : 5918,
+          "text" : "O documento de acordo com o vaz"
+        },
+        {
+          "ms" : 5919,
+          "text" : "O documento de acordo com o vazamento"
+        },
+        {
+          "ms" : 5921,
+          "text" : "O documento de acordo com o vazamento vai"
+        },
+        {
+          "ms" : 6809,
+          "text" : "O documento de acordo com o vazamento vai se"
+        },
+        {
+          "ms" : 6810,
+          "text" : "O documento de acordo com o vazamento vai se ref"
+        },
+        {
+          "ms" : 6811,
+          "text" : "O documento de acordo com o vazamento vai se referi"
+        },
+        {
+          "ms" : 6812,
+          "text" : "O documento de acordo com o vazamento vai se referir"
+        },
+        {
+          "ms" : 6813,
+          "text" : "O documento de acordo com o vazamento vai se referir à"
+        },
+        {
+          "ms" : 7815,
+          "text" : "O documento de acordo com o vazamento vai se referir à disp"
+        },
+        {
+          "ms" : 7816,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa"
+        },
+        {
+          "ms" : 7817,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de"
+        },
+        {
+          "ms" : 7818,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de f"
+        },
+        {
+          "ms" : 7820,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de front"
+        },
+        {
+          "ms" : 7821,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras"
+        },
+        {
+          "ms" : 9718,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que"
+        },
+        {
+          "ms" : 9718,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a"
+        },
+        {
+          "ms" : 9720,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Pal"
+        },
+        {
+          "ms" : 9720,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palest"
+        },
+        {
+          "ms" : 10715,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer"
+        },
+        {
+          "ms" : 10716,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com"
+        },
+        {
+          "ms" : 10717,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base"
+        },
+        {
+          "ms" : 11612,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base nas"
+        },
+        {
+          "ms" : 11614,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base nas f"
+        },
+        {
+          "ms" : 11614,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base nas front"
+        },
+        {
+          "ms" : 12623,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base nas fronteiras"
+        },
+        {
+          "ms" : 12626,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base nas fronteiras antes"
+        },
+        {
+          "ms" : 12628,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base nas fronteiras antes da"
+        },
+        {
+          "ms" : 13614,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base nas fronteiras antes da guerra"
+        },
+        {
+          "ms" : 13615,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base nas fronteiras antes da guerra dos"
+        },
+        {
+          "ms" : 13616,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base nas fronteiras antes da guerra dos seis"
+        },
+        {
+          "ms" : 14511,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base nas fronteiras antes da guerra dos seis Dias"
+        },
+        {
+          "ms" : 14513,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base nas fronteiras antes da guerra dos seis Dias em"
+        },
+        {
+          "ms" : 15516,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base nas fronteiras antes da guerra dos seis Dias em 19"
+        },
+        {
+          "ms" : 15543,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base nas fronteiras antes da guerra dos seis Dias em 19"
+        },
+        {
+          "ms" : 16414,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base nas fronteiras antes da guerra dos seis Dias em 196"
+        },
+        {
+          "ms" : 16416,
+          "text" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base nas fronteiras antes da guerra dos seis Dias em 1967."
+        }
+      ],
+      "reference" : "O documento, de acordo com o vazamento, vai se referir à disputa de fronteiras, que a Palestina quer com base nas fronteiras antes da Guerra dos Seis Dias, em 1967.",
+      "releaseToFinalMs" : 78,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 0,
+        "terms" : 4,
+        "wer" : 0,
+        "words" : 30
+      },
+      "seconds" : 17.7,
+      "set" : "fleurs",
+      "startMs" : 8
+    },
+    {
+      "firstAudioMs" : 109,
+      "firstPartialMs" : 655,
+      "hypothesis" : "Também é recomendável que você consulte outros governos além do seu mas o aconselhamento deles é feito para os respectivos cidadãos.",
+      "id" : "1666",
+      "onsetMs" : 480,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 11
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1135,
+          "text" : "Também"
+        },
+        {
+          "ms" : 2006,
+          "text" : "Também é"
+        },
+        {
+          "ms" : 2008,
+          "text" : "Também é recom"
+        },
+        {
+          "ms" : 2009,
+          "text" : "Também é recomend"
+        },
+        {
+          "ms" : 2010,
+          "text" : "Também é recomendável"
+        },
+        {
+          "ms" : 3013,
+          "text" : "Também é recomendável que"
+        },
+        {
+          "ms" : 3016,
+          "text" : "Também é recomendável que você"
+        },
+        {
+          "ms" : 3018,
+          "text" : "Também é recomendável que você consul"
+        },
+        {
+          "ms" : 3019,
+          "text" : "Também é recomendável que você consulte"
+        },
+        {
+          "ms" : 4022,
+          "text" : "Também é recomendável que você consulte outros"
+        },
+        {
+          "ms" : 4023,
+          "text" : "Também é recomendável que você consulte outros govern"
+        },
+        {
+          "ms" : 4024,
+          "text" : "Também é recomendável que você consulte outros governos"
+        },
+        {
+          "ms" : 4908,
+          "text" : "Também é recomendável que você consulte outros governos al"
+        },
+        {
+          "ms" : 4908,
+          "text" : "Também é recomendável que você consulte outros governos além"
+        },
+        {
+          "ms" : 4909,
+          "text" : "Também é recomendável que você consulte outros governos além do"
+        },
+        {
+          "ms" : 4910,
+          "text" : "Também é recomendável que você consulte outros governos além do seu"
+        },
+        {
+          "ms" : 5917,
+          "text" : "Também é recomendável que você consulte outros governos além do seu,"
+        },
+        {
+          "ms" : 5917,
+          "text" : "Também é recomendável que você consulte outros governos além do seu, mas"
+        },
+        {
+          "ms" : 5918,
+          "text" : "Também é recomendável que você consulte outros governos além do seu, mas o"
+        },
+        {
+          "ms" : 5919,
+          "text" : "Também é recomendável que você consulte outros governos além do seu, mas o ac"
+        },
+        {
+          "ms" : 5921,
+          "text" : "Também é recomendável que você consulte outros governos além do seu, mas o acons"
+        },
+        {
+          "ms" : 6815,
+          "text" : "Também é recomendável que você consulte outros governos além do seu, mas o aconselh"
+        },
+        {
+          "ms" : 6818,
+          "text" : "Também é recomendável que você consulte outros governos além do seu, mas o aconselhamento"
+        },
+        {
+          "ms" : 6820,
+          "text" : "Também é recomendável que você consulte outros governos além do seu, mas o aconselhamento deles"
+        },
+        {
+          "ms" : 6822,
+          "text" : "Também é recomendável que você consulte outros governos além do seu, mas o aconselhamento deles é"
+        },
+        {
+          "ms" : 7813,
+          "text" : "Também é recomendável que você consulte outros governos além do seu, mas o aconselhamento deles é feito"
+        },
+        {
+          "ms" : 7814,
+          "text" : "Também é recomendável que você consulte outros governos além do seu, mas o aconselhamento deles é feito para"
+        },
+        {
+          "ms" : 7815,
+          "text" : "Também é recomendável que você consulte outros governos além do seu, mas o aconselhamento deles é feito para os"
+        },
+        {
+          "ms" : 7816,
+          "text" : "Também é recomendável que você consulte outros governos além do seu, mas o aconselhamento deles é feito para os resp"
+        },
+        {
+          "ms" : 7817,
+          "text" : "Também é recomendável que você consulte outros governos além do seu, mas o aconselhamento deles é feito para os respec"
+        },
+        {
+          "ms" : 8823,
+          "text" : "Também é recomendável que você consulte outros governos além do seu, mas o aconselhamento deles é feito para os respectivos"
+        },
+        {
+          "ms" : 8824,
+          "text" : "Também é recomendável que você consulte outros governos além do seu, mas o aconselhamento deles é feito para os respectivos cidadãos"
+        }
+      ],
+      "reference" : "Também é recomendável que você consulte outros governos além do seu, mas o aconselhamento deles é feito para os respectivos cidadãos.",
+      "releaseToFinalMs" : 105,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0,
+        "words" : 21
+      },
+      "seconds" : 10.08,
+      "set" : "fleurs",
+      "startMs" : 8
+    },
+    {
+      "firstAudioMs" : 108,
+      "firstPartialMs" : 1424,
+      "hypothesis" : "Em termos gerais duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho. Um lado do espectro tenta se manter como parte do grupo dos caras ou garotas.",
+      "id" : "1667",
+      "onsetMs" : 600,
+      "pill" : {
+        "rewrites" : 1,
+        "updates" : 15
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 2024,
+          "text" : "Em"
+        },
+        {
+          "ms" : 2028,
+          "text" : "Em ter"
+        },
+        {
+          "ms" : 2031,
+          "text" : "Em termos"
+        },
+        {
+          "ms" : 2034,
+          "text" : "Em termos ger"
+        },
+        {
+          "ms" : 2035,
+          "text" : "Em termos gerais"
+        },
+        {
+          "ms" : 3023,
+          "text" : "Em termos gerais duas"
+        },
+        {
+          "ms" : 4024,
+          "text" : "Em termos gerais duas cond"
+        },
+        {
+          "ms" : 4024,
+          "text" : "Em termos gerais duas condut"
+        },
+        {
+          "ms" : 4029,
+          "text" : "Em termos gerais duas condutas podem"
+        },
+        {
+          "ms" : 4033,
+          "text" : "Em termos gerais duas condutas podem a"
+        },
+        {
+          "ms" : 4035,
+          "text" : "Em termos gerais duas condutas podem afl"
+        },
+        {
+          "ms" : 4934,
+          "text" : "Em termos gerais duas condutas podem aflorar"
+        },
+        {
+          "ms" : 4935,
+          "text" : "Em termos gerais duas condutas podem aflorar conf"
+        },
+        {
+          "ms" : 4936,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme"
+        },
+        {
+          "ms" : 4938,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os"
+        },
+        {
+          "ms" : 5927,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os ger"
+        },
+        {
+          "ms" : 5929,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os gerentes"
+        },
+        {
+          "ms" : 5940,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os gerentes começ"
+        },
+        {
+          "ms" : 5940,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os gerentes começam"
+        },
+        {
+          "ms" : 5942,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os gerentes começam a"
+        },
+        {
+          "ms" : 6813,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os gerentes começam a lider"
+        },
+        {
+          "ms" : 6814,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os gerentes começam a liderar"
+        },
+        {
+          "ms" : 6815,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os gerentes começam a liderar seus"
+        },
+        {
+          "ms" : 6816,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os gerentes começam a liderar seus ant"
+        },
+        {
+          "ms" : 6817,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos"
+        },
+        {
+          "ms" : 7830,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas"
+        },
+        {
+          "ms" : 7830,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de"
+        },
+        {
+          "ms" : 7831,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho"
+        },
+        {
+          "ms" : 8814,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho."
+        },
+        {
+          "ms" : 8815,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um"
+        },
+        {
+          "ms" : 8817,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado"
+        },
+        {
+          "ms" : 9715,
+          "text" : "Em termos gerais duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do"
+        },
+        {
+          "ms" : 9716,
+          "text" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do espec"
+        },
+        {
+          "ms" : 9717,
+          "text" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do espectro"
+        },
+        {
+          "ms" : 10714,
+          "text" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do espectro t"
+        },
+        {
+          "ms" : 10715,
+          "text" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do espectro tenta"
+        },
+        {
+          "ms" : 10716,
+          "text" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do espectro tenta se"
+        },
+        {
+          "ms" : 10718,
+          "text" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do espectro tenta se manter"
+        },
+        {
+          "ms" : 11622,
+          "text" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do espectro tenta se manter como"
+        },
+        {
+          "ms" : 11624,
+          "text" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do espectro tenta se manter como parte"
+        },
+        {
+          "ms" : 11625,
+          "text" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do espectro tenta se manter como parte do"
+        },
+        {
+          "ms" : 12615,
+          "text" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do espectro tenta se manter como parte do grupo"
+        },
+        {
+          "ms" : 12616,
+          "text" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do espectro tenta se manter como parte do grupo dos"
+        },
+        {
+          "ms" : 12617,
+          "text" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do espectro tenta se manter como parte do grupo dos car"
+        },
+        {
+          "ms" : 12618,
+          "text" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do espectro tenta se manter como parte do grupo dos caras"
+        },
+        {
+          "ms" : 13619,
+          "text" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do espectro tenta se manter como parte do grupo dos caras ou"
+        },
+        {
+          "ms" : 13619,
+          "text" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do espectro tenta se manter como parte do grupo dos caras ou garo"
+        },
+        {
+          "ms" : 14523,
+          "text" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do espectro tenta se manter como parte do grupo dos caras ou garotas"
+        },
+        {
+          "ms" : 14551,
+          "text" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho, um lado do espectro tenta se manter como parte do grupo dos caras ou garotas"
+        }
+      ],
+      "reference" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho. Um lado do espectro tenta se manter como \"parte do grupo dos caras\" (ou garotas).",
+      "releaseToFinalMs" : 61,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0,
+        "words" : 33
+      },
+      "seconds" : 15.12,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "firstAudioMs" : 103,
+      "firstPartialMs" : 1382,
+      "hypothesis" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da África do Sul ou a todos os parques nacionais sul africanos.",
+      "id" : "1668",
+      "onsetMs" : 640,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 12
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 2022,
+          "text" : "Pode"
+        },
+        {
+          "ms" : 2024,
+          "text" : "Pode ser"
+        },
+        {
+          "ms" : 2028,
+          "text" : "Pode ser muito"
+        },
+        {
+          "ms" : 2030,
+          "text" : "Pode ser muito ú"
+        },
+        {
+          "ms" : 2031,
+          "text" : "Pode ser muito útil"
+        },
+        {
+          "ms" : 3019,
+          "text" : "Pode ser muito útil também"
+        },
+        {
+          "ms" : 3022,
+          "text" : "Pode ser muito útil também ad"
+        },
+        {
+          "ms" : 3024,
+          "text" : "Pode ser muito útil também adqui"
+        },
+        {
+          "ms" : 3026,
+          "text" : "Pode ser muito útil também adquiri"
+        },
+        {
+          "ms" : 3027,
+          "text" : "Pode ser muito útil também adquirir"
+        },
+        {
+          "ms" : 3029,
+          "text" : "Pode ser muito útil também adquirir um"
+        },
+        {
+          "ms" : 3030,
+          "text" : "Pode ser muito útil também adquirir um Wil"
+        },
+        {
+          "ms" : 4022,
+          "text" : "Pode ser muito útil também adquirir um Wild"
+        },
+        {
+          "ms" : 4026,
+          "text" : "Pode ser muito útil também adquirir um Wild car"
+        },
+        {
+          "ms" : 4028,
+          "text" : "Pode ser muito útil também adquirir um Wild card"
+        },
+        {
+          "ms" : 4925,
+          "text" : "Pode ser muito útil também adquirir um Wild card."
+        },
+        {
+          "ms" : 4925,
+          "text" : "Pode ser muito útil também adquirir um Wild card com"
+        },
+        {
+          "ms" : 4927,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele"
+        },
+        {
+          "ms" : 4928,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você"
+        },
+        {
+          "ms" : 5914,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode"
+        },
+        {
+          "ms" : 5915,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter"
+        },
+        {
+          "ms" : 5916,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso"
+        },
+        {
+          "ms" : 6825,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a"
+        },
+        {
+          "ms" : 6832,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários"
+        },
+        {
+          "ms" : 6835,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários par"
+        },
+        {
+          "ms" : 6836,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques"
+        },
+        {
+          "ms" : 6837,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da"
+        },
+        {
+          "ms" : 7820,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da Á"
+        },
+        {
+          "ms" : 7822,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da África"
+        },
+        {
+          "ms" : 7823,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da África do"
+        },
+        {
+          "ms" : 7824,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da África do Sul"
+        },
+        {
+          "ms" : 8822,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da África do Sul ou"
+        },
+        {
+          "ms" : 8823,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da África do Sul ou a"
+        },
+        {
+          "ms" : 8824,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da África do Sul ou a todos"
+        },
+        {
+          "ms" : 9723,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da África do Sul ou a todos os"
+        },
+        {
+          "ms" : 9725,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da África do Sul ou a todos os par"
+        },
+        {
+          "ms" : 9726,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da África do Sul ou a todos os parques"
+        },
+        {
+          "ms" : 9729,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da África do Sul ou a todos os parques na"
+        },
+        {
+          "ms" : 10717,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da África do Sul ou a todos os parques nacionais"
+        },
+        {
+          "ms" : 10718,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da África do Sul ou a todos os parques nacionais sul"
+        },
+        {
+          "ms" : 10720,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da África do Sul ou a todos os parques nacionais sul af"
+        },
+        {
+          "ms" : 10722,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da África do Sul ou a todos os parques nacionais sul afric"
+        },
+        {
+          "ms" : 10723,
+          "text" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da África do Sul ou a todos os parques nacionais sul africanos"
+        }
+      ],
+      "reference" : "Pode ser muito útil também adquirir um Wild Card. Com ele você pode ter acesso a vários parques da África do Sul ou a todos os parques nacionais sul-africanos.",
+      "releaseToFinalMs" : 44,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 4,
+        "wer" : 0,
+        "words" : 30
+      },
+      "seconds" : 12.6,
+      "set" : "fleurs",
+      "startMs" : 8
+    },
+    {
+      "firstAudioMs" : 109,
+      "firstPartialMs" : 611,
+      "hypothesis" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o superintendente da polícia, Chandra Sekhar Solank.",
+      "id" : "1669",
+      "onsetMs" : 500,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 12
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1111,
+          "text" : "O"
+        },
+        {
+          "ms" : 2013,
+          "text" : "O acus"
+        },
+        {
+          "ms" : 2013,
+          "text" : "O acusado"
+        },
+        {
+          "ms" : 2014,
+          "text" : "O acusado compar"
+        },
+        {
+          "ms" : 3016,
+          "text" : "O acusado compareceu"
+        },
+        {
+          "ms" : 3017,
+          "text" : "O acusado compareceu ao"
+        },
+        {
+          "ms" : 3018,
+          "text" : "O acusado compareceu ao trib"
+        },
+        {
+          "ms" : 3019,
+          "text" : "O acusado compareceu ao tribun"
+        },
+        {
+          "ms" : 3020,
+          "text" : "O acusado compareceu ao tribunal"
+        },
+        {
+          "ms" : 4017,
+          "text" : "O acusado compareceu ao tribunal com"
+        },
+        {
+          "ms" : 4017,
+          "text" : "O acusado compareceu ao tribunal com o"
+        },
+        {
+          "ms" : 4019,
+          "text" : "O acusado compareceu ao tribunal com o rosto"
+        },
+        {
+          "ms" : 4020,
+          "text" : "O acusado compareceu ao tribunal com o rosto co"
+        },
+        {
+          "ms" : 4925,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto"
+        },
+        {
+          "ms" : 4930,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto,"
+        },
+        {
+          "ms" : 5916,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto, dec"
+        },
+        {
+          "ms" : 5916,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto, declar"
+        },
+        {
+          "ms" : 5918,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o"
+        },
+        {
+          "ms" : 5919,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o supe"
+        },
+        {
+          "ms" : 5920,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o superint"
+        },
+        {
+          "ms" : 6815,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o superintend"
+        },
+        {
+          "ms" : 6816,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o superintendente"
+        },
+        {
+          "ms" : 6817,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o superintendente da"
+        },
+        {
+          "ms" : 6819,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o superintendente da polícia"
+        },
+        {
+          "ms" : 7813,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o superintendente da polícia,"
+        },
+        {
+          "ms" : 7814,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o superintendente da polícia, Ch"
+        },
+        {
+          "ms" : 7815,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o superintendente da polícia, Chandra"
+        },
+        {
+          "ms" : 8818,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o superintendente da polícia, Chandra Se"
+        },
+        {
+          "ms" : 8819,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o superintendente da polícia, Chandra Sek"
+        },
+        {
+          "ms" : 8820,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o superintendente da polícia, Chandra Sekhar"
+        },
+        {
+          "ms" : 8821,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o superintendente da polícia, Chandra Sekhar Sol"
+        },
+        {
+          "ms" : 9714,
+          "text" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o superintendente da polícia, Chandra Sekhar Solan"
+        }
+      ],
+      "reference" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o superintendente da polícia Chandra Shekhar Solanki.",
+      "releaseToFinalMs" : 89,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 2,
+        "terms" : 3,
+        "wer" : 0.1176,
+        "words" : 17
+      },
+      "seconds" : 10.32,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "firstAudioMs" : 107,
+      "firstPartialMs" : 1378,
+      "hypothesis" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o F B I deve dedicar 10 agentes à pornografia adulta.",
+      "id" : "1671",
+      "onsetMs" : 640,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 14
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 2018,
+          "text" : "O"
+        },
+        {
+          "ms" : 2021,
+          "text" : "O Con"
+        },
+        {
+          "ms" : 2023,
+          "text" : "O Congresso"
+        },
+        {
+          "ms" : 2027,
+          "text" : "O Congresso começou"
+        },
+        {
+          "ms" : 3011,
+          "text" : "O Congresso começou a"
+        },
+        {
+          "ms" : 3011,
+          "text" : "O Congresso começou a fin"
+        },
+        {
+          "ms" : 3012,
+          "text" : "O Congresso começou a finan"
+        },
+        {
+          "ms" : 3012,
+          "text" : "O Congresso começou a financi"
+        },
+        {
+          "ms" : 3013,
+          "text" : "O Congresso começou a financiar"
+        },
+        {
+          "ms" : 4013,
+          "text" : "O Congresso começou a financiar a"
+        },
+        {
+          "ms" : 4014,
+          "text" : "O Congresso começou a financiar a inicia"
+        },
+        {
+          "ms" : 4015,
+          "text" : "O Congresso começou a financiar a iniciativa"
+        },
+        {
+          "ms" : 4920,
+          "text" : "O Congresso começou a financiar a iniciativa de"
+        },
+        {
+          "ms" : 4922,
+          "text" : "O Congresso começou a financiar a iniciativa de obs"
+        },
+        {
+          "ms" : 4924,
+          "text" : "O Congresso começou a financiar a iniciativa de obsc"
+        },
+        {
+          "ms" : 4924,
+          "text" : "O Congresso começou a financiar a iniciativa de obscen"
+        },
+        {
+          "ms" : 4926,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade"
+        },
+        {
+          "ms" : 5917,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no"
+        },
+        {
+          "ms" : 5920,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano"
+        },
+        {
+          "ms" : 5924,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fisc"
+        },
+        {
+          "ms" : 5927,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal"
+        },
+        {
+          "ms" : 5929,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de"
+        },
+        {
+          "ms" : 5930,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois"
+        },
+        {
+          "ms" : 6817,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil"
+        },
+        {
+          "ms" : 6818,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e"
+        },
+        {
+          "ms" : 6819,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco"
+        },
+        {
+          "ms" : 7812,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e"
+        },
+        {
+          "ms" : 7813,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e espec"
+        },
+        {
+          "ms" : 7814,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especific"
+        },
+        {
+          "ms" : 7815,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou"
+        },
+        {
+          "ms" : 7815,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que"
+        },
+        {
+          "ms" : 7816,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o"
+        },
+        {
+          "ms" : 8826,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o F"
+        },
+        {
+          "ms" : 8828,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o FB"
+        },
+        {
+          "ms" : 8831,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o FBI"
+        },
+        {
+          "ms" : 8833,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o FBI deve"
+        },
+        {
+          "ms" : 9716,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o FBI deve ded"
+        },
+        {
+          "ms" : 9717,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o FBI deve dedicar"
+        },
+        {
+          "ms" : 9717,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o FBI deve dedicar 10"
+        },
+        {
+          "ms" : 10726,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o FBI deve dedicar 10 ag"
+        },
+        {
+          "ms" : 10727,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o FBI deve dedicar 10 agentes"
+        },
+        {
+          "ms" : 10729,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o FBI deve dedicar 10 agentes à"
+        },
+        {
+          "ms" : 10731,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o FBI deve dedicar 10 agentes à por"
+        },
+        {
+          "ms" : 10732,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o FBI deve dedicar 10 agentes à porn"
+        },
+        {
+          "ms" : 11622,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o FBI deve dedicar 10 agentes à pornografia"
+        },
+        {
+          "ms" : 11627,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o FBI deve dedicar 10 agentes à pornografia adul"
+        },
+        {
+          "ms" : 11628,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o FBI deve dedicar 10 agentes à pornografia adulta"
+        },
+        {
+          "ms" : 12656,
+          "text" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o FBI deve dedicar 10 agentes à pornografia adulta"
+        }
+      ],
+      "reference" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de 2005 e especificou que o FBI deve dedicar 10 agentes à pornografia adulta.",
+      "releaseToFinalMs" : 46,
+      "score" : {
+        "edits" : 3,
+        "numberErrors" : 0,
+        "numbers" : 2,
+        "termErrors" : 1,
+        "terms" : 2,
+        "wer" : 0.1154,
+        "words" : 26
+      },
+      "seconds" : 12.9,
+      "set" : "fleurs",
+      "startMs" : 6
+    },
+    {
+      "firstAudioMs" : 106,
+      "firstPartialMs" : 1319,
+      "hypothesis" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê-lo encolher ou em casos mais graves causar queimaduras.",
+      "id" : "1672",
+      "onsetMs" : 700,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 10
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 2019,
+          "text" : "Cu"
+        },
+        {
+          "ms" : 2021,
+          "text" : "Cuid"
+        },
+        {
+          "ms" : 2024,
+          "text" : "Cuidado"
+        },
+        {
+          "ms" : 2027,
+          "text" : "Cuidado para"
+        },
+        {
+          "ms" : 2029,
+          "text" : "Cuidado para não"
+        },
+        {
+          "ms" : 3013,
+          "text" : "Cuidado para não deixar"
+        },
+        {
+          "ms" : 3014,
+          "text" : "Cuidado para não deixar o"
+        },
+        {
+          "ms" : 3014,
+          "text" : "Cuidado para não deixar o tec"
+        },
+        {
+          "ms" : 3015,
+          "text" : "Cuidado para não deixar o tecido"
+        },
+        {
+          "ms" : 3016,
+          "text" : "Cuidado para não deixar o tecido esqu"
+        },
+        {
+          "ms" : 4022,
+          "text" : "Cuidado para não deixar o tecido esquentar"
+        },
+        {
+          "ms" : 4025,
+          "text" : "Cuidado para não deixar o tecido esquentar muito"
+        },
+        {
+          "ms" : 4917,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o"
+        },
+        {
+          "ms" : 4918,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que"
+        },
+        {
+          "ms" : 4919,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode"
+        },
+        {
+          "ms" : 5910,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode faz"
+        },
+        {
+          "ms" : 5910,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê"
+        },
+        {
+          "ms" : 5911,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê-"
+        },
+        {
+          "ms" : 5912,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê-lo"
+        },
+        {
+          "ms" : 5913,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê-lo enc"
+        },
+        {
+          "ms" : 5913,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê-lo encol"
+        },
+        {
+          "ms" : 5914,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê-lo encolher"
+        },
+        {
+          "ms" : 6829,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê-lo encolher ou"
+        },
+        {
+          "ms" : 7825,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê-lo encolher ou em"
+        },
+        {
+          "ms" : 7831,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê-lo encolher ou em casos"
+        },
+        {
+          "ms" : 8831,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê-lo encolher ou em casos mais"
+        },
+        {
+          "ms" : 8834,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê-lo encolher ou em casos mais gra"
+        },
+        {
+          "ms" : 8836,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê-lo encolher ou em casos mais graves"
+        },
+        {
+          "ms" : 9717,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê-lo encolher ou em casos mais graves, caus"
+        },
+        {
+          "ms" : 9717,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê-lo encolher ou em casos mais graves, causar"
+        },
+        {
+          "ms" : 9719,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê-lo encolher ou em casos mais graves, causar queim"
+        },
+        {
+          "ms" : 9720,
+          "text" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê-lo encolher ou em casos mais graves, causar queimad"
+        }
+      ],
+      "reference" : "Cuidado para não deixar o tecido esquentar muito (o que pode fazê-lo encolher ou, em casos mais graves, causar queimaduras).",
+      "releaseToFinalMs" : 85,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0,
+        "words" : 21
+      },
+      "seconds" : 10.86,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "firstAudioMs" : 101,
+      "firstPartialMs" : 1475,
+      "hypothesis" : "Durante a Guerra Revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso seu único componente, conforme os artigos da Confederação.",
+      "id" : "1673",
+      "onsetMs" : 1540,
+      "pill" : {
+        "rewrites" : 1,
+        "updates" : 18
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 3015,
+          "text" : "Durante"
+        },
+        {
+          "ms" : 3017,
+          "text" : "Durante a"
+        },
+        {
+          "ms" : 3017,
+          "text" : "Durante a Gu"
+        },
+        {
+          "ms" : 3017,
+          "text" : "Durante a Guerra"
+        },
+        {
+          "ms" : 3019,
+          "text" : "Durante a Guerra Re"
+        },
+        {
+          "ms" : 3020,
+          "text" : "Durante a Guerra Revol"
+        },
+        {
+          "ms" : 3021,
+          "text" : "Durante a Guerra Revolu"
+        },
+        {
+          "ms" : 4022,
+          "text" : "Durante a Guerra revolucionária,"
+        },
+        {
+          "ms" : 4909,
+          "text" : "Durante a Guerra revolucionária, os"
+        },
+        {
+          "ms" : 4909,
+          "text" : "Durante a Guerra revolucionária, os três"
+        },
+        {
+          "ms" : 4911,
+          "text" : "Durante a Guerra revolucionária, os três Estados"
+        },
+        {
+          "ms" : 5912,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro"
+        },
+        {
+          "ms" : 6818,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro form"
+        },
+        {
+          "ms" : 6823,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram"
+        },
+        {
+          "ms" : 6824,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um"
+        },
+        {
+          "ms" : 7810,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo"
+        },
+        {
+          "ms" : 7811,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central"
+        },
+        {
+          "ms" : 7812,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fra"
+        },
+        {
+          "ms" : 7813,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco"
+        },
+        {
+          "ms" : 8834,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco,"
+        },
+        {
+          "ms" : 8838,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo"
+        },
+        {
+          "ms" : 9717,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o"
+        },
+        {
+          "ms" : 9718,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Con"
+        },
+        {
+          "ms" : 9720,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso"
+        },
+        {
+          "ms" : 9722,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso seu"
+        },
+        {
+          "ms" : 10711,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso seu único"
+        },
+        {
+          "ms" : 10712,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso seu único comp"
+        },
+        {
+          "ms" : 10713,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso seu único compon"
+        },
+        {
+          "ms" : 11614,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso seu único componente"
+        },
+        {
+          "ms" : 12621,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso seu único componente, conf"
+        },
+        {
+          "ms" : 12622,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso seu único componente, conforme"
+        },
+        {
+          "ms" : 12623,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso seu único componente, conforme os"
+        },
+        {
+          "ms" : 12624,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso seu único componente, conforme os art"
+        },
+        {
+          "ms" : 13618,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso seu único componente, conforme os artigos"
+        },
+        {
+          "ms" : 13618,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso seu único componente, conforme os artigos da"
+        },
+        {
+          "ms" : 13620,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso seu único componente, conforme os artigos da Conf"
+        },
+        {
+          "ms" : 14516,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso seu único componente, conforme os artigos da Confeder"
+        },
+        {
+          "ms" : 14517,
+          "text" : "Durante a Guerra revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso seu único componente, conforme os artigos da Confederação"
+        },
+        {
+          "ms" : 14542,
+          "text" : "Durante a Guerra Revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso seu único componente, conforme os artigos da Confederação"
+        }
+      ],
+      "reference" : "Durante a Guerra Revolucionária, os treze estados primeiro formaram um governo central fraco — sendo o Congresso seu único componente — conforme os Artigos da Confederação.",
+      "releaseToFinalMs" : 60,
+      "score" : {
+        "edits" : 1,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 5,
+        "wer" : 0.0417,
+        "words" : 24
+      },
+      "seconds" : 15.06,
+      "set" : "fleurs",
+      "startMs" : 9
+    },
+    {
+      "firstAudioMs" : 106,
+      "firstPartialMs" : 861,
+      "hypothesis" : "Ápia é a capital de Samua, a cidade fica na ilha de Uppululo e tem uma população de pouco menos de quarenta mil habitantes.",
+      "id" : "1684",
+      "onsetMs" : 2160,
+      "pill" : {
+        "rewrites" : 3,
+        "updates" : 13
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 3021,
+          "text" : "Á"
+        },
+        {
+          "ms" : 3022,
+          "text" : "Ápia"
+        },
+        {
+          "ms" : 4019,
+          "text" : "Ápia é"
+        },
+        {
+          "ms" : 4021,
+          "text" : "Ápia é a"
+        },
+        {
+          "ms" : 4025,
+          "text" : "Ápia é a capital"
+        },
+        {
+          "ms" : 4909,
+          "text" : "Ápia é a capital de"
+        },
+        {
+          "ms" : 4912,
+          "text" : "Ápia é a capital de Sam"
+        },
+        {
+          "ms" : 4913,
+          "text" : "Ápia é a capital de Samua"
+        },
+        {
+          "ms" : 5923,
+          "text" : "Ápia é a capital de Samua a"
+        },
+        {
+          "ms" : 5927,
+          "text" : "Ápia é a capital de Samua a cidade"
+        },
+        {
+          "ms" : 5930,
+          "text" : "Ápia é a capital de Samua a cidade fica"
+        },
+        {
+          "ms" : 6822,
+          "text" : "Ápia é a capital de Samua a cidade fica na"
+        },
+        {
+          "ms" : 6827,
+          "text" : "Ápia é a capital de Samua a cidade fica na il"
+        },
+        {
+          "ms" : 6831,
+          "text" : "Ápia é a capital de Samua a cidade fica na ilha"
+        },
+        {
+          "ms" : 6832,
+          "text" : "Ápia é a capital de Samua a cidade fica na ilha de"
+        },
+        {
+          "ms" : 6833,
+          "text" : "Ápia é a capital de Samua a cidade fica na ilha de U"
+        },
+        {
+          "ms" : 6834,
+          "text" : "Ápia é a capital de Samua a cidade fica na ilha de Up"
+        },
+        {
+          "ms" : 6835,
+          "text" : "Áia é a capital de Samua a cidade fica na ilha de Up"
+        },
+        {
+          "ms" : 7812,
+          "text" : "Áia é a capital de Samua a cidade fica na ilha de Upu e"
+        },
+        {
+          "ms" : 8821,
+          "text" : "Áia é a capital de Samua a cidade fica na ilha de Upu e tem"
+        },
+        {
+          "ms" : 8829,
+          "text" : "Áia é a capital de Samua a cidade fica na ilha de Upu e tem uma"
+        },
+        {
+          "ms" : 8829,
+          "text" : "Ápia é a capital de Samua a cidade fica na ilha de Upu e tem uma população"
+        },
+        {
+          "ms" : 9715,
+          "text" : "Ápia é a capital de Samua a cidade fica na ilha de Upu e tem uma população de"
+        },
+        {
+          "ms" : 9716,
+          "text" : "Ápia é a capital de Samua a cidade fica na ilha de Upu e tem uma população de pouco"
+        },
+        {
+          "ms" : 9717,
+          "text" : "Ápia é a capital de Samua a cidade fica na ilha de Upu e tem uma população de pouco menos"
+        },
+        {
+          "ms" : 10721,
+          "text" : "Ápia é a capital de Samua a cidade fica na ilha de Upu e tem uma população de pouco menos de"
+        },
+        {
+          "ms" : 10731,
+          "text" : "Ápia é a capital de Samua a cidade fica na ilha de Upu e tem uma população de pouco menos de 40."
+        },
+        {
+          "ms" : 10731,
+          "text" : "Ápia é a capital de Samua a cidade fica na ilha de Upu e tem uma população de pouco menos de 40 mil"
+        },
+        {
+          "ms" : 11620,
+          "text" : "Ápia é a capital de Samua a cidade fica na ilha de Upu e tem uma população de pouco menos de 40 hab"
+        },
+        {
+          "ms" : 11620,
+          "text" : "Ápia é a capital de Samua a cidade fica na ilha de Upu e tem uma população de pouco menos de 40.000 habit"
+        },
+        {
+          "ms" : 11621,
+          "text" : "Ápia é a capital de Samua a cidade fica na ilha de Upu e tem uma população de pouco menos de 40.000 habitantes"
+        },
+        {
+          "ms" : 12619,
+          "text" : "Ápia é a capital de Samua a cidade fica na ilha de Upu e tem uma população de pouco menos de 40.000 habitantes."
+        }
+      ],
+      "reference" : "Apia é a capital de Samoa. A cidade fica na ilha de Upolu e tem uma população de pouco menos de 40.000 habitantes.",
+      "releaseToFinalMs" : 45,
+      "score" : {
+        "edits" : 3,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 2,
+        "terms" : 2,
+        "wer" : 0.1304,
+        "words" : 23
+      },
+      "seconds" : 13.2,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "firstAudioMs" : 108,
+      "firstPartialMs" : 1375,
+      "hypothesis" : "Como exemplo, a forma de fotografia de imagem estática mais comum no planeta é a de 35 milímetros, que era o tamanho de filme que mais tinha em circulação no fim da época. era do filme analógico.",
+      "id" : "1685",
+      "onsetMs" : 640,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 18
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 2015,
+          "text" : "Como"
+        },
+        {
+          "ms" : 2017,
+          "text" : "Como exemplo"
+        },
+        {
+          "ms" : 3015,
+          "text" : "Como exemplo,"
+        },
+        {
+          "ms" : 3017,
+          "text" : "Como exemplo, a"
+        },
+        {
+          "ms" : 3019,
+          "text" : "Como exemplo, a forma"
+        },
+        {
+          "ms" : 3019,
+          "text" : "Como exemplo, a forma de"
+        },
+        {
+          "ms" : 3020,
+          "text" : "Como exemplo, a forma de foto"
+        },
+        {
+          "ms" : 3021,
+          "text" : "Como exemplo, a forma de fotogra"
+        },
+        {
+          "ms" : 4029,
+          "text" : "Como exemplo, a forma de fotografia de"
+        },
+        {
+          "ms" : 4032,
+          "text" : "Como exemplo, a forma de fotografia de imagens"
+        },
+        {
+          "ms" : 4918,
+          "text" : "Como exemplo, a forma de fotografia de imagens está"
+        },
+        {
+          "ms" : 4919,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática"
+        },
+        {
+          "ms" : 4920,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais"
+        },
+        {
+          "ms" : 4921,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum"
+        },
+        {
+          "ms" : 5913,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no"
+        },
+        {
+          "ms" : 5913,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta"
+        },
+        {
+          "ms" : 5914,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é"
+        },
+        {
+          "ms" : 6822,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a"
+        },
+        {
+          "ms" : 6825,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de"
+        },
+        {
+          "ms" : 6830,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de tri"
+        },
+        {
+          "ms" : 6832,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta"
+        },
+        {
+          "ms" : 6833,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e"
+        },
+        {
+          "ms" : 6833,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco"
+        },
+        {
+          "ms" : 6834,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco mil"
+        },
+        {
+          "ms" : 7817,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milí"
+        },
+        {
+          "ms" : 7821,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímet"
+        },
+        {
+          "ms" : 7823,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros"
+        },
+        {
+          "ms" : 8825,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que"
+        },
+        {
+          "ms" : 8826,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era"
+        },
+        {
+          "ms" : 8827,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o"
+        },
+        {
+          "ms" : 9715,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho"
+        },
+        {
+          "ms" : 9717,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de"
+        },
+        {
+          "ms" : 9720,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme"
+        },
+        {
+          "ms" : 10723,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme que"
+        },
+        {
+          "ms" : 10725,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme que mais"
+        },
+        {
+          "ms" : 10729,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme que mais tinha"
+        },
+        {
+          "ms" : 10732,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme que mais tinha em"
+        },
+        {
+          "ms" : 11619,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme que mais tinha em cir"
+        },
+        {
+          "ms" : 11619,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme que mais tinha em circul"
+        },
+        {
+          "ms" : 11620,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme que mais tinha em circulação"
+        },
+        {
+          "ms" : 11622,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme que mais tinha em circulação no"
+        },
+        {
+          "ms" : 11623,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme que mais tinha em circulação no fim"
+        },
+        {
+          "ms" : 12620,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme que mais tinha em circulação no fim da"
+        },
+        {
+          "ms" : 12620,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme que mais tinha em circulação no fim da era"
+        },
+        {
+          "ms" : 12622,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme que mais tinha em circulação no fim da era do"
+        },
+        {
+          "ms" : 12623,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme que mais tinha em circulação no fim da era do filme"
+        },
+        {
+          "ms" : 13631,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme que mais tinha em circulação no fim da era do filme anal"
+        },
+        {
+          "ms" : 13632,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme que mais tinha em circulação no fim da era do filme analóg"
+        },
+        {
+          "ms" : 13632,
+          "text" : "Como exemplo, a forma de fotografia de imagens estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme que mais tinha em circulação no fim da era do filme analógico"
+        }
+      ],
+      "reference" : "Como exemplo, a forma de fotografia de imagem estática mais comum no planeta é a de 35 mm, que era o tamanho de filme que mais tinha em circulação no fim da era do filme analógico.",
+      "releaseToFinalMs" : 59,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0.0556,
+        "words" : 36
+      },
+      "seconds" : 14.46,
+      "set" : "fleurs",
+      "startMs" : 8
+    },
+    {
+      "firstAudioMs" : 106,
+      "firstPartialMs" : 957,
+      "hypothesis" : "Mas depois de não atingir o alvo do capitão a Índia só conseguiu fazer trinta e seis corridas e perdeu sete alvos finalizando as entradas.",
+      "id" : "1693",
+      "onsetMs" : 1060,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 11
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 2017,
+          "text" : "Mas"
+        },
+        {
+          "ms" : 3021,
+          "text" : "Mas,"
+        },
+        {
+          "ms" : 3027,
+          "text" : "Mas, depois"
+        },
+        {
+          "ms" : 4012,
+          "text" : "Mas, depois de"
+        },
+        {
+          "ms" : 4012,
+          "text" : "Mas, depois de não"
+        },
+        {
+          "ms" : 4013,
+          "text" : "Mas, depois de não ating"
+        },
+        {
+          "ms" : 4015,
+          "text" : "Mas, depois de não atingir"
+        },
+        {
+          "ms" : 4016,
+          "text" : "Mas, depois de não atingir o"
+        },
+        {
+          "ms" : 4017,
+          "text" : "Mas, depois de não atingir o al"
+        },
+        {
+          "ms" : 4018,
+          "text" : "Mas, depois de não atingir o alvo"
+        },
+        {
+          "ms" : 4915,
+          "text" : "Mas, depois de não atingir o alvo do"
+        },
+        {
+          "ms" : 4916,
+          "text" : "Mas, depois de não atingir o alvo do cap"
+        },
+        {
+          "ms" : 4916,
+          "text" : "Mas, depois de não atingir o alvo do capit"
+        },
+        {
+          "ms" : 4917,
+          "text" : "Mas, depois de não atingir o alvo do capitão"
+        },
+        {
+          "ms" : 5924,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a"
+        },
+        {
+          "ms" : 5926,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Í"
+        },
+        {
+          "ms" : 5928,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia"
+        },
+        {
+          "ms" : 5929,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só"
+        },
+        {
+          "ms" : 6815,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu"
+        },
+        {
+          "ms" : 6816,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer"
+        },
+        {
+          "ms" : 7823,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer tri"
+        },
+        {
+          "ms" : 7826,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta"
+        },
+        {
+          "ms" : 7828,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e"
+        },
+        {
+          "ms" : 7831,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis"
+        },
+        {
+          "ms" : 7836,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis cor"
+        },
+        {
+          "ms" : 7836,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis corri"
+        },
+        {
+          "ms" : 8829,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis corridas"
+        },
+        {
+          "ms" : 8832,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis corridas e"
+        },
+        {
+          "ms" : 9726,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis corridas e perdeu"
+        },
+        {
+          "ms" : 9730,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis corridas e perdeu sete"
+        },
+        {
+          "ms" : 9731,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis corridas e perdeu sete al"
+        },
+        {
+          "ms" : 10716,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis corridas e perdeu sete alvos"
+        },
+        {
+          "ms" : 10718,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis corridas e perdeu sete alvos fin"
+        },
+        {
+          "ms" : 11623,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis corridas e perdeu sete alvos finaliz"
+        },
+        {
+          "ms" : 11623,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis corridas e perdeu sete alvos finalizando"
+        },
+        {
+          "ms" : 11625,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis corridas e perdeu sete alvos finalizando as"
+        },
+        {
+          "ms" : 11628,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis corridas e perdeu sete alvos finalizando as entra"
+        },
+        {
+          "ms" : 11628,
+          "text" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis corridas e perdeu sete alvos finalizando as entradas"
+        }
+      ],
+      "reference" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer 36 corridas e perdeu 7 alvos, finalizando as entradas.",
+      "releaseToFinalMs" : 45,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 2,
+        "termErrors" : 0,
+        "terms" : 1,
+        "wer" : 0,
+        "words" : 23
+      },
+      "seconds" : 12.18,
+      "set" : "fleurs",
+      "startMs" : 14
+    },
+    {
+      "firstAudioMs" : 107,
+      "firstPartialMs" : 1350,
+      "hypothesis" : "Parece que as cabras tiveram sua domesticação pela primeira vez a aproximadamente 10.000 anos nas montanhas agros no Irã.",
+      "id" : "1701",
+      "onsetMs" : 1660,
+      "pill" : {
+        "rewrites" : 1,
+        "updates" : 11
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 3010,
+          "text" : "Parece"
+        },
+        {
+          "ms" : 3011,
+          "text" : "Parece que"
+        },
+        {
+          "ms" : 3011,
+          "text" : "Parece que as"
+        },
+        {
+          "ms" : 3012,
+          "text" : "Parece que as cab"
+        },
+        {
+          "ms" : 4014,
+          "text" : "Parece que as cabras"
+        },
+        {
+          "ms" : 4017,
+          "text" : "Parece que as cabras tiveram"
+        },
+        {
+          "ms" : 4019,
+          "text" : "Parece que as cabras tiveram sua"
+        },
+        {
+          "ms" : 4907,
+          "text" : "Parece que as cabras tiveram sua dom"
+        },
+        {
+          "ms" : 4907,
+          "text" : "Parece que as cabras tiveram sua domest"
+        },
+        {
+          "ms" : 4908,
+          "text" : "Parece que as cabras tiveram sua domesticação"
+        },
+        {
+          "ms" : 5928,
+          "text" : "Parece que as cabras tiveram sua domesticação pela"
+        },
+        {
+          "ms" : 5932,
+          "text" : "Parece que as cabras tiveram sua domesticação pela primeira"
+        },
+        {
+          "ms" : 5936,
+          "text" : "Parece que as cabras tiveram sua domesticação pela primeira vez"
+        },
+        {
+          "ms" : 7811,
+          "text" : "Parece que as cabras tiveram sua domesticação pela primeira vez a"
+        },
+        {
+          "ms" : 7811,
+          "text" : "Parece que as cabras tiveram sua domesticação pela primeira vez a apro"
+        },
+        {
+          "ms" : 7812,
+          "text" : "Parece que as cabras tiveram sua domesticação pela primeira vez a aproxim"
+        },
+        {
+          "ms" : 7813,
+          "text" : "Parece que as cabras tiveram sua domesticação pela primeira vez a aproximadamente"
+        },
+        {
+          "ms" : 8815,
+          "text" : "Parece que as cabras tiveram sua domesticação pela primeira vez a aproximadamente 10."
+        },
+        {
+          "ms" : 8815,
+          "text" : "Parece que as cabras tiveram sua domesticação pela primeira vez a aproximadamente 10.000"
+        },
+        {
+          "ms" : 8816,
+          "text" : "Parece que as cabras tiveram sua domesticação pela primeira vez a aproximadamente 10.000 anos"
+        },
+        {
+          "ms" : 9724,
+          "text" : "Parece que as cabras tiveram sua domesticação pela primeira vez a aproximadamente 10.000 anos nas"
+        },
+        {
+          "ms" : 10722,
+          "text" : "Parece que as cabras tiveram sua domesticação pela primeira vez a aproximadamente 10.000 anos nas montanhas"
+        },
+        {
+          "ms" : 10726,
+          "text" : "Parece que as cabras tiveram sua domesticação pela primeira vez a aproximadamente 10.000 anos nas montanhas ag"
+        },
+        {
+          "ms" : 11620,
+          "text" : "Parece que as cabras tiveram sua domesticação pela primeira vez a aproximadamente 10.000 anos nas montanhas agros"
+        },
+        {
+          "ms" : 11621,
+          "text" : "Parece que as cabras tiveram sua domesticação pela primeira vez a aproximadamente 10.000 anos nas montanhas agros no"
+        },
+        {
+          "ms" : 11626,
+          "text" : "Parece que as cabras tiveram sua domesticação pela primeira vez a aproximadamente 10.000 anos nas montanhas agros no Ir"
+        },
+        {
+          "ms" : 11628,
+          "text" : "Parece que as cabras tiveram sua domesticação pela primeira vez a aproximadamente 10.000 anos nas montanhas agros no Irã"
+        },
+        {
+          "ms" : 12633,
+          "text" : "Parece que as cabras tiveram sua domesticação pela primeira vez há aproximadamente 10.000 anos nas montanhas agros no Irã"
+        }
+      ],
+      "reference" : "Parece que as cabras tiveram sua domesticação pela primeira vez há aproximadamente 10 mil anos nas montanhas Zagros, no Irã.",
+      "releaseToFinalMs" : 63,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 1,
+        "terms" : 2,
+        "wer" : 0.1053,
+        "words" : 19
+      },
+      "seconds" : 13.5,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "firstAudioMs" : 106,
+      "firstPartialMs" : 1511,
+      "hypothesis" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios da humanidade em ameaça devido ao perigo das areias do deserto.",
+      "id" : "1704",
+      "onsetMs" : 1500,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 11
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 3011,
+          "text" : "No"
+        },
+        {
+          "ms" : 3011,
+          "text" : "No ano"
+        },
+        {
+          "ms" : 3012,
+          "text" : "No ano de"
+        },
+        {
+          "ms" : 3013,
+          "text" : "No ano de mil"
+        },
+        {
+          "ms" : 3014,
+          "text" : "No ano de mil nov"
+        },
+        {
+          "ms" : 4021,
+          "text" : "No ano de mil novec"
+        },
+        {
+          "ms" : 4023,
+          "text" : "No ano de mil novecentos"
+        },
+        {
+          "ms" : 4023,
+          "text" : "No ano de mil novecentos e"
+        },
+        {
+          "ms" : 4025,
+          "text" : "No ano de mil novecentos e nov"
+        },
+        {
+          "ms" : 4025,
+          "text" : "No ano de mil novecentos e noventa"
+        },
+        {
+          "ms" : 4917,
+          "text" : "No ano de mil novecentos e noventa,"
+        },
+        {
+          "ms" : 4921,
+          "text" : "No ano de mil novecentos e noventa, foi"
+        },
+        {
+          "ms" : 5921,
+          "text" : "No ano de mil novecentos e noventa, foi coloc"
+        },
+        {
+          "ms" : 5923,
+          "text" : "No ano de mil novecentos e noventa, foi colocado"
+        },
+        {
+          "ms" : 5924,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na"
+        },
+        {
+          "ms" : 5925,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista"
+        },
+        {
+          "ms" : 6828,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de"
+        },
+        {
+          "ms" : 6831,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de pat"
+        },
+        {
+          "ms" : 6832,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrim"
+        },
+        {
+          "ms" : 6833,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimôn"
+        },
+        {
+          "ms" : 6834,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios"
+        },
+        {
+          "ms" : 7831,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios da"
+        },
+        {
+          "ms" : 7832,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios da hum"
+        },
+        {
+          "ms" : 7833,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios da human"
+        },
+        {
+          "ms" : 7844,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios da humanidade"
+        },
+        {
+          "ms" : 7844,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios da humanidade em"
+        },
+        {
+          "ms" : 8830,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios da humanidade em am"
+        },
+        {
+          "ms" : 8830,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios da humanidade em amea"
+        },
+        {
+          "ms" : 8833,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios da humanidade em ameaça"
+        },
+        {
+          "ms" : 9716,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios da humanidade em ameaça devido"
+        },
+        {
+          "ms" : 9717,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios da humanidade em ameaça devido ao"
+        },
+        {
+          "ms" : 9718,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios da humanidade em ameaça devido ao peri"
+        },
+        {
+          "ms" : 10706,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios da humanidade em ameaça devido ao perigo"
+        },
+        {
+          "ms" : 10707,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios da humanidade em ameaça devido ao perigo das"
+        },
+        {
+          "ms" : 10708,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios da humanidade em ameaça devido ao perigo das ar"
+        },
+        {
+          "ms" : 10709,
+          "text" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios da humanidade em ameaça devido ao perigo das areias"
+        }
+      ],
+      "reference" : "No ano de 1990, foi colocado na lista de patrimônios da humanidade em ameaça, devido ao perigo das areias do deserto.",
+      "releaseToFinalMs" : 107,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0,
+        "words" : 21
+      },
+      "seconds" : 11.52,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "firstAudioMs" : 107,
+      "firstPartialMs" : 946,
+      "hypothesis" : "Em quinze de agosto de mil novecentos e40, os aliados invadiram o sul da França, a invasão foi chamada de Operação Dragão.",
+      "id" : "1705",
+      "onsetMs" : 1080,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 11
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 2026,
+          "text" : "Em"
+        },
+        {
+          "ms" : 2029,
+          "text" : "Em qu"
+        },
+        {
+          "ms" : 2034,
+          "text" : "Em quin"
+        },
+        {
+          "ms" : 2035,
+          "text" : "Em quinze de"
+        },
+        {
+          "ms" : 3015,
+          "text" : "Em quinze de agosto"
+        },
+        {
+          "ms" : 3016,
+          "text" : "Em quinze de agosto de"
+        },
+        {
+          "ms" : 3017,
+          "text" : "Em quinze de agosto de 19"
+        },
+        {
+          "ms" : 4011,
+          "text" : "Em quinze de agosto de 19ecentos"
+        },
+        {
+          "ms" : 4012,
+          "text" : "Em quinze de agosto de 19ecentos e"
+        },
+        {
+          "ms" : 4013,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta"
+        },
+        {
+          "ms" : 4014,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta,"
+        },
+        {
+          "ms" : 4920,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os"
+        },
+        {
+          "ms" : 4923,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os ali"
+        },
+        {
+          "ms" : 4926,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados"
+        },
+        {
+          "ms" : 4927,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados inv"
+        },
+        {
+          "ms" : 4927,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invad"
+        },
+        {
+          "ms" : 5922,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram"
+        },
+        {
+          "ms" : 5926,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram o"
+        },
+        {
+          "ms" : 5927,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram o sul"
+        },
+        {
+          "ms" : 5929,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram o sul da"
+        },
+        {
+          "ms" : 5930,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram o sul da França"
+        },
+        {
+          "ms" : 6815,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram o sul da França,"
+        },
+        {
+          "ms" : 6818,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram o sul da França, a"
+        },
+        {
+          "ms" : 6822,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram o sul da França, a inv"
+        },
+        {
+          "ms" : 6823,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram o sul da França, a invas"
+        },
+        {
+          "ms" : 7814,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram o sul da França, a invasão foi"
+        },
+        {
+          "ms" : 7815,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram o sul da França, a invasão foi chamada"
+        },
+        {
+          "ms" : 7816,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram o sul da França, a invasão foi chamada de"
+        },
+        {
+          "ms" : 8817,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram o sul da França, a invasão foi chamada de O"
+        },
+        {
+          "ms" : 8819,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram o sul da França, a invasão foi chamada de Oper"
+        },
+        {
+          "ms" : 8822,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram o sul da França, a invasão foi chamada de Operação"
+        },
+        {
+          "ms" : 8825,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram o sul da França, a invasão foi chamada de Operação Dra"
+        },
+        {
+          "ms" : 8826,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram o sul da França, a invasão foi chamada de Operação Drag"
+        },
+        {
+          "ms" : 8827,
+          "text" : "Em quinze de agosto de 19ecentos e quarenta, os aliados invadiram o sul da França, a invasão foi chamada de Operação Dragão"
+        }
+      ],
+      "reference" : "Em 15 de agosto de 1940, os Aliados invadiram o sul da França, a invasão foi chamada de \"Operação Dragão\".",
+      "releaseToFinalMs" : 96,
+      "score" : {
+        "edits" : 3,
+        "numberErrors" : 1,
+        "numbers" : 2,
+        "termErrors" : 0,
+        "terms" : 4,
+        "wer" : 0.15,
+        "words" : 20
+      },
+      "seconds" : 9.54,
+      "set" : "fleurs",
+      "startMs" : 8
+    },
+    {
+      "firstAudioMs" : 109,
+      "firstPartialMs" : 1315,
+      "hypothesis" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e quatro incidentes de superaquecimento os quais a empresa classificou como não graves.",
+      "id" : "1710",
+      "onsetMs" : 700,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 16
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 2015,
+          "text" : "Na"
+        },
+        {
+          "ms" : 2015,
+          "text" : "Na semana"
+        },
+        {
+          "ms" : 2016,
+          "text" : "Na semana passada"
+        },
+        {
+          "ms" : 3017,
+          "text" : "Na semana passada o"
+        },
+        {
+          "ms" : 3018,
+          "text" : "Na semana passada o M"
+        },
+        {
+          "ms" : 4015,
+          "text" : "Na semana passada o ME"
+        },
+        {
+          "ms" : 4016,
+          "text" : "Na semana passada o MET"
+        },
+        {
+          "ms" : 4017,
+          "text" : "Na semana passada o METI"
+        },
+        {
+          "ms" : 4923,
+          "text" : "Na semana passada o METI divulg"
+        },
+        {
+          "ms" : 4924,
+          "text" : "Na semana passada o METI divulgou"
+        },
+        {
+          "ms" : 4925,
+          "text" : "Na semana passada o METI divulgou que"
+        },
+        {
+          "ms" : 4926,
+          "text" : "Na semana passada o METI divulgou que a"
+        },
+        {
+          "ms" : 4927,
+          "text" : "Na semana passada o METI divulgou que a Apple"
+        },
+        {
+          "ms" : 5924,
+          "text" : "Na semana passada o METI divulgou que a Apple o"
+        },
+        {
+          "ms" : 5927,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia"
+        },
+        {
+          "ms" : 6819,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia inform"
+        },
+        {
+          "ms" : 6822,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado"
+        },
+        {
+          "ms" : 7825,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de"
+        },
+        {
+          "ms" : 7829,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais"
+        },
+        {
+          "ms" : 8826,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais tri"
+        },
+        {
+          "ms" : 8828,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta"
+        },
+        {
+          "ms" : 8829,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e"
+        },
+        {
+          "ms" : 8832,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e4"
+        },
+        {
+          "ms" : 8834,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e4 inc"
+        },
+        {
+          "ms" : 9717,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e4 incidentes"
+        },
+        {
+          "ms" : 9723,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e4 incidentes de"
+        },
+        {
+          "ms" : 9726,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e4 incidentes de super"
+        },
+        {
+          "ms" : 10721,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e4 incidentes de supera"
+        },
+        {
+          "ms" : 11624,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e4 incidentes de superaquecimento os"
+        },
+        {
+          "ms" : 11626,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e4 incidentes de superaquecimento os quais"
+        },
+        {
+          "ms" : 11627,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e4 incidentes de superaquecimento os quais a"
+        },
+        {
+          "ms" : 11630,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e4 incidentes de superaquecimento os quais a empresa"
+        },
+        {
+          "ms" : 12615,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e4 incidentes de superaquecimento os quais a empresa class"
+        },
+        {
+          "ms" : 12615,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e4 incidentes de superaquecimento os quais a empresa classific"
+        },
+        {
+          "ms" : 13614,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e4 incidentes de superaquecimento os quais a empresa classificou como"
+        },
+        {
+          "ms" : 13617,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e4 incidentes de superaquecimento os quais a empresa classificou como não"
+        },
+        {
+          "ms" : 13620,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e4 incidentes de superaquecimento os quais a empresa classificou como não gra"
+        },
+        {
+          "ms" : 13621,
+          "text" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e4 incidentes de superaquecimento os quais a empresa classificou como não graves"
+        }
+      ],
+      "reference" : "Na semana passada, o METI divulgou que a Apple o havia informado de mais 34 incidentes de superaquecimento, os quais a empresa classificou como \"não graves\".",
+      "releaseToFinalMs" : 62,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 0,
+        "terms" : 2,
+        "wer" : 0,
+        "words" : 26
+      },
+      "seconds" : 14.52,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "firstAudioMs" : 104,
+      "firstPartialMs" : 1048,
+      "hypothesis" : "Desde mil novecentos e sessenta e seis, os fundarbans são um santuário da vida selvagem e estima-se que existam atualmente quatrocentos tigres de benggala e cerca de trinta mil cervos avistados na área.",
+      "id" : "1712",
+      "onsetMs" : 960,
+      "pill" : {
+        "rewrites" : 1,
+        "updates" : 18
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 2008,
+          "text" : "Desde"
+        },
+        {
+          "ms" : 2009,
+          "text" : "Desde mil"
+        },
+        {
+          "ms" : 3008,
+          "text" : "Desde mil nov"
+        },
+        {
+          "ms" : 3008,
+          "text" : "Desde mil novec"
+        },
+        {
+          "ms" : 3009,
+          "text" : "Desde mil novecentos"
+        },
+        {
+          "ms" : 3010,
+          "text" : "Desde mil novecentos e"
+        },
+        {
+          "ms" : 3010,
+          "text" : "Desde mil novecentos e s"
+        },
+        {
+          "ms" : 3011,
+          "text" : "Desde mil novecentos e sess"
+        },
+        {
+          "ms" : 3011,
+          "text" : "Desde mil novecentos e sessenta"
+        },
+        {
+          "ms" : 3012,
+          "text" : "Desde mil novecentos e sessenta e"
+        },
+        {
+          "ms" : 4018,
+          "text" : "Desde mil novecentos e sessenta e seis"
+        },
+        {
+          "ms" : 4019,
+          "text" : "Desde mil novecentos e sessenta e seis,"
+        },
+        {
+          "ms" : 4020,
+          "text" : "Desde mil novecentos e sessenta e seis, o"
+        },
+        {
+          "ms" : 4914,
+          "text" : "Desde mil novecentos e sessenta e seis, o S"
+        },
+        {
+          "ms" : 4917,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sar"
+        },
+        {
+          "ms" : 4921,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans"
+        },
+        {
+          "ms" : 5918,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são"
+        },
+        {
+          "ms" : 5922,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um"
+        },
+        {
+          "ms" : 5926,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um s"
+        },
+        {
+          "ms" : 5928,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um sant"
+        },
+        {
+          "ms" : 5929,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santu"
+        },
+        {
+          "ms" : 6821,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da"
+        },
+        {
+          "ms" : 6824,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida"
+        },
+        {
+          "ms" : 6825,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida sel"
+        },
+        {
+          "ms" : 6826,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selva"
+        },
+        {
+          "ms" : 6827,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem"
+        },
+        {
+          "ms" : 7813,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e"
+        },
+        {
+          "ms" : 8811,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e est"
+        },
+        {
+          "ms" : 8812,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima"
+        },
+        {
+          "ms" : 8813,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-"
+        },
+        {
+          "ms" : 8814,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se"
+        },
+        {
+          "ms" : 8815,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que"
+        },
+        {
+          "ms" : 8816,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que ex"
+        },
+        {
+          "ms" : 8817,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exist"
+        },
+        {
+          "ms" : 8817,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista"
+        },
+        {
+          "ms" : 9719,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente"
+        },
+        {
+          "ms" : 10723,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 4"
+        },
+        {
+          "ms" : 11628,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400"
+        },
+        {
+          "ms" : 11630,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400 tig"
+        },
+        {
+          "ms" : 11631,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400 tigres"
+        },
+        {
+          "ms" : 11632,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400 tigres de"
+        },
+        {
+          "ms" : 12613,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400 tigres de ben"
+        },
+        {
+          "ms" : 12614,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400 tigres de beng"
+        },
+        {
+          "ms" : 12615,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400 tigres de bengala"
+        },
+        {
+          "ms" : 12617,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400 tigres de bengala e"
+        },
+        {
+          "ms" : 13623,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400 tigres de bengala e cerca"
+        },
+        {
+          "ms" : 13624,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400 tigres de bengala e cerca de"
+        },
+        {
+          "ms" : 13625,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400 tigres de bengala e cerca de 30."
+        },
+        {
+          "ms" : 14520,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400 tigres de bengala e cerca de 30. mil"
+        },
+        {
+          "ms" : 14523,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400 tigres de bengala e cerca de 30. mil cer"
+        },
+        {
+          "ms" : 14527,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400 tigres de bengala e cerca de 30. mil cervos"
+        },
+        {
+          "ms" : 14528,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400 tigres de bengala e cerca de 30. mil cervos av"
+        },
+        {
+          "ms" : 15514,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400 tigres de bengala e cerca de 30. mil cervos avist"
+        },
+        {
+          "ms" : 15516,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400 tigres de bengala e cerca de 30. mil cervos na"
+        },
+        {
+          "ms" : 15517,
+          "text" : "Desde mil novecentos e sessenta e seis, o Sdarbans são um santuário da vida selvagem e estima-se que exista atualmente 400 tigres de bengala e cerca de 30. mil avistados na área"
+        }
+      ],
+      "reference" : "Desde 1966, os Sundarbans são um santuário da vida selvagem, e estima-se que existam atualmente 400 tigres-de-bengala e cerca de 30.000 cervos avistados na área.",
+      "releaseToFinalMs" : 80,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 0,
+        "numbers" : 3,
+        "termErrors" : 1,
+        "terms" : 1,
+        "wer" : 0.0714,
+        "words" : 28
+      },
+      "seconds" : 15.96,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "firstAudioMs" : 102,
+      "firstPartialMs" : 1099,
+      "hypothesis" : "Bom dia, aqui é a Fernanda Oliveira. A reunião de planejamento começa às dez horas na sala três. Precisamos migrar o banco de dados Pigre SQL para o.ubernetes até sexta-feira. O orçamento aprovado foi de R$25.000.",
+      "id" : "pt-BR",
+      "onsetMs" : 20,
+      "pill" : {
+        "rewrites" : 0,
+        "updates" : 26
+      },
+      "pillUpdates" : [
+        {
+          "ms" : 1119,
+          "text" : "Bom"
+        },
+        {
+          "ms" : 1121,
+          "text" : "Bom dia"
+        },
+        {
+          "ms" : 2017,
+          "text" : "Bom dia,"
+        },
+        {
+          "ms" : 2020,
+          "text" : "Bom dia, aqui"
+        },
+        {
+          "ms" : 2025,
+          "text" : "Bom dia, aqui é"
+        },
+        {
+          "ms" : 2031,
+          "text" : "Bom dia, aqui é a"
+        },
+        {
+          "ms" : 2032,
+          "text" : "Bom dia, aqui é a Fernanda"
+        },
+        {
+          "ms" : 3015,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira"
+        },
+        {
+          "ms" : 4012,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira,"
+        },
+        {
+          "ms" : 4015,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a"
+        },
+        {
+          "ms" : 4018,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião"
+        },
+        {
+          "ms" : 4019,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de"
+        },
+        {
+          "ms" : 4909,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planej"
+        },
+        {
+          "ms" : 4910,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento"
+        },
+        {
+          "ms" : 5910,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa"
+        },
+        {
+          "ms" : 5911,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às"
+        },
+        {
+          "ms" : 5912,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10"
+        },
+        {
+          "ms" : 6816,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas"
+        },
+        {
+          "ms" : 6834,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na"
+        },
+        {
+          "ms" : 6838,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala"
+        },
+        {
+          "ms" : 7818,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três"
+        },
+        {
+          "ms" : 7822,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três,"
+        },
+        {
+          "ms" : 8818,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos"
+        },
+        {
+          "ms" : 8821,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos m"
+        },
+        {
+          "ms" : 8823,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos mig"
+        },
+        {
+          "ms" : 8825,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar"
+        },
+        {
+          "ms" : 9719,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o"
+        },
+        {
+          "ms" : 9719,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco"
+        },
+        {
+          "ms" : 9720,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de"
+        },
+        {
+          "ms" : 10713,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados"
+        },
+        {
+          "ms" : 10714,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados P"
+        },
+        {
+          "ms" : 10716,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pig"
+        },
+        {
+          "ms" : 10717,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre"
+        },
+        {
+          "ms" : 11611,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre S"
+        },
+        {
+          "ms" : 11612,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQ"
+        },
+        {
+          "ms" : 11612,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQL"
+        },
+        {
+          "ms" : 11614,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQL para"
+        },
+        {
+          "ms" : 12617,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQL para o"
+        },
+        {
+          "ms" : 12620,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQL para o C"
+        },
+        {
+          "ms" : 12622,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQL para o Cub"
+        },
+        {
+          "ms" : 12624,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQL para o Kubern"
+        },
+        {
+          "ms" : 13617,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQL para o Cubernetes até"
+        },
+        {
+          "ms" : 13618,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQL para o Cubernetes até sexta"
+        },
+        {
+          "ms" : 13619,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQL para o Cubernetes até sexta-"
+        },
+        {
+          "ms" : 13622,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQL para o Cubernetes até sexta-feira"
+        },
+        {
+          "ms" : 14510,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQL para o Cubernetes até sexta-feira o"
+        },
+        {
+          "ms" : 14514,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQL para o Cubernetes até sexta-feira o orç"
+        },
+        {
+          "ms" : 15516,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQL para o Cubernetes até sexta-feira o orçamento"
+        },
+        {
+          "ms" : 15519,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQL para o Cubernetes até sexta-feira o orçamento apro"
+        },
+        {
+          "ms" : 15520,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQL para o Cubernetes até sexta-feira o orçamento aprovado"
+        },
+        {
+          "ms" : 16429,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQL para o Cubernetes até sexta-feira o orçamento aprovado foi"
+        },
+        {
+          "ms" : 16431,
+          "text" : "Bom dia, aqui é a Fernanda Oliveira, a reunião de planejamento começa às 10 horas na sala três, Precisamos migrar o banco de dados Pigre SQL para o Cubernetes até sexta-feira o orçamento aprovado foi de"
+        }
+      ],
+      "reference" : "Bom dia, aqui é a Fernanda Oliveira. A reunião de planejamento começa às 10 horas na sala 3. Precisamos migrar o banco de dados PostgreSQL para o Kubernetes até sexta-feira. O orçamento aprovado foi de 25 mil reais.",
+      "releaseToFinalMs" : 75,
+      "score" : {
+        "edits" : 3,
+        "numberErrors" : 0,
+        "numbers" : 3,
+        "termErrors" : 2,
+        "terms" : 4,
+        "wer" : 0.0789,
+        "words" : 38
+      },
+      "seconds" : 17.25525,
+      "set" : "say",
+      "startMs" : 10
+    }
+  ],
+  "coldStartMs" : 182,
+  "date" : "2026-10-25T19:31:29Z",
+  "engine" : "appleSpeech",
+  "firstAudioMs" : {
+    "p50" : 107,
+    "p95" : 110
+  },
+  "firstPartialMs" : {
+    "p50" : 1315,
+    "p95" : 1475
+  },
+  "gitDescribe" : "v0.2.0-66-ga0bfbe036313c8230615a7d45c0c900c13da6f6a",
+  "loadAverage" : [
+    7.2,
+    2.7
+  ],
+  "locale" : "pt-BR",
+  "macModel" : "Mac15,12",
+  "macOS" : "26.6.2 (25G83)",
+  "mode" : "streaming",
+  "model" : "SpeechTranscriber: inserted text from a finals-only stream; pill from 1 [.volatileResults, .fastResults] stream",
+  "pill" : {
+    "rewrites" : 9,
+    "updates" : 289
+  },
+  "releaseToFinalMs" : {
+    "p50" : 65,
+    "p95" : 107
+  },
+  "row" : "dictation-live-1-pill",
+  "sets" : {
+    "fleurs" : {
+      "edits" : 24,
+      "numberErrors" : 1,
+      "numbers" : 15,
+      "termErrors" : 11,
+      "terms" : 40,
+      "wer" : 0.0497,
+      "words" : 483
+    },
+    "say" : {
+      "edits" : 3,
+      "numberErrors" : 0,
+      "numbers" : 3,
+      "termErrors" : 2,
+      "terms" : 4,
+      "wer" : 0.0789,
+      "words" : 38
+    }
+  },
+  "startMs" : {
+    "p50" : 8,
+    "p95" : 11
+  }
+}

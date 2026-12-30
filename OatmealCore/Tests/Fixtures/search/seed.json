@@ -1,0 +1,29 @@
+{
+  "meetings": [
+    {
+      "id": "00000000-0000-0000-0000-0000000000E1",
+      "title": "Weekly planning",
+      "locale": "en-US",
+      "segments": [
+        { "channel": "me", "start": 3.0, "end": 6.5, "text": "We need to cut the budget by ten percent", "engineID": "appleSpeech" },
+        { "channel": "them", "start": 7.0, "end": 9.5, "text": "Agreed, the roadmap review moves to Friday", "engineID": "appleSpeech" }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-0000000000B2",
+      "title": "Planejamento trimestral",
+      "locale": "pt-BR",
+      "segments": [
+        { "channel": "them", "start": 12.0, "end": 14.5, "text": "Precisamos revisar o orçamento", "engineID": "appleSpeech" },
+        { "channel": "me", "start": 15.0, "end": 18.0, "text": "O orçamento do marketing entra na pauta", "engineID": "appleSpeech" }
+      ],
+      "note": "Reunião com o time de vendas",
+      "enhancedNote": "Decisão: lançamento em março"
+    }
+  ],
+  "dictations": [
+    { "id": "00000000-0000-0000-0000-0000000000D1", "status": "inserted", "targetAppName": "Messages", "text": "Vamos tomar um café amanhã" },
+    { "id": "00000000-0000-0000-0000-0000000000D2", "status": "inserted", "targetAppName": "Slack", "text": "Ship the release notes before the standup" },
+    { "id": "00000000-0000-0000-0000-0000000000D3", "status": "inserted", "targetAppName": "Notes", "text": "Remind me to water the plants at six" }
+  ]
+}

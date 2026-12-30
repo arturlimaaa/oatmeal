@@ -1,0 +1,446 @@
+{
+  "chip" : "Apple M3",
+  "clips" : [
+    {
+      "hypothesis" : "Romanticism had a large element of cultural determinism drawn from writers such as Goth, Fietsch, and Schlegel.",
+      "id" : "1660",
+      "onsetMs" : 1420,
+      "reference" : "Romanticism had a large element of cultural determinism, drawn from writers such as Goethe, Fichte, and Schlegel.",
+      "releaseToFinalMs" : 254,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 2,
+        "terms" : 3,
+        "wer" : 0.1176,
+        "words" : 17
+      },
+      "seconds" : 11.52,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "He did not set a figure for the cuts saying they will be made based on China's economic output.",
+      "id" : "1661",
+      "onsetMs" : 820,
+      "reference" : "He did not set a figure for the cuts, saying they will be made based on China's economic output.",
+      "releaseToFinalMs" : 77,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 1,
+        "wer" : 0,
+        "words" : 19
+      },
+      "seconds" : 6.36,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Chokamo Valley, Chile's premier climbing destination known as the Yosemite of South America, with a variety of granite big walls and crags.",
+      "id" : "1663",
+      "onsetMs" : 1040,
+      "reference" : "Cochamó Valley - Chile's premier climbing destination, known as the Yosemite of South America, with a variety of granite big walls and crags.",
+      "releaseToFinalMs" : 197,
+      "score" : {
+        "edits" : 1,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 5,
+        "wer" : 0.0455,
+        "words" : 22
+      },
+      "seconds" : 12.12,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Swirl the two dry powders together and then with clean wet hands squeeze them into a ball.",
+      "id" : "1664",
+      "onsetMs" : 440,
+      "reference" : "Swirl the two dry powders together and then, with clean wet hands, squeeze them into a ball.",
+      "releaseToFinalMs" : 90,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0,
+        "words" : 17
+      },
+      "seconds" : 5.4,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "The document, according to the leak, will refer to the borders dispute which Palestine wants based on the borders before the 1967 Mideast War.",
+      "id" : "1665",
+      "onsetMs" : 300,
+      "reference" : "The document, according to the leak, will refer to the borders dispute, which Palestine wants based on the borders before the 1967 Mideast War.",
+      "releaseToFinalMs" : 103,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 0,
+        "terms" : 3,
+        "wer" : 0,
+        "words" : 24
+      },
+      "seconds" : 8.28,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens.",
+      "id" : "1666",
+      "onsetMs" : 860,
+      "reference" : "You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens.",
+      "releaseToFinalMs" : 86,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0,
+        "words" : 22
+      },
+      "seconds" : 8.34,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Generally speaking, two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain one of the guys or gals.",
+      "id" : "1667",
+      "onsetMs" : 780,
+      "reference" : "Generally speaking, two behaviors can emerge as managers begin to lead their former peers. One end of the spectrum is trying to remain “one of the guys” (or gals).",
+      "releaseToFinalMs" : 208,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0,
+        "words" : 29
+      },
+      "seconds" : 14.22,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "It may also be beneficial for one to buy a wild card which provides entries to either selections of parks in South Africa or all of the South African national parks.",
+      "id" : "1668",
+      "onsetMs" : 800,
+      "reference" : "It may also be beneficial for one to buy a Wild Card, which provides entry to either selections of parks in South Africa or all of the South African National Parks.",
+      "releaseToFinalMs" : 108,
+      "score" : {
+        "edits" : 1,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 8,
+        "wer" : 0.0323,
+        "words" : 31
+      },
+      "seconds" : 10.44,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Police Superintendent Shanra Shankhar Solansky said the accused appeared in court with covered faces.",
+      "id" : "1669",
+      "onsetMs" : 240,
+      "reference" : "Police superintendent Chandra Shekhar Solanki said the accused appeared in court with covered faces.",
+      "releaseToFinalMs" : 94,
+      "score" : {
+        "edits" : 3,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 3,
+        "terms" : 3,
+        "wer" : 0.2143,
+        "words" : 14
+      },
+      "seconds" : 9.14,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Congress began funding the obscenity initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography.",
+      "id" : "1671",
+      "onsetMs" : 540,
+      "reference" : "Congress began funding the obscenity initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography.",
+      "releaseToFinalMs" : 100,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 2,
+        "termErrors" : 0,
+        "terms" : 1,
+        "wer" : 0,
+        "words" : 21
+      },
+      "seconds" : 10.02,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Be careful not to allow fabric to become too hot which can cause shrinkage or in extreme cases scorch.",
+      "id" : "1672",
+      "onsetMs" : 260,
+      "reference" : "Be careful not to allow fabric to become too hot (which can cause shrinkage, or in extreme cases, scorch).",
+      "releaseToFinalMs" : 90,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0,
+        "words" : 19
+      },
+      "seconds" : 10.16,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "During the Revolutionary War, the 13 states first formed a weak central government with the Congress being its only component under the articles of confederation.",
+      "id" : "1673",
+      "onsetMs" : 680,
+      "reference" : "During the Revolutionary War, the thirteen states first formed a weak central government—with the Congress being its only component—under the Articles of Confederation.",
+      "releaseToFinalMs" : 99,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 5,
+        "wer" : 0,
+        "words" : 25
+      },
+      "seconds" : 10.08,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Apia is the capital of Samoa, the town is on the island of Upolu and has a population of just under 40,000.",
+      "id" : "1684",
+      "onsetMs" : 120,
+      "reference" : "Apia is the capital of Samoa. The town is on the island of Upolu and has a population of just under 40,000.",
+      "releaseToFinalMs" : 98,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 0,
+        "terms" : 2,
+        "wer" : 0,
+        "words" : 22
+      },
+      "seconds" : 10.96,
+      "set" : "fleurs",
+      "startMs" : 8
+    },
+    {
+      "hypothesis" : "For example, the most common still image photography format in the world is 35 mm, which was the dominant film size at the close of the analog film era.",
+      "id" : "1685",
+      "onsetMs" : 1620,
+      "reference" : "For example, the most common still image photography format in the world is 35mm, which was the dominant film size at the close of the analog film era.",
+      "releaseToFinalMs" : 201,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 1,
+        "numbers" : 1,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0.0714,
+        "words" : 28
+      },
+      "seconds" : 13.92,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "But after losing the captain's wicket, India only made 36 runs, losing seven wickets to the innings.",
+      "id" : "1693",
+      "onsetMs" : 300,
+      "reference" : "But, after losing the captain's wicket India only made 36 runs loosing 7 wickets to end the innings.",
+      "releaseToFinalMs" : 87,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 0,
+        "numbers" : 2,
+        "termErrors" : 0,
+        "terms" : 1,
+        "wer" : 0.1111,
+        "words" : 18
+      },
+      "seconds" : 6.66,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Goats seem to have been first domesticated roughly 10,000 years ago in the Zagros Mountains of Iran.",
+      "id" : "1701",
+      "onsetMs" : 440,
+      "reference" : "Goats seem to have been first domesticated roughly 10,000 years ago in the Zagros Mountains of Iran.",
+      "releaseToFinalMs" : 86,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 0,
+        "terms" : 3,
+        "wer" : 0,
+        "words" : 17
+      },
+      "seconds" : 6.9,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "In 1990 it was added to the list of World Heritage Sites in danger due to the threat of desert sands.",
+      "id" : "1704",
+      "onsetMs" : 300,
+      "reference" : "In 1990, it was added to the list of world heritage sites in danger, due to the threat of desert sands.",
+      "releaseToFinalMs" : 116,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0,
+        "words" : 21
+      },
+      "seconds" : 10.26,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "On August 15 1940 the Allies invaded southern France and the invasion was called Operation Dragoon.",
+      "id" : "1705",
+      "onsetMs" : 1200,
+      "reference" : "On 15 August 1940, the Allies invaded southern France, the invasion was called \"Operation Dragoon\".",
+      "releaseToFinalMs" : 93,
+      "score" : {
+        "edits" : 3,
+        "numberErrors" : 0,
+        "numbers" : 2,
+        "termErrors" : 0,
+        "terms" : 5,
+        "wer" : 0.2,
+        "words" : 15
+      },
+      "seconds" : 10.12,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Last week, media announced that Apple had informed it of 34 additional overheating incidents, which the company called non-serious.",
+      "id" : "1710",
+      "onsetMs" : 540,
+      "reference" : "Last week, METI announced that Apple had informed it of 34 additional overheating incidents, which the company called \"non-serious.\"",
+      "releaseToFinalMs" : 89,
+      "score" : {
+        "edits" : 1,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 1,
+        "terms" : 2,
+        "wer" : 0.05,
+        "words" : 20
+      },
+      "seconds" : 7.92,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Since nineteen sixty six the Sundarbans have been a wildlife sanctuary and it is estimated there are now four hundred royal Bengal tigers and about 30,000 spotted deer in the area.",
+      "id" : "1712",
+      "onsetMs" : 160,
+      "reference" : "Since 1966 the Sundarbans have been a wildlife sanctuary, and it is estimated that there are now 400 Royal Bengal tigers and about 30,000 spotted deer in the area.",
+      "releaseToFinalMs" : 215,
+      "score" : {
+        "edits" : 3,
+        "numberErrors" : 1,
+        "numbers" : 3,
+        "termErrors" : 0,
+        "terms" : 3,
+        "wer" : 0.1034,
+        "words" : 29
+      },
+      "seconds" : 17.46,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Good morning, this is Priya Ramon. We shipped version 3 of the Kubernetes operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the postGur SQL index. Please send the invoice for $1,200 to Marcus before Friday.",
+      "id" : "en-US",
+      "onsetMs" : 20,
+      "reference" : "Good morning, this is Priya Raman. We shipped version 3 of the Kubernetes operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the PostgreSQL index. Please send the invoice for 1200 dollars to Marcus before Friday.",
+      "releaseToFinalMs" : 262,
+      "score" : {
+        "edits" : 3,
+        "numberErrors" : 0,
+        "numbers" : 3,
+        "termErrors" : 2,
+        "terms" : 7,
+        "wer" : 0.0769,
+        "words" : 39
+      },
+      "seconds" : 15.1546875,
+      "set" : "say",
+      "startMs" : 7
+    }
+  ],
+  "coldStartMs" : 432,
+  "date" : "2026-10-23T05:22:45Z",
+  "engine" : "parakeet",
+  "gitDescribe" : "v0.2.0-31-g5975f6b2fe0d997f51db399ae878e30ef9093314",
+  "loadAverage" : [
+    4.6,
+    4.6
+  ],
+  "locale" : "en-US",
+  "macModel" : "Mac15,12",
+  "macOS" : "26.6.2 (25G83)",
+  "mode" : "batch",
+  "model" : "parakeet-tdt-0.6b-v3-coreml, int8 encoder, FluidAudio 0.17.7 SlidingWindowAsrManager, finals only",
+  "releaseToFinalMs" : {
+    "p50" : 99,
+    "p95" : 254
+  },
+  "row" : "parakeet-v3-batch",
+  "sets" : {
+    "fleurs" : {
+      "edits" : 18,
+      "numberErrors" : 2,
+      "numbers" : 15,
+      "termErrors" : 6,
+      "terms" : 45,
+      "wer" : 0.0419,
+      "words" : 430
+    },
+    "say" : {
+      "edits" : 3,
+      "numberErrors" : 0,
+      "numbers" : 3,
+      "termErrors" : 2,
+      "terms" : 7,
+      "wer" : 0.0769,
+      "words" : 39
+    }
+  },
+  "startMs" : {
+    "p50" : 7,
+    "p95" : 7
+  }
+}

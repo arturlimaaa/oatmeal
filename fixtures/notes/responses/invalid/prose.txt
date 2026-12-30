@@ -1,0 +1,3 @@
+Here are the notes from your meeting:
+
+The team discussed the billing migration, which is blocked on the Stripe webhook secret. Bruno will cover support on Friday.

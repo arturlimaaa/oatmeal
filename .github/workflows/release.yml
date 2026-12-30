@@ -1,0 +1,82 @@
+# Copyright 2026 Google LLC
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     https://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+# Modified by Artur Lima for Oatmeal, 2026.
+
+name: Release
+
+# UNPROVEN — this workflow has never produced a release, and it is
+# workflow_dispatch only so that tagging does not fire a job that is guaranteed
+# to fail (a permanently red workflow reads as an unmaintained project).
+#
+# It cannot run until Oatmeal has a Developer ID certificate with a LOCAL private
+# key and a notary API key; neither exists. A cloud-managed Developer ID keeps
+# its key with Apple, so it has no .p12 to put in SIGNING_CERT_P12.
+#
+# Until then, releases are cut by hand: OATMEAL_NOTARIZE=1 ./scripts/release.sh
+# (see docs/RELEASING.md).
+# Re-enable the tag trigger only after this has produced a real release once.
+on:
+  workflow_dispatch:
+
+jobs:
+  release:
+    name: Build, notarize, publish DMG
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install xcodegen
+        run: brew install xcodegen
+
+      - name: Import signing certificate
+        env:
+          # Developer ID Application cert, base64-encoded .p12 + its password.
+          SIGNING_CERT_P12: ${{ secrets.SIGNING_CERT_P12 }}
+          SIGNING_CERT_PASSWORD: ${{ secrets.SIGNING_CERT_PASSWORD }}
+        run: |
+          if [ -z "$SIGNING_CERT_P12" ]; then
+            echo "No signing cert secret. release.sh will fail: it refuses to"
+            echo "emit an artifact without Developer ID signing."
+            exit 0
+          fi
+          KEYCHAIN=build.keychain
+          security create-keychain -p ci "$KEYCHAIN"
+          security default-keychain -s "$KEYCHAIN"
+          security unlock-keychain -p ci "$KEYCHAIN"
+          echo "$SIGNING_CERT_P12" | base64 --decode > cert.p12
+          security import cert.p12 -k "$KEYCHAIN" -P "$SIGNING_CERT_PASSWORD" -T /usr/bin/codesign
+          security set-key-partition-list -S apple-tool:,apple: -s -k ci "$KEYCHAIN"
+
+      - name: Store notarization credentials
+        env:
+          NOTARY_KEY: ${{ secrets.NOTARY_API_KEY }}
+          NOTARY_KEY_ID: ${{ secrets.NOTARY_API_KEY_ID }}
+          NOTARY_ISSUER: ${{ secrets.NOTARY_API_ISSUER }}
+        run: |
+          if [ -z "$NOTARY_KEY" ]; then
+            echo "No notarization secrets. release.sh will refuse to build the DMG."
+            exit 0
+          fi
+          echo "$NOTARY_KEY" > notary.p8
+          xcrun notarytool store-credentials oatmeal-notary \
+            --key notary.p8 --key-id "$NOTARY_KEY_ID" --issuer "$NOTARY_ISSUER"
+
+      - name: Build release DMG
+        run: OATMEAL_NOTARIZE=1 ./scripts/release.sh
+
+      - name: Upload to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: build/release/*.dmg
+          generate_release_notes: true

@@ -1,0 +1,20 @@
+{
+  "language": "en-US",
+  "event": {
+    "title": "Daily standup",
+    "attendees": ["Bruno Lima", "Priya Nair"]
+  },
+  "typedNotes": "- billing migration: blocked on the Stripe webhook secret?\n- Priya out Friday\n* ask about the 2.4 release date\n\nTODO: \"rotate staging keys\" before 5 pm",
+  "segments": [
+    { "channel": "me", "startSeconds": 3.2, "endSeconds": 7.9, "text": "Morning. Let's go quickly, I have a hard stop at ten." },
+    { "channel": "them", "startSeconds": 8.4, "endSeconds": 19.0, "text": "Sure. Yesterday I finished the billing migration script, but it's blocked on the Stripe webhook secret for staging." },
+    { "channel": "me", "startSeconds": 19.5, "endSeconds": 24.1, "text": "I can get you that secret today, I'll send it after this call." },
+    { "channel": "them", "startSeconds": 24.8, "endSeconds": 33.6, "text": "Great. Priya here, I'm still on the onboarding emails. I'm out on Friday, so Bruno will cover the support rotation." },
+    { "channel": "them", "startSeconds": 34.0, "endSeconds": 38.2, "text": "Yes, I'll take support on Friday." },
+    { "channel": "me", "startSeconds": 39.0, "endSeconds": 46.5, "text": "OK. Do we have a date for the 2.4 release? Marketing keeps asking." },
+    { "channel": "them", "startSeconds": 47.1, "endSeconds": 55.0, "text": "Not yet. It depends on the migration landing, so maybe next Wednesday, but I wouldn't promise it." },
+    { "channel": "me", "startSeconds": 55.6, "endSeconds": 62.3, "text": "Then let's not announce a date. We ship 2.4 only after the migration runs clean on staging." },
+    { "channel": "them", "startSeconds": 62.9, "endSeconds": 66.0, "text": "Agreed." },
+    { "channel": "me", "startSeconds": 66.4, "endSeconds": 71.8, "text": "And I need to rotate the staging keys before five. That's it, thanks everyone." }
+  ]
+}

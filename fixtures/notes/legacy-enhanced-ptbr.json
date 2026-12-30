@@ -1,0 +1,48 @@
+{
+  "blocks" : [
+    {
+      "author" : "ai",
+      "section" : "title",
+      "text" : "Planejamento do quarto trimestre"
+    },
+    {
+      "author" : "ai",
+      "section" : "summary",
+      "text" : "O marketing propôs um orçamento de R$ 40 mil para a campanha de fim de ano."
+    },
+    {
+      "author" : "ai",
+      "section" : "summary",
+      "text" : "O lançamento ainda pode ficar em novembro ou dezembro."
+    },
+    {
+      "author" : "ai",
+      "section" : "decisions",
+      "text" : "Orçamento de R$ 40 mil aprovado para a campanha de fim de ano."
+    },
+    {
+      "author" : "ai",
+      "section" : "actionItems",
+      "text" : "Joao: Fechar o contrato com a gráfica até sexta-feira."
+    },
+    {
+      "author" : "user",
+      "section" : "actionItems",
+      "text" : "Revisar o cronograma e enviar para todos na quarta-feira."
+    },
+    {
+      "author" : "ai",
+      "section" : "openQuestions",
+      "text" : "O lançamento fica em novembro ou dezembro? Depende da resposta do fornecedor de vídeo."
+    }
+  ],
+  "coveredUntil" : 412.5,
+  "createdAt" : "2026-10-20T14:05:00Z",
+  "inputTokens" : 1203,
+  "meetingId" : "3F2A9C1E-7B4D-4E8A-9F61-0C5D2B7E8A14",
+  "model" : "gpt-5-mini",
+  "outputTokens" : 231,
+  "plainText" : "Planejamento do quarto trimestre\nO marketing propôs um orçamento de R$ 40 mil para a campanha de fim de ano.\nO lançamento ainda pode ficar em novembro ou dezembro.\nOrçamento de R$ 40 mil aprovado para a campanha de fim de ano.\nJoao: Fechar o contrato com a gráfica até sexta-feira.\nRevisar o cronograma e enviar para todos na quarta-feira.\nO lançamento fica em novembro ou dezembro? Depende da resposta do fornecedor de vídeo.",
+  "promptTemplateVersion" : "1",
+  "providerID" : "openAI"
+}

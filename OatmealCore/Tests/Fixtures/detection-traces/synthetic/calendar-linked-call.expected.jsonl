@@ -1,0 +1,3 @@
+{"t":"2026-10-22T13:59:00.000Z","decision":{"prompt":{"kind":"upcoming","title":"<event-1>","linkedEvent":{"id":"e1","title":"<event-1>","start":"2026-10-22T14:00:00.000Z","end":"2026-10-22T14:30:00.000Z","participants":3,"declined":false,"allDay":false}}}}
+{"t":"2026-10-22T14:01:03.000Z","decision":{"prompt":{"kind":"meeting","title":"<event-1>","linkedEvent":{"id":"e1","title":"<event-1>","start":"2026-10-22T14:00:00.000Z","end":"2026-10-22T14:30:00.000Z","participants":3,"declined":false,"allDay":false},"app":"us.zoom.xos"}}}
+{"t":"2026-10-22T14:29:10.000Z","decision":"stop"}

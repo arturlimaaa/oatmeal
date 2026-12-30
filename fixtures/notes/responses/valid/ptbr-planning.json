@@ -1,0 +1,17 @@
+{
+  "title": "Planejamento do quarto trimestre",
+  "summary": [
+    "O marketing propôs um orçamento de R$ 40 mil para a campanha de fim de ano.",
+    "O lançamento ainda pode ficar em novembro ou dezembro."
+  ],
+  "decisions": [
+    "Orçamento de R$ 40 mil aprovado para a campanha de fim de ano."
+  ],
+  "actionItems": [
+    { "text": "Fechar o contrato com a gráfica até sexta-feira.", "owner": "Joao" },
+    { "text": "Revisar o cronograma e enviar para todos na segunda-feira.", "owner": null }
+  ],
+  "openQuestions": [
+    "O lançamento fica em novembro ou dezembro? Depende da resposta do fornecedor de vídeo."
+  ]
+}

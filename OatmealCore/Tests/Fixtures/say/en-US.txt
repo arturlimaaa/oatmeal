@@ -1,0 +1,1 @@
+Good morning, this is Priya Raman. We shipped version 3 of the Kubernetes operator on Tuesday. The latency dropped to 45 milliseconds after we tuned the PostgreSQL index. Please send the invoice for 1200 dollars to Marcus before Friday.

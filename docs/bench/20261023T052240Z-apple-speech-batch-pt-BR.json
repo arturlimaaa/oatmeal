@@ -1,0 +1,446 @@
+{
+  "chip" : "Apple M3",
+  "clips" : [
+    {
+      "hypothesis" : "O romantismo tinha um grande elemento de determinismo cultural, extraído de escritores como Got, Fisht e Sellagel.",
+      "id" : "1660",
+      "onsetMs" : 1620,
+      "reference" : "O romantismo tinha um grande elemento de determinismo cultural, extraído de escritores como Goethe, Fichte e Schlegel.",
+      "releaseToFinalMs" : 217,
+      "score" : {
+        "edits" : 3,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 3,
+        "terms" : 3,
+        "wer" : 0.1765,
+        "words" : 17
+      },
+      "seconds" : 12.48,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Ele não definiu um valor para os cortes falando que eles serão feitos de acordo com a produção econômica da China.",
+      "id" : "1661",
+      "onsetMs" : 700,
+      "reference" : "Ele não definiu um valor para os cortes, falando que eles serão feitos de acordo com a produção econômica da China.",
+      "releaseToFinalMs" : 106,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 1,
+        "wer" : 0,
+        "words" : 21
+      },
+      "seconds" : 9.24,
+      "set" : "fleurs",
+      "startMs" : 10
+    },
+    {
+      "hypothesis" : "Sendo o principal destino de escalada do Chile, o Vale do Coxamó é conhecido como o Yosemite da América do Sul, com a variedade de grandes paredões e penhascos de granito.",
+      "id" : "1663",
+      "onsetMs" : 1440,
+      "reference" : "Sendo o principal destino de escalada do Chile, o Vale do Cochamó é conhecido como o Yosemite da América do Sul, com uma variedade de grandes paredões e penhascos de granito.",
+      "releaseToFinalMs" : 184,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 1,
+        "terms" : 6,
+        "wer" : 0.0645,
+        "words" : 31
+      },
+      "seconds" : 15.72,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Misture os dois pó e com as mãos limpas molde-os no formato de uma bola.",
+      "id" : "1664",
+      "onsetMs" : 1060,
+      "reference" : "Misture os dois pós e, com as mãos limpas, molde-os no formato de uma bola.",
+      "releaseToFinalMs" : 90,
+      "score" : {
+        "edits" : 1,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0.0625,
+        "words" : 16
+      },
+      "seconds" : 8.16,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "O documento de acordo com o vazamento vai se referir à disputa de fronteiras que a Palestina quer com base nas fronteiras antes da Guerra dos Seis Dias em 1967.",
+      "id" : "1665",
+      "onsetMs" : 2360,
+      "reference" : "O documento, de acordo com o vazamento, vai se referir à disputa de fronteiras, que a Palestina quer com base nas fronteiras antes da Guerra dos Seis Dias, em 1967.",
+      "releaseToFinalMs" : 159,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 0,
+        "terms" : 4,
+        "wer" : 0,
+        "words" : 30
+      },
+      "seconds" : 17.7,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Também é recomendável que você consulte outros governos além do seu mas o aconselhamento deles é feito para os respectivos cidadãos.",
+      "id" : "1666",
+      "onsetMs" : 480,
+      "reference" : "Também é recomendável que você consulte outros governos além do seu, mas o aconselhamento deles é feito para os respectivos cidadãos.",
+      "releaseToFinalMs" : 108,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0,
+        "words" : 21
+      },
+      "seconds" : 10.08,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Em termos gerais duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho. Um lado do espectro tenta se manter como parte do grupo dos caras ou garotas.",
+      "id" : "1667",
+      "onsetMs" : 600,
+      "reference" : "Em termos gerais, duas condutas podem aflorar conforme os gerentes começam a liderar seus antigos colegas de trabalho. Um lado do espectro tenta se manter como \"parte do grupo dos caras\" (ou garotas).",
+      "releaseToFinalMs" : 136,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0,
+        "words" : 33
+      },
+      "seconds" : 15.12,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Pode ser muito útil também adquirir um Wild card com ele você pode ter acesso a vários parques da África do Sul ou a todos os parques nacionais sul africanos.",
+      "id" : "1668",
+      "onsetMs" : 640,
+      "reference" : "Pode ser muito útil também adquirir um Wild Card. Com ele você pode ter acesso a vários parques da África do Sul ou a todos os parques nacionais sul-africanos.",
+      "releaseToFinalMs" : 125,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 4,
+        "wer" : 0,
+        "words" : 30
+      },
+      "seconds" : 12.6,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o superintendente da polícia, Chandra Sekhar Solank.",
+      "id" : "1669",
+      "onsetMs" : 500,
+      "reference" : "O acusado compareceu ao tribunal com o rosto coberto, declarou o superintendente da polícia Chandra Shekhar Solanki.",
+      "releaseToFinalMs" : 118,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 2,
+        "terms" : 3,
+        "wer" : 0.1176,
+        "words" : 17
+      },
+      "seconds" : 10.32,
+      "set" : "fleurs",
+      "startMs" : 6
+    },
+    {
+      "hypothesis" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de dois mil e cinco e especificou que o F B I deve dedicar 10 agentes à pornografia adulta.",
+      "id" : "1671",
+      "onsetMs" : 640,
+      "reference" : "O Congresso começou a financiar a iniciativa de obscenidade no ano fiscal de 2005 e especificou que o FBI deve dedicar 10 agentes à pornografia adulta.",
+      "releaseToFinalMs" : 128,
+      "score" : {
+        "edits" : 3,
+        "numberErrors" : 0,
+        "numbers" : 2,
+        "termErrors" : 1,
+        "terms" : 2,
+        "wer" : 0.1154,
+        "words" : 26
+      },
+      "seconds" : 12.9,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Cuidado para não deixar o tecido esquentar muito o que pode fazê-lo encolher ou em casos mais graves causar queimaduras.",
+      "id" : "1672",
+      "onsetMs" : 700,
+      "reference" : "Cuidado para não deixar o tecido esquentar muito (o que pode fazê-lo encolher ou, em casos mais graves, causar queimaduras).",
+      "releaseToFinalMs" : 129,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0,
+        "words" : 21
+      },
+      "seconds" : 10.86,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Durante a Guerra Revolucionária, os três Estados primeiro formaram um governo central fraco, sendo o Congresso seu único componente, conforme os artigos da Confederação.",
+      "id" : "1673",
+      "onsetMs" : 1540,
+      "reference" : "Durante a Guerra Revolucionária, os treze estados primeiro formaram um governo central fraco — sendo o Congresso seu único componente — conforme os Artigos da Confederação.",
+      "releaseToFinalMs" : 128,
+      "score" : {
+        "edits" : 1,
+        "numberErrors" : 0,
+        "numbers" : 0,
+        "termErrors" : 0,
+        "terms" : 5,
+        "wer" : 0.0417,
+        "words" : 24
+      },
+      "seconds" : 15.06,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Ápia é a capital de Samua, a cidade fica na ilha de Uppululo e tem uma população de pouco menos de quarenta mil habitantes.",
+      "id" : "1684",
+      "onsetMs" : 2160,
+      "reference" : "Apia é a capital de Samoa. A cidade fica na ilha de Upolu e tem uma população de pouco menos de 40.000 habitantes.",
+      "releaseToFinalMs" : 142,
+      "score" : {
+        "edits" : 3,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 2,
+        "terms" : 2,
+        "wer" : 0.1304,
+        "words" : 23
+      },
+      "seconds" : 13.2,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Como exemplo, a forma de fotografia de imagem estática mais comum no planeta é a de 35 milímetros, que era o tamanho de filme que mais tinha em circulação no fim da época. era do filme analógico.",
+      "id" : "1685",
+      "onsetMs" : 640,
+      "reference" : "Como exemplo, a forma de fotografia de imagem estática mais comum no planeta é a de 35 mm, que era o tamanho de filme que mais tinha em circulação no fim da era do filme analógico.",
+      "releaseToFinalMs" : 141,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0.0556,
+        "words" : 36
+      },
+      "seconds" : 14.46,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis corridas e perdeu sete alvos finalizando as entradas.",
+      "id" : "1693",
+      "onsetMs" : 1060,
+      "reference" : "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer 36 corridas e perdeu 7 alvos, finalizando as entradas.",
+      "releaseToFinalMs" : 144,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 2,
+        "termErrors" : 0,
+        "terms" : 1,
+        "wer" : 0,
+        "words" : 23
+      },
+      "seconds" : 12.18,
+      "set" : "fleurs",
+      "startMs" : 6
+    },
+    {
+      "hypothesis" : "Parece que as cabras tiveram sua domesticação pela primeira vez a aproximadamente 10.000 anos nas montanhas agros no Irã.",
+      "id" : "1701",
+      "onsetMs" : 1660,
+      "reference" : "Parece que as cabras tiveram sua domesticação pela primeira vez há aproximadamente 10 mil anos nas montanhas Zagros, no Irã.",
+      "releaseToFinalMs" : 146,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 1,
+        "terms" : 2,
+        "wer" : 0.1053,
+        "words" : 19
+      },
+      "seconds" : 13.5,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "No ano de mil novecentos e noventa, foi colocado na lista de patrimônios da humanidade em ameaça devido ao perigo das areias do deserto.",
+      "id" : "1704",
+      "onsetMs" : 1500,
+      "reference" : "No ano de 1990, foi colocado na lista de patrimônios da humanidade em ameaça, devido ao perigo das areias do deserto.",
+      "releaseToFinalMs" : 129,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 0,
+        "terms" : 0,
+        "wer" : 0,
+        "words" : 21
+      },
+      "seconds" : 11.52,
+      "set" : "fleurs",
+      "startMs" : 6
+    },
+    {
+      "hypothesis" : "Em quinze de agosto de mil novecentos e quarenta, os aliados invadiram o sul da França, a invasão foi chamada de Operação Dragão.",
+      "id" : "1705",
+      "onsetMs" : 1080,
+      "reference" : "Em 15 de agosto de 1940, os Aliados invadiram o sul da França, a invasão foi chamada de \"Operação Dragão\".",
+      "releaseToFinalMs" : 108,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 2,
+        "termErrors" : 0,
+        "terms" : 4,
+        "wer" : 0,
+        "words" : 20
+      },
+      "seconds" : 9.54,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Na semana passada o METI divulgou que a Apple o havia informado de mais trinta e quatro incidentes de superaquecimento os quais a empresa classificou como não graves.",
+      "id" : "1710",
+      "onsetMs" : 700,
+      "reference" : "Na semana passada, o METI divulgou que a Apple o havia informado de mais 34 incidentes de superaquecimento, os quais a empresa classificou como \"não graves\".",
+      "releaseToFinalMs" : 141,
+      "score" : {
+        "edits" : 0,
+        "numberErrors" : 0,
+        "numbers" : 1,
+        "termErrors" : 0,
+        "terms" : 2,
+        "wer" : 0,
+        "words" : 26
+      },
+      "seconds" : 14.52,
+      "set" : "fleurs",
+      "startMs" : 7
+    },
+    {
+      "hypothesis" : "Desde mil novecentos e sessenta e seis, os fundarbans são um santuário da vida selvagem e estima-se que existam atualmente quatrocentos tigres de benggala e cerca de trinta mil cervos avistados na área.",
+      "id" : "1712",
+      "onsetMs" : 960,
+      "reference" : "Desde 1966, os Sundarbans são um santuário da vida selvagem, e estima-se que existam atualmente 400 tigres-de-bengala e cerca de 30.000 cervos avistados na área.",
+      "releaseToFinalMs" : 159,
+      "score" : {
+        "edits" : 2,
+        "numberErrors" : 0,
+        "numbers" : 3,
+        "termErrors" : 1,
+        "terms" : 1,
+        "wer" : 0.0714,
+        "words" : 28
+      },
+      "seconds" : 15.96,
+      "set" : "fleurs",
+      "startMs" : 8
+    },
+    {
+      "hypothesis" : "Bom dia, aqui é a Fernanda Oliveira. A reunião de planejamento começa às dez horas na sala três. Precisamos migrar o banco de dados Pigre SQL para oubernetes até sexta-feira. O orçamento aprovado foi de R$25.000.",
+      "id" : "pt-BR",
+      "onsetMs" : 20,
+      "reference" : "Bom dia, aqui é a Fernanda Oliveira. A reunião de planejamento começa às 10 horas na sala 3. Precisamos migrar o banco de dados PostgreSQL para o Kubernetes até sexta-feira. O orçamento aprovado foi de 25 mil reais.",
+      "releaseToFinalMs" : 143,
+      "score" : {
+        "edits" : 4,
+        "numberErrors" : 0,
+        "numbers" : 3,
+        "termErrors" : 2,
+        "terms" : 4,
+        "wer" : 0.1053,
+        "words" : 38
+      },
+      "seconds" : 17.25525,
+      "set" : "say",
+      "startMs" : 7
+    }
+  ],
+  "coldStartMs" : 72,
+  "date" : "2026-10-23T05:22:40Z",
+  "engine" : "appleSpeech",
+  "gitDescribe" : "v0.2.0-31-g5975f6b2fe0d997f51db399ae878e30ef9093314",
+  "loadAverage" : [
+    4.7,
+    4.7
+  ],
+  "locale" : "pt-BR",
+  "macModel" : "Mac15,12",
+  "macOS" : "26.6.2 (25G83)",
+  "mode" : "batch",
+  "model" : "SpeechTranscriber, reportingOptions []",
+  "releaseToFinalMs" : {
+    "p50" : 136,
+    "p95" : 184
+  },
+  "row" : "apple-speech-batch",
+  "sets" : {
+    "fleurs" : {
+      "edits" : 21,
+      "numberErrors" : 0,
+      "numbers" : 15,
+      "termErrors" : 11,
+      "terms" : 40,
+      "wer" : 0.0435,
+      "words" : 483
+    },
+    "say" : {
+      "edits" : 4,
+      "numberErrors" : 0,
+      "numbers" : 3,
+      "termErrors" : 2,
+      "terms" : 4,
+      "wer" : 0.1053,
+      "words" : 38
+    }
+  },
+  "startMs" : {
+    "p50" : 7,
+    "p95" : 8
+  }
+}

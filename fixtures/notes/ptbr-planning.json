@@ -1,0 +1,14 @@
+{
+  "language": "pt-BR",
+  "event": null,
+  "typedNotes": "orçamento Q4: R$ 40 mil?\nJoão -> contrato com a gráfica\nrevisar cronograma",
+  "segments": [
+    { "channel": "me", "startSeconds": 1.0, "endSeconds": 6.5, "text": "Bom dia, gente. Hoje a ideia é fechar o planejamento do quarto trimestre." },
+    { "channel": "them", "startSeconds": 7.0, "endSeconds": 16.2, "text": "Bom dia. Do lado do marketing, a proposta é um orçamento de quarenta mil reais para a campanha de fim de ano." },
+    { "channel": "me", "startSeconds": 16.8, "endSeconds": 22.4, "text": "Quarenta mil está dentro do que a diretoria aprovou. Então fica decidido: quarenta mil para a campanha." },
+    { "channel": "them", "startSeconds": 23.0, "endSeconds": 31.5, "text": "Perfeito. Aqui é o João. Eu fico responsável por fechar o contrato com a gráfica até sexta-feira." },
+    { "channel": "me", "startSeconds": 32.0, "endSeconds": 38.9, "text": "Ótimo. E o cronograma? Ainda não sabemos se o lançamento fica em novembro ou dezembro." },
+    { "channel": "them", "startSeconds": 39.5, "endSeconds": 47.0, "text": "Isso depende do fornecedor de vídeo. Ainda não temos resposta deles." },
+    { "channel": "me", "startSeconds": 47.6, "endSeconds": 53.0, "text": "Certo. Eu vou revisar o cronograma e mando para todos na segunda." }
+  ]
+}
