@@ -504,10 +504,14 @@ final class MeetingCitationTests: XCTestCase {
 
     /// A 40-line meeting, longer than Ollama's budget, saved; returns the notice its truncated note must show.
     private func saveLongMeeting() async throws -> String {
-        let input = EnhancementInput(language: "en-US", event: nil, typedNotes: "", segments: (0..<40).map { n in
-            .init(channel: n % 2 == 0 ? .me : .them, startSeconds: Double(n * 10), endSeconds: Double(n * 10 + 8),
-                  text: "Line \(n): we went over the launch plan, the budget, and who owns each follow-up before Friday.")
-        })
+        // Spelled-out types: Xcode 26.6 gives up type-checking this inline.
+        let segments = (0..<40).map { (n: Int) -> EnhancementInput.Segment in
+            let start = Double(n * 10)
+            return EnhancementInput.Segment(
+                channel: n % 2 == 0 ? .me : .them, startSeconds: start, endSeconds: start + 8,
+                text: "Line \(n): we went over the launch plan, the budget, and who owns each follow-up before Friday.")
+        }
+        let input = EnhancementInput(language: "en-US", event: nil, typedNotes: "", segments: segments)
         try await save(input)
         let sent = NoteEnhancementPromptV3.render(input, budgetTokens: Provider.ollama.tokenBudget).sent
         return "Enhanced from 00:00 to \(String(format: "%02d:%02d", sent * 10 / 60, sent * 10 % 60)) of 06:38."
